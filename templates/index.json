@@ -11,8 +11,11 @@
   "sections": {
     "custom_liquid_UqPb8C": {
       "type": "custom-liquid",
+      "custom_css": [
+
+      ],
       "settings": {
-        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"myBtn\");\n  if (video.paused) {\n    video.play();\n    btn.innerHTML = \"Pause\";\n  } else {\n    video.pause();\n    btn.innerHTML = \"Play\";\n  }\n}\n<\/script>",
+        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar toggleButton = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    toggleButton.setAttribute( 'aria-label', 'Pause autoplay' );\n  } else {\n    video.pause();\n    toggleButton.setAttribute( 'aria-label', 'Start autoplay' );\n  }\n}\n<\/script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -21,14 +24,18 @@
     "custom_liquid_JtYgMD": {
       "type": "custom-liquid",
       "custom_css": [
-        ".banner-video {height: 600px; width: 100%;}",
-        ".banner-video video {width: 100%; height: 100%; object-fit: cover;}",
-        ".banner-text {width: 100%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; z-index: 1;}",
-        ".banner-text h1 {font-size: 3rem; margin-bottom: 20px;}",
-        ".banner-text p {font-size: 1.5rem; margin-bottom: 30px;}"
+        ".banner,.container {position: relative;}",
+        ".banner {height: 600px; width: 100%;}",
+        ".banner video {width: 100%; height: 100%; object-fit: cover;}",
+        ".text,button {position: absolute; text-align: center; z-index: 1;}",
+        ".text {width: 100%; top: 50%; left: 50%; transform: translate(-50%, -50%);}",
+        "button {bottom: 5%; right: 5%;}",
+        ".banner:before {position: absolute; background: rgba(0, 0, 0, 0.32); top: 0; right: 0; bottom: 0; left: 0;}",
+        "button[aria-label~=\"Pause\"] .icon-play,button[aria-label~=\"Start\"] .icon-pause {display: none;}",
+        "button > svg {height: 1rem;}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"banner-video\">\n    <video id=\"hero\" autoplay loop muted playsinline>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\" type=\"video\/mp4\">\n    <\/video>\n  <\/div>\n  <div class=\"banner-text\">\n    <h1>Your text here<\/h1>\n    <p>Your subtext here<\/p>\n<button class=\"button\" id=\"myBtn\" onclick=\"myFunction()\">Pause<\/button>\n  <\/div>",
+        "custom_liquid": "<div class=\"container\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>Your text here<\/h1>\n    <p>Your subtext here<\/p>\n  <\/div>\n<button id=\"heroToggle\" class=\"toggle-button  slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\">\n\t\t\t\t{%- render 'icon-pause' -%}\n\t\t\t\t{%- render 'icon-play' -%}\n\t\t\t<\/button>\n<\/div>",
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
