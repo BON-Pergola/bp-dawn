@@ -11,11 +11,8 @@
   "sections": {
     "custom_liquid_UqPb8C": {
       "type": "custom-liquid",
-      "custom_css": [
-
-      ],
       "settings": {
-        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar toggleButton = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    toggleButton.setAttribute( 'aria-label', 'Pause autoplay' );\n  } else {\n    video.pause();\n    toggleButton.setAttribute( 'aria-label', 'Start autoplay' );\n  }\n}\n<\/script>",
+        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"myBtn\");\n  if (video.paused) {\n    video.play();\n    btn.innerHTML = \"Pause\";\n  } else {\n    video.pause();\n    btn.innerHTML = \"Play\";\n  }\n}\n<\/script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
