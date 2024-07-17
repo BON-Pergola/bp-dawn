@@ -12,7 +12,7 @@
     "custom_liquid_UqPb8C": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"myBtn\");\n  if (video.paused) {\n    video.play();\n    btn.innerHTML = \"Pause\";\n  } else {\n    video.pause();\n    btn.innerHTML = \"Play\";\n  }\n}\n<\/script>",
+        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    btn.innerHTML = \"Pause\";\n  } else {\n    video.pause();\n    btn.innerHTML = \"Play\";\n  }\n}\n<\/script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
