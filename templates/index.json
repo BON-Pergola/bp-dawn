@@ -25,14 +25,14 @@
         ".banner {height: 600px; width: 100%;}",
         ".banner video {width: 100%; height: 100%; object-fit: cover;}",
         ".text,button {position: absolute; text-align: center; z-index: 1;}",
-        ".text {width: 100%; top: 50%; left: 50%; transform: translate(-50%, -50%);}",
-        "button {bottom: 5%; right: 5%;}",
+        ".text {width: 95%; top: 50%; left: 50%; transform: translate(-50%, -50%);}",
+        "button {bottom: 2%; right: 2%;}",
         ".banner:before {position: absolute; background: rgba(0, 0, 0, 0.32); top: 0; right: 0; bottom: 0; left: 0;}",
         "button[aria-label~=\"Pause\"] .icon-play,button[aria-label~=\"Start\"] .icon-pause {display: none;}",
-        "button > svg {height: 1rem;}"
+        "button > svg {height: 1.5rem;}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>Your text here<\/h1>\n    <p>Your subtext here<\/p>\n  <\/div>\n<button id=\"heroToggle\" class=\"toggle-button  slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\n\t\t\t\t{%- render 'icon-pause' -%}\n\t\t\t\t{%- render 'icon-play' -%}\n\t\t\t<\/button>\n<\/div>\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>North America's #1 Pergola Choice<\/h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.<\/p>\n<a class=\"button button--primary\" href=\"\/products\/villa-pergola-motorization-lighting-included-medium-duty\">Get your pergola kit<\/a>\n  <\/div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t<\/button>\n\n<\/div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
