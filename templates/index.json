@@ -368,8 +368,8 @@
     "image_banner_Ub9Tcy": {
       "type": "image-banner",
       "settings": {
-        "image": "shopify:\/\/shop_images\/row-1-column-1.jpg",
-        "image_2": "shopify:\/\/shop_images\/row-1-column-2.jpg",
+        "image": "shopify:\/\/shop_images\/Pergola-diagram-left.jpg",
+        "image_2": "shopify:\/\/shop_images\/Pergola-diagram-right.jpg",
         "image_overlay_opacity": 0,
         "image_height": "medium",
         "desktop_content_position": "middle-center",
