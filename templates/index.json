@@ -312,6 +312,15 @@
     "multicolumn_fbpnhB": {
       "type": "multicolumn",
       "blocks": {
+        "column_N6Mziq": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
         "column_3EfiW3": {
           "type": "column",
           "settings": {
@@ -341,19 +350,33 @@
             "link_label": "",
             "link": ""
           }
+        },
+        "column_93EdY4": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
         }
       },
       "block_order": [
+        "column_N6Mziq",
         "column_3EfiW3",
         "column_WMrzPn",
-        "column_UTTBja"
+        "column_UTTBja",
+        "column_93EdY4"
+      ],
+      "custom_css": [
+
       ],
       "settings": {
         "title": "",
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
-        "columns_desktop": 3,
+        "columns_desktop": 5,
         "column_alignment": "center",
         "background_style": "none",
         "button_label": "",
@@ -361,8 +384,8 @@
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 80,
+        "padding_bottom": 40
       }
     },
     "image_banner_Ub9Tcy": {
@@ -381,6 +404,325 @@
         "stack_images_on_mobile": true,
         "show_text_below": true
       }
+    },
+    "multicolumn_Crc3iW": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_4iWhAP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IBS_logo_NAHB_Black_RGB_20210629101443.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_W6qTLw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Screen_Shot_2021-11-22_at_10.58.59_AM.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_PJbGWV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/602e3366d9ced200045a5787.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KYbhEW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Screen_Shot_2022-09-01_at_1.41.47_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ykzyCM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Screen_Shot_2023-03-06_at_6.19.42_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_66eXBa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Yardzen_DarkGrey.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_edBMrJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/TheSpruceLogo_1920x1080_64d6a6f0-8d62-4806-ae7e-40eaf311e21c.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qJd3Uj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Wayfair-Logo.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DBjHhk": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/PRODUCTS_logo_2018.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ipKH4Y": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/SMC-NATIONALS-NAHB_Logo-400x156-1.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4iWhAP",
+        "column_W6qTLw",
+        "column_PJbGWV",
+        "column_KYbhEW",
+        "column_ykzyCM",
+        "column_66eXBa",
+        "column_edBMrJ",
+        "column_qJd3Uj",
+        "column_DBjHhk",
+        "column_ipKH4Y"
+      ],
+      "custom_css": [
+        ".grid {--grid-mobile-horizontal-spacing: 4rem; --grid-mobile-vertical-spacing: 4rem; --grid-desktop-vertical-spacing: 8rem;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 5,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 40
+      }
+    },
+    "multicolumn_fpnmrT": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_YiDert": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/4_4bd279d8-5e42-466b-adad-6a594dda611b.png",
+            "title": "Easy 4-6 hour Assembly",
+            "text": "",
+            "link_label": "Learn about assembly",
+            "link": "shopify:\/\/pages\/instructions"
+          }
+        },
+        "column_DgWxpp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5.png",
+            "title": "Who we are",
+            "text": "",
+            "link_label": "Our Story",
+            "link": "shopify:\/\/pages\/about-us"
+          }
+        },
+        "column_ngxgVa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/6_5f5f7be6-6d04-4ac1-9444-70e992ebcb17.png",
+            "title": "50,000+ satisfied customers",
+            "text": "",
+            "link_label": "Read testimonials",
+            "link": "shopify:\/\/pages\/testimonial"
+          }
+        }
+      },
+      "block_order": [
+        "column_YiDert",
+        "column_DgWxpp",
+        "column_ngxgVa"
+      ],
+      "custom_css": [
+        "img {border-radius: calc(var(--media-radius) - var(--media-border-width));}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1721257052ac0a2af7": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_featured_carousel_tHEU8p": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_tHEU8p"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_with_text_FRwVbX": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_C9GFw6": {
+          "type": "caption",
+          "settings": {
+            "caption": "Designed in California",
+            "text_style": "subtitle",
+            "text_size": "large"
+          }
+        },
+        "heading_fV3xag": {
+          "type": "heading",
+          "settings": {
+            "heading": "BON Pergola",
+            "heading_size": "h1"
+          }
+        },
+        "text_fDjWXD": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Truly factory direct—we provide real time troubleshooting and solutions<\/li><li>Our own factory, our own production, our own warehouse, our own team<\/li><li>Ready to ship directly from California!<\/li><\/ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_C9GFw6",
+        "heading_fV3xag",
+        "text_fDjWXD"
+      ],
+      "custom_css": [
+        "ul {list-style-position: outside;}",
+        "li {margin-bottom: 1rem;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/IMG_0934.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-4",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_baWm4b": {
+      "type": "video",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "video_url": "https:\/\/youtu.be\/JZebgvZE8YQ",
+        "cover_image": "shopify:\/\/shop_images\/bon-pergola-process-video-youtube-gif.webp",
+        "description": "Bon pergola process",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_pdALUJ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_JEY99m": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Question 1",
+            "icon": "check_mark",
+            "row_content": "<p>Answer 1<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_rFJytM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Question 2",
+            "icon": "check_mark",
+            "row_content": "<p>Answer 2<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_JEY99m",
+        "collapsible_row_rFJytM"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Collapsible content",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -393,6 +735,12 @@
     "multicolumn_BM9kFq",
     "slideshow_WbGqjf",
     "multicolumn_fbpnhB",
-    "image_banner_Ub9Tcy"
+    "image_banner_Ub9Tcy",
+    "multicolumn_Crc3iW",
+    "multicolumn_fpnmrT",
+    "1721257052ac0a2af7",
+    "image_with_text_FRwVbX",
+    "video_baWm4b",
+    "collapsible_content_pdALUJ"
   ]
 }
