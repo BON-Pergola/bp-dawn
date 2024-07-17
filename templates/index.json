@@ -32,7 +32,7 @@
         "button > svg {height: 1rem;}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>Your text here<\/h1>\n    <p>Your subtext here<\/p>\n  <\/div>\n<button id=\"heroToggle\" class=\"toggle-button  slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\">\n\t\t\t\t{%- render 'icon-pause' -%}\n\t\t\t\t{%- render 'icon-play' -%}\n\t\t\t<\/button>\n<\/div>\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>Your text here<\/h1>\n    <p>Your subtext here<\/p>\n  <\/div>\n<button id=\"heroToggle\" class=\"toggle-button  slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\n\t\t\t\t{%- render 'icon-pause' -%}\n\t\t\t\t{%- render 'icon-play' -%}\n\t\t\t<\/button>\n<\/div>\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
