@@ -312,15 +312,6 @@
     "multicolumn_fbpnhB": {
       "type": "multicolumn",
       "blocks": {
-        "column_N6Mziq": {
-          "type": "column",
-          "settings": {
-            "title": "",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "column_3EfiW3": {
           "type": "column",
           "settings": {
@@ -350,26 +341,16 @@
             "link_label": "",
             "link": ""
           }
-        },
-        "column_93EdY4": {
-          "type": "column",
-          "settings": {
-            "title": "",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
         }
       },
       "block_order": [
-        "column_N6Mziq",
         "column_3EfiW3",
         "column_WMrzPn",
-        "column_UTTBja",
-        "column_93EdY4"
+        "column_UTTBja"
       ],
       "custom_css": [
-
+        "img {max-width: 64px; max-height: 64px;}",
+        ".media.media--transparent.media--adapt {width: 64px; height: 64px; margin-left: auto; margin-right: auto; padding: 0 !important;}"
       ],
       "settings": {
         "title": "",
