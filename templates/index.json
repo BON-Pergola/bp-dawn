@@ -686,134 +686,130 @@
     "collapsible_content_pdALUJ": {
       "type": "collapsible-content",
       "blocks": {
-        "collapsible_row_JEY99m": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Question 1",
-            "icon": "check_mark",
-            "row_content": "<p>Answer 1<\/p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_rFJytM": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Question 2",
-            "icon": "check_mark",
-            "row_content": "<p>Answer 2<\/p>",
-            "page": ""
-          }
-        },
         "template--20327768162608__f11021dd-83e7-4bb7-ac0a-14d15e6a2bf2-question-1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ We are the leader in the industry.",
+            "heading": "We are the leader in the industry.",
             "icon": "check_mark",
-            "row_content": "<p>Not only we have sold more than 50,000 pergolas worldwide, but we also have 10 years of experience in fashion and 46 years of experience in manufacturing, making indoor and outdoor shading systems. We have not only true know-how, but years of developing good products from the heart.<\/p>"
+            "row_content": "<p>Not only we have sold more than 50,000 pergolas worldwide, but we also have 10 years of experience in fashion and 46 years of experience in manufacturing, making indoor and outdoor shading systems. We have not only true know-how, but years of developing good products from the heart.<\/p>",
+            "page": ""
           }
         },
         "template--20327768162608__f11021dd-83e7-4bb7-ac0a-14d15e6a2bf2-question-2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Peace of mind.",
+            "heading": "Peace of mind.",
             "icon": "check_mark",
-            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with an industry-leading 10-year warranty.<\/p>"
+            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with an industry-leading 10-year warranty.<\/p>",
+            "page": ""
           }
         },
         "10d481a6-1c22-408e-b601-975972961b28": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas can withstand strong wind.",
+            "heading": "Our pergolas can withstand strong wind.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA is tested and engineered to withstand up to 80 mph winds while its louvers are closed. That's low hurricane-force wind! <\/p><p>If the wind is over 80 mph, you can open the louvers to let the wind go through. We have many customers in Florida reported back to us that their Villa Pergolas lasted through a hurricane while keeping the louvers open.<\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA are tested and engineered to withstand up to 120 mph winds while the louvers are closed.<\/p><p>The WIND-RESISTANT SCREEN is tested and engineered to withstand up to 60 mph winds while closed. We recommend opening the screens during strong winds.<\/p>"
+            "row_content": "<p>The VILLA PERGOLA is tested and engineered to withstand up to 80 mph winds while its louvers are closed. That's low hurricane-force wind! <\/p><p>If the wind is over 80 mph, you can open the louvers to let the wind go through. We have many customers in Florida reported back to us that their Villa Pergolas lasted through a hurricane while keeping the louvers open.<\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA are tested and engineered to withstand up to 120 mph winds while the louvers are closed.<\/p><p>The WIND-RESISTANT SCREEN is tested and engineered to withstand up to 60 mph winds while closed. We recommend opening the screens during strong winds.<\/p>",
+            "page": ""
           }
         },
         "d0b35e60-1b2d-43c4-b12c-35b2cbdc5499": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas can withstand snow.",
+            "heading": "Our pergolas can withstand snow.",
             "icon": "check_mark",
-            "row_content": "<p>We are proud to say the VILLA PERGOLA is engineered to withhold 15 psf snow load. <\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA is engineered to withhold 25-30 psf. That's a lot of snow! <\/p><p>If the snow is over this amount, we recommend opening the louvers to let the snow fall through.<br\/><br\/>If you have a mix of wet and dry snow, this means the pergola can hold approximately 1 foot of snow on top while the louvers are closed. We recommend opening the louvers during a snowstorm or during your snow season. <\/p><p><em>Online sources state dry snow is about 4 psf, normal snow is about 6 psf, and wet snow is about 14 psf. Please note, this is for reference only.<\/em><\/p>"
+            "row_content": "<p>We are proud to say the VILLA PERGOLA is engineered to withhold 15 psf snow load. <\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA is engineered to withhold 25-30 psf. That's a lot of snow! <\/p><p>If the snow is over this amount, we recommend opening the louvers to let the snow fall through.<br\/><br\/>If you have a mix of wet and dry snow, this means the pergola can hold approximately 1 foot of snow on top while the louvers are closed. We recommend opening the louvers during a snowstorm or during your snow season. <\/p><p><em>Online sources state dry snow is about 4 psf, normal snow is about 6 psf, and wet snow is about 14 psf. Please note, this is for reference only.<\/em><\/p>",
+            "page": ""
           }
         },
         "1944e9c8-de60-43cd-bacb-63d4a9c283a5": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas are waterproof.",
+            "heading": "Our pergolas are waterproof.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA and WEATHERPROOF PERGOLA are engineered to withhold a good amount of water. Water flows from the louvers into its gutter system on the side, which then empties out to the corner posts at ground level.<\/p>"
+            "row_content": "<p>The VILLA PERGOLA and WEATHERPROOF PERGOLA are engineered to withhold a good amount of water. Water flows from the louvers into its gutter system on the side, which then empties out to the corner posts at ground level.<\/p>",
+            "page": ""
           }
         },
         "3308ddc4-c50a-4287-b99b-b4b97b759733": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas reach 13-19 feet in width with 4 posts.",
+            "heading": "Our pergolas reach 13-19 feet in width with 4 posts.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA is engineered to be 13 feet apart without a center post. Our biggest pergola with 4 posts is the 13x13’ pergola with louvers that are 13 feet wide.<br\/><br\/>The WEATHERPROOF PERGOLA is engineered to be 19'8\" apart without a center post.<\/p>"
+            "row_content": "<p>The VILLA PERGOLA is engineered to be 13 feet apart without a center post. Our biggest pergola with 4 posts is the 13x13’ pergola with louvers that are 13 feet wide.<br\/><br\/>The WEATHERPROOF PERGOLA is engineered to be 19'8\" apart without a center post.<\/p>",
+            "page": ""
           }
         },
         "521a3d11-5dd4-470b-bf69-ea4a6ffbc68e": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ We have a real factory with real US professional customer service.",
+            "heading": "We have a real factory with real US professional customer service.",
             "icon": "check_mark",
-            "row_content": "<p>BON Pergola is one of only a few companies in the market to build A-Z and retail in the same time.<\/p><p>We have an innovative development team that constantly travels around the world to research and acquire the latest technology to produce great pergolas.<\/p>"
+            "row_content": "<p>BON Pergola is one of only a few companies in the market to build A-Z and retail in the same time.<\/p><p>We have an innovative development team that constantly travels around the world to research and acquire the latest technology to produce great pergolas.<\/p>",
+            "page": ""
           }
         },
         "fc7778e0-9932-4764-8ee2-f412809458af": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ We have an industry-leading 10-year warranty.",
+            "heading": "We have an industry-leading 10-year warranty.",
             "icon": "check_mark",
-            "row_content": "<p>We offer an industry-leading 10 year limited warranty on the structure (frame, posts, and beams) and 2 years on fabric and electrical parts.* <\/p><p>The VILLA PERGOLA is built to last 20+ years.<\/p><p><em>*If the purchase is made on our own platform.<\/em><\/p>"
+            "row_content": "<p>We offer an industry-leading 10 year limited warranty on the structure (frame, posts, and beams) and 2 years on fabric and electrical parts.* <\/p><p>The VILLA PERGOLA is built to last 20+ years.<\/p><p><em>*If the purchase is made on our own platform.<\/em><\/p>",
+            "page": ""
           }
         },
         "fcba3e2b-0022-4030-a357-15c28cdd95fb": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ We provide accessories to customize your pergola.",
+            "heading": "We provide accessories to customize your pergola.",
             "icon": "check_mark",
-            "row_content": "<p>Accessories include: <\/p><ul><li>Screens<\/li><li>Smart System<\/li><li>Heaters<\/li><li>Sensor<\/li><li>Slat Fencing<\/li><li>Sliding Glass <\/li><li>and many more to come!<\/li><\/ul>"
+            "row_content": "<p>Accessories include: <\/p><ul><li>Screens<\/li><li>Smart System<\/li><li>Heaters<\/li><li>Sensor<\/li><li>Slat Fencing<\/li><li>Sliding Glass <\/li><li>and many more to come!<\/li><\/ul>",
+            "page": ""
           }
         },
         "b8b46e79-f31f-46ca-b335-4ac1e3cc5c93": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas win awards.",
+            "heading": "Our pergolas win awards.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA received these awards:<\/p><ul><li>the 2023 Silver Award in Global Innovation from <a href=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\" title=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\">NAHB<\/a><\/li><li>the 2022 Silver Award for Most Valuable Product — Outdoor Living from <a href=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\" title=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\">ProBuilder<\/a><\/li><\/ul>"
+            "row_content": "<p>The VILLA PERGOLA received these awards:<\/p><ul><li>the 2023 Silver Award in Global Innovation from <a href=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\" title=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\">NAHB<\/a><\/li><li>the 2022 Silver Award for Most Valuable Product — Outdoor Living from <a href=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\" title=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\">ProBuilder<\/a><\/li><\/ul>",
+            "page": ""
           }
         },
         "e39b507f-31c9-4b79-99aa-d6de854aea0d": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas are smart.",
+            "heading": "Our pergolas are smart.",
             "icon": "check_mark",
-            "row_content": "<p>With the integration of the Bond Bridge smart home system, your pergola, its lights, and its screens will connect into the Bond home app so you can control it directly from your phone!<\/p>"
+            "row_content": "<p>With the integration of the Bond Bridge smart home system, your pergola, its lights, and its screens will connect into the Bond home app so you can control it directly from your phone!<\/p>",
+            "page": ""
           }
         },
         "17fed67a-4b01-411b-92f6-1bc9fb2ba0b6": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ You don't have to hand-crank our pergolas—they're motorized.",
+            "heading": "You don't have to hand-crank our pergolas—they're motorized.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA comes with motorized louvers and LED lighting.<\/p>"
+            "row_content": "<p>The VILLA PERGOLA comes with motorized louvers and LED lighting.<\/p>",
+            "page": ""
           }
         },
         "ffdec73c-debe-461c-a4f0-3d3388239a61": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas are easy to assemble.",
+            "heading": "Our pergolas are easy to assemble.",
             "icon": "check_mark",
-            "row_content": "<p>Two handy people + 4-6 hours =  Villa in your backyard.<\/p><p>Through our years of experience making aluminum-louvered pergola kits, we've identified the DOs and DON'Ts of pergola assembly—and we've made it as smooth and as fast as possible. Even the lighting simply twists in and it's ready to go!<\/p>"
+            "row_content": "<p>Two handy people + 4-6 hours =  Villa in your backyard.<\/p><p>Through our years of experience making aluminum-louvered pergola kits, we've identified the DOs and DON'Ts of pergola assembly—and we've made it as smooth and as fast as possible. Even the lighting simply twists in and it's ready to go!<\/p>",
+            "page": ""
           }
         },
         "d962d497-dace-4aa8-8ce2-dc93cea66abf": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas are a good investment.",
+            "heading": "Our pergolas are a good investment.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA not only adds shade to your yard, but they also protect your loved ones from heat and sunburn, your furniture from damage, and your appliances from rust and weathering. That's the true value of a VILLA PERGOLA.<\/p>"
+            "row_content": "<p>The VILLA PERGOLA not only adds shade to your yard, but they also protect your loved ones from heat and sunburn, your furniture from damage, and your appliances from rust and weathering. That's the true value of a VILLA PERGOLA.<\/p>",
+            "page": ""
           }
         },
         "3abf931c-27da-41fa-b947-4b2582dc4f92": {
@@ -822,21 +818,21 @@
           "settings": {
             "heading": "√ Elegant and wide view. It has 13ft or 19ft width span\/length without center post to keep your area clean!",
             "icon": "check_mark",
-            "row_content": "<p>Our <strong>VILLA PERGOLA<\/strong> is engineered to have 13ft span without a center post. Our biggest villa pergola now with 4 posts is the 13x13’ with louvers that are 13ft wide.This is not what economy brand can do. Guarantee.<br\/><br\/>Our <strong>WEATHERPROOF PERGOLA<\/strong> is engineered to be 20' span without center post! Our Biggest weatherproof pergola kit is 15x19'<\/p>"
+            "row_content": "<p>Our <strong>VILLA PERGOLA<\/strong> is engineered to have 13ft span without a center post. Our biggest villa pergola now with 4 posts is the 13x13’ with louvers that are 13ft wide.This is not what economy brand can do. Guarantee.<br\/><br\/>Our <strong>WEATHERPROOF PERGOLA<\/strong> is engineered to be 20' span without center post! Our Biggest weatherproof pergola kit is 15x19'<\/p>",
+            "page": ""
           }
         },
         "1d5fb3ca-43cf-4c51-bab3-bab221836f54": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "√ Our pergolas adjust with aluminum louvers.",
+            "heading": "Our pergolas adjust with aluminum louvers.",
             "icon": "check_mark",
-            "row_content": "<p>Step into a world where the louvers on top your pergola open and close, giving you complete control over the amount of protection you desire. Say goodbye to concerns about rust or rot—this is a durable solution that will stand the test of time!<\/p>"
+            "row_content": "<p>Step into a world where the louvers on top your pergola open and close, giving you complete control over the amount of protection you desire. Say goodbye to concerns about rust or rot—this is a durable solution that will stand the test of time!<\/p>",
+            "page": ""
           }
         }
       },
       "block_order": [
-        "collapsible_row_JEY99m",
-        "collapsible_row_rFJytM",
         "template--20327768162608__f11021dd-83e7-4bb7-ac0a-14d15e6a2bf2-question-1",
         "template--20327768162608__f11021dd-83e7-4bb7-ac0a-14d15e6a2bf2-question-2",
         "10d481a6-1c22-408e-b601-975972961b28",
@@ -856,12 +852,12 @@
       ],
       "settings": {
         "caption": "",
-        "heading": "Collapsible content",
+        "heading": "Why BON Pergola?",
         "heading_size": "h1",
         "heading_alignment": "center",
-        "layout": "none",
-        "color_scheme": "",
-        "container_color_scheme": "",
+        "layout": "row",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-4",
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
