@@ -350,7 +350,8 @@
       ],
       "custom_css": [
         "img {max-width: 64px; max-height: 64px;}",
-        ".media.media--transparent.media--adapt {width: 64px; height: 64px; margin-left: auto; margin-right: auto; padding: 0 !important;}"
+        ".media.media--transparent.media--adapt {width: 64px; height: 64px; margin-left: auto; margin-right: auto; padding: 0 !important;}",
+        ".grid {justify-content: center;}"
       ],
       "settings": {
         "title": "",
