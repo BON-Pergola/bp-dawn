@@ -344,9 +344,57 @@
     },
     "custom_liquid_qbHWkB": {
       "type": "custom-liquid",
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; cursor: pointer; font: inherit; font-size: 1.5rem;}"
+      ],
       "settings": {
         "custom_liquid": "<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>",
         "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_ViiV8Q": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VH9iax": {
+          "type": "heading",
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_V7pmmD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+          }
+        },
+        "button_3bFPqc": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_VH9iax",
+        "text_V7pmmD",
+        "button_3bFPqc"
+      ],
+      "custom_css": [
+
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
       }
@@ -361,6 +409,7 @@
     "rich_text_6cfyik",
     "collapsible_content_BUhxgE",
     "related-products",
-    "custom_liquid_qbHWkB"
+    "custom_liquid_qbHWkB",
+    "rich_text_ViiV8Q"
   ]
 }
