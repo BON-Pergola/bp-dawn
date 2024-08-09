@@ -345,7 +345,7 @@
     "custom_liquid_qbHWkB": {
       "type": "custom-liquid",
       "custom_css": [
-        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; cursor: pointer; font: inherit; font-size: 1.5rem; color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}"
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; cursor: pointer; font: inherit; font-size: 1.5rem; color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background)); min-width: calc(12rem + var(--buttons-border-width)* 2); min-height: calc(4.5rem + var(--buttons-border-width)* 2);}"
       ],
       "settings": {
         "custom_liquid": "<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>",
