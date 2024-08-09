@@ -345,7 +345,7 @@
     "custom_liquid_qbHWkB": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> <div class=\"wdt_gallery\" gallery_id=\"{{ custom.image_gallery_id }}\"><\/div>\n{{ custom.image_gallery_id }}",
+        "custom_liquid": "<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> <div class=\"wdt_gallery\" gallery_id=\"{{ custom.image_gallery_id }}\"><\/div>\n{{ product.metafields.custom.image_gallery_id }}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
