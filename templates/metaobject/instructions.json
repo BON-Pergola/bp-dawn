@@ -16,7 +16,7 @@
           "type": "text",
           "source": "{{ metaobject }}",
           "settings": {
-            "text": "<h1>{{ metaobject.name.value }} Assembly Instructions<\/h1>"
+            "text": "<h1>Assembly Overview: {{ metaobject.name.value }} <\/h1>"
           }
         }
       },
@@ -81,12 +81,12 @@
       "blocks": {
         "column_tNNqqa": {
           "type": "column",
-          "source": "{{ metaobject.accessory_items.value }}",
+          "repeater": "{{ metaobject.accessory_items.value }}",
           "settings": {
-            "title": "{{ metaobject.accessory_items.value.name.value }}",
+            "title": "{{ block.repeater.name.value }}",
             "text": "",
-            "link_label": "Download instructions",
-            "link": "{{ metaobject.accessory_items.value.system.url }}"
+            "link_label": "See instructions",
+            "link": "{{ block.repeater.system.url }}"
           }
         }
       },
@@ -94,8 +94,8 @@
         "column_tNNqqa"
       ],
       "settings": {
-        "title": "Installing Accessories",
-        "heading_size": "h1",
+        "title": "Accessories Installation Guides: {{ metaobject.name.value }}",
+        "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 3,
