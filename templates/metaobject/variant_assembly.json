@@ -9,8 +9,30 @@
 */
 {
   "sections": {
+    "rich_text_UxhLbx": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Hn4igy": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Assembly Instructions:<br\/>{{ metaobject.name.value }}<\/h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Hn4igy"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
   },
   "order": [
-
+    "rich_text_UxhLbx"
   ]
 }
