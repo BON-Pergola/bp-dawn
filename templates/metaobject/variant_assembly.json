@@ -17,10 +17,36 @@
           "settings": {
             "text": "<h1>Assembly Instructions:<br\/>{{ metaobject.name.value }}<\/h1>"
           }
+        },
+        "text_zWfteG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ metaobject.youtube_embed.value }}<\/p>"
+          }
+        },
+        "text_JCef9P": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ metaobject.additional.value }}<\/p>"
+          }
+        },
+        "button_d6bKJH": {
+          "type": "button",
+          "settings": {
+            "button_label": "Download instructions",
+            "button_link": "{{ metaobject.document_url.value }}",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
         }
       },
       "block_order": [
-        "text_Hn4igy"
+        "text_Hn4igy",
+        "text_zWfteG",
+        "text_JCef9P",
+        "button_d6bKJH"
       ],
       "settings": {
         "desktop_content_position": "center",
