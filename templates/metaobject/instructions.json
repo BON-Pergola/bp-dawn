@@ -9,6 +9,29 @@
 */
 {
   "sections": {
+    "rich_text_RcAb8U": {
+      "type": "rich-text",
+      "blocks": {
+        "text_NFhQBQ": {
+          "type": "text",
+          "source": "{{ metaobject }}",
+          "settings": {
+            "text": "<h1>{{ metaobject.name.value }} Assembly Instructions<\/h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_NFhQBQ"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "multicolumn_liquid_fNWaw8": {
       "type": "multicolumn-liquid",
       "blocks": {
@@ -29,8 +52,11 @@
       "block_order": [
         "column_UMmzP3"
       ],
+      "custom_css": [
+        ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}"
+      ],
       "settings": {
-        "title": "Multicolumn",
+        "title": "",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
@@ -48,6 +74,7 @@
     }
   },
   "order": [
+    "rich_text_RcAb8U",
     "multicolumn_liquid_fNWaw8"
   ]
 }
