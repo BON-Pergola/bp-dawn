@@ -1,16 +1,92 @@
-/*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
 {
   "sections": {
+    "multicolumn_liquid_fNWaw8": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_UMmzP3": {
+          "type": "column",
+          "repeater": "{{ metaobject.items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "Watch video",
+            "link": "",
+            "link_label2": "See instructions",
+            "link2": "",
+            "custom_liquid": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_UMmzP3"
+      ],
+      "settings": {
+        "title": "Multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Button label",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_NhTJbt": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_mhrp8M": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_febhEp": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_MVWEMF": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_mhrp8M",
+        "text_febhEp",
+        "buttons_MVWEMF"
+      ],
+      "settings": {
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    }
   },
   "order": [
-
+    "multicolumn_liquid_fNWaw8",
+    "image_banner_NhTJbt"
   ]
 }
