@@ -41,7 +41,7 @@
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
-            "link_label": "See instructions",
+            "link_label": "Download instructions",
             "link": "{{ block.repeater.document_url.value }}",
             "link_label2": "",
             "link2": "",
@@ -54,7 +54,7 @@
       ],
       "custom_css": [
         ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
-        ".rte iframe {max-width: 100%;}"
+        ".rte iframe {aspect-ratio: 16 \/ 9; width: 100%;}"
       ],
       "settings": {
         "title": "",
