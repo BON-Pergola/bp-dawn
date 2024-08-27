@@ -59,9 +59,79 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "multicolumn_LFaVcq": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_4HXqrF": {
+          "type": "column",
+          "repeater": "{{ metaobject.parent.value.items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "See instructions",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_4HXqrF"
+      ],
+      "settings": {
+        "title": "More {{ metaobject.parent.value.name.value }} Assembly",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_36EKU7": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_WikEch": {
+          "type": "column",
+          "repeater": "{{ metaobject.parent.value.accessory_items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "See instructions",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_WikEch"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Back to {{ metaobject.parent.value.name.value }}",
+        "button_link": "{{ metaobject.parent.value.system.url }}",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "rich_text_UxhLbx"
+    "rich_text_UxhLbx",
+    "multicolumn_LFaVcq",
+    "multicolumn_36EKU7"
   ]
 }
