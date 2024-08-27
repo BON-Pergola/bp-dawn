@@ -40,11 +40,11 @@
           "repeater": "{{ metaobject.items.value }}",
           "settings": {
             "title": "{{ block.repeater.name.value }}",
-            "text": "",
-            "link_label": "Watch video",
-            "link": "{{ block.repeater.video_url.value }}",
-            "link_label2": "See instructions",
-            "link2": "{{ block.repeater.document_url.value }}",
+            "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
+            "link_label": "See instructions",
+            "link": "{{ block.repeater.document_url.value }}",
+            "link_label2": "",
+            "link2": "",
             "custom_liquid": ""
           }
         }
@@ -53,7 +53,8 @@
         "column_UMmzP3"
       ],
       "custom_css": [
-        ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}"
+        ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
+        ".rte iframe {max-width: 100%;}"
       ],
       "settings": {
         "title": "",
@@ -63,7 +64,7 @@
         "columns_desktop": 2,
         "column_alignment": "left",
         "background_style": "primary",
-        "button_label": "Button label",
+        "button_label": "",
         "button_link": "",
         "color_scheme": "",
         "columns_mobile": "1",
