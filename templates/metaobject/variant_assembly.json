@@ -48,6 +48,9 @@
         "text_JCef9P",
         "button_d6bKJH"
       ],
+      "custom_css": [
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 \/ 9; width: 100%;}"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
