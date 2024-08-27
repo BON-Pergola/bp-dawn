@@ -19,9 +19,9 @@
             "title": "{{ block.repeater.name.value }}",
             "text": "",
             "link_label": "Watch video",
-            "link": "",
+            "link": "{{ block.repeater.video_url.value }}",
             "link_label2": "See instructions",
-            "link2": "",
+            "link2": "{{ block.repeater.document_url.value }}",
             "custom_liquid": ""
           }
         }
