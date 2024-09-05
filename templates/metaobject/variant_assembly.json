@@ -65,12 +65,11 @@
       "blocks": {
         "column_4HXqrF": {
           "type": "column",
-          "repeater": "{{ metaobject.parent.value.items.value }}",
           "settings": {
-            "title": "{{ block.repeater.name.value }}",
+            "title": "",
             "text": "",
             "link_label": "See instructions",
-            "link": "{{ block.repeater.system.url }}"
+            "link": ""
           }
         }
       },

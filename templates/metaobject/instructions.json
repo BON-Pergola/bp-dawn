@@ -41,8 +41,8 @@
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
-            "link_label": "Download instructions",
-            "link": "{{ block.repeater.document_url.value }}",
+            "link_label": "See instructions",
+            "link": "{{ block.repeater.system.url }}",
             "link_label2": "",
             "link2": "",
             "custom_liquid": ""
