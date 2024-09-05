@@ -78,8 +78,8 @@
         "column_4HXqrF"
       ],
       "settings": {
-        "title": "{{ metaobject.parent.value.name.value }}: All assembly instructions",
-        "heading_size": "h1",
+        "title": "{{ metaobject.parent.value.name.value }} installation guides",
+        "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 4,
@@ -112,7 +112,7 @@
         "column_WikEch"
       ],
       "settings": {
-        "title": "{{ metaobject.parent.value.name.value }} accessories  assembly instructions",
+        "title": "{{ metaobject.parent.value.name.value }} Accessories Installation Guides",
         "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",

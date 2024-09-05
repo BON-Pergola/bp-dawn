@@ -32,25 +32,22 @@
         "padding_bottom": 52
       }
     },
-    "multicolumn_liquid_fNWaw8": {
-      "type": "multicolumn-liquid",
+    "multicolumn_AQjDFf": {
+      "type": "multicolumn",
       "blocks": {
-        "column_UMmzP3": {
+        "column_xhj6UJ": {
           "type": "column",
           "repeater": "{{ metaobject.items.value }}",
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
             "link_label": "See instructions",
-            "link": "{{ block.repeater.system.url }}",
-            "link_label2": "",
-            "link2": "",
-            "custom_liquid": ""
+            "link": "{{ block.repeater.video_url.value }}"
           }
         }
       },
       "block_order": [
-        "column_UMmzP3"
+        "column_xhj6UJ"
       ],
       "custom_css": [
         ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
@@ -72,7 +69,7 @@
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
+        "padding_top": 0,
         "padding_bottom": 36
       }
     },
@@ -113,7 +110,7 @@
   },
   "order": [
     "rich_text_RcAb8U",
-    "multicolumn_liquid_fNWaw8",
+    "multicolumn_AQjDFf",
     "multicolumn_dNkqYB"
   ]
 }
