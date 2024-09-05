@@ -56,7 +56,7 @@
         "custom_liquid_4iVVqJ": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    <\/h2>\n  <\/div>\n  {% render 'icon-caret' %}\n<\/summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.<\/p>\n<p>Please note, we recommend to have people on site for unloading process.<\/p>\n<a class=\"link\" href=\"{{ product.metafields.custom.installation_instruction.value.url }}\">See instructions<\/a>\n<\/div>\n<\/details>\n<\/div>"
+            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    <\/h2>\n  <\/div>\n  {% render 'icon-caret' %}\n<\/summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.<\/p>\n<p>Please note, we recommend having people on site for the unloading process.<\/p>\n<a class=\"link\" href=\"{{ product.metafields.custom.installation_guide.value.system.url }}\">See instructions<\/a>\n<\/div>\n<\/details>\n<\/div>"
           }
         },
         "icon_with_text_G8HiNt": {
@@ -174,22 +174,12 @@
             "row_content": "<p><em>List of wall mount sizes that is currently in the description would go here<\/em><\/p>",
             "page": ""
           }
-        },
-        "collapsible_row_AdakfC": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Easy and smooth installation",
-            "icon": "check_mark",
-            "row_content": "<p><em>this is currently pulling from the PAGE that was already created for the specific instructions for this product. This can\/should be modified so that it works in both places<\/em><\/p>",
-            "page": "{{ product.metafields.custom.installation_instruction.value }}"
-          }
         }
       },
       "block_order": [
         "collapsible_row_t9QiFb",
         "collapsible_row_ANxKNT",
-        "collapsible_row_KTKq3j",
-        "collapsible_row_AdakfC"
+        "collapsible_row_KTKq3j"
       ],
       "settings": {
         "caption": "alternate way to display the product description - requires metafields\/description cleanup. also recommend making a short version of the title",
@@ -202,8 +192,84 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "rich_text_DHcF6c": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QDjx4h": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and Smooth Installation",
+            "heading_size": "h2"
+          }
+        },
+        "button_4e39ht": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QDjx4h",
+        "button_4e39ht"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_nARHT9": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_cGK6XV": {
+          "type": "column",
+          "repeater": "{{ product.metafields.custom.installation_guide.value.items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_cGK6XV"
+      ],
+      "custom_css": [
+        ".rte iframe {aspect-ratio: 16 \/ 9; width: 100%;}",
+        ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
+        "@media screen and (min-width: 750px) {h3 {font-size: 1.5rem; margin-bottom: 2rem; }}",
+        ".rte {margin-top: auto;}"
+      ],
+      "settings": {
+        "title": "Easy and smooth installation",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "See installation guides",
+        "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     },
     "172322797970b0fe80": {
@@ -217,6 +283,9 @@
       },
       "block_order": [
         "judge_me_reviews_review_widget_dLf9eM"
+      ],
+      "custom_css": [
+        ".scroll-trigger {margin-top: 4rem;}"
       ],
       "settings": {
         "include_margins": true
@@ -414,12 +483,23 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "custom_liquid_4nW9dY": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "main",
     "custom_liquid_8GXLDg",
     "collapsible_content_XeBDNQ",
+    "rich_text_DHcF6c",
+    "multicolumn_nARHT9",
     "172322797970b0fe80",
     "multicolumn",
     "rich_text_6cfyik",
@@ -427,6 +507,7 @@
     "custom_liquid_qbHWkB",
     "rich_text_ViiV8Q",
     "video_j6kc7A",
-    "collapsible_content_BUhxgE"
+    "collapsible_content_BUhxgE",
+    "custom_liquid_4nW9dY"
   ]
 }
