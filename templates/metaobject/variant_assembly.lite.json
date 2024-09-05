@@ -15,7 +15,7 @@
         "text_Hn4igy": {
           "type": "text",
           "settings": {
-            "text": "<h1>Assembly Instructions:<br\/>{{ metaobject.name.value }}<\/h1>"
+            "text": "<h1>Installation Guide:<br\/>{{ metaobject.name.value }}<\/h1>"
           }
         },
         "text_zWfteG": {
