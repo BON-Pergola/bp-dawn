@@ -16,7 +16,7 @@
           "type": "text",
           "source": "{{ metaobject }}",
           "settings": {
-            "text": "<h1>Assembly Overview: {{ metaobject.name.value }} <\/h1>"
+            "text": "<h1>Installation Guides:<br\/>{{ metaobject.name.value }} <\/h1>"
           }
         }
       },
@@ -41,7 +41,7 @@
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
-            "link_label": "See instructions",
+            "link_label": "See installation guide",
             "link": "{{ block.repeater.system.url }}"
           }
         }
