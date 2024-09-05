@@ -69,8 +69,8 @@
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "",
-            "link_label": "See instructions",
-            "link": "{{ block.repeater.video_url.value }}"
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
           }
         }
       },
@@ -103,7 +103,7 @@
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "",
-            "link_label": "See instructions",
+            "link_label": "See installation guide",
             "link": "{{ block.repeater.system.url }}"
           }
         }
