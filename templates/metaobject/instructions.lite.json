@@ -78,9 +78,10 @@
       "blocks": {
         "button_Kttrgk": {
           "type": "button",
+          "source": "{{ metaobject.parent.value }}",
           "settings": {
-            "button_label": "< Back to",
-            "button_link": "",
+            "button_label": "< Back to {{ metaobject.parent.value.name.value }}",
+            "button_link": "{{ metaobject.parent.value.system.url }}",
             "button_style_secondary": false,
             "button_label_2": "",
             "button_link_2": "",
