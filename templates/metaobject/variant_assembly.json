@@ -94,12 +94,12 @@
         "padding_bottom": 36
       }
     },
-    "multicolumn_36EKU7": {
+    "multicolumn_kRjDEr": {
       "type": "multicolumn",
       "blocks": {
-        "column_WikEch": {
+        "column_WfgG4q": {
           "type": "column",
-          "repeater": "{{ metaobject.parent.value.accessory_items.value }}",
+          "repeater": "{{ metaobject.parent.value.accessory_variants.value }}",
           "settings": {
             "title": "{{ block.repeater.name.value }}",
             "text": "",
@@ -109,14 +109,61 @@
         }
       },
       "block_order": [
-        "column_WikEch"
+        "column_WfgG4q"
       ],
       "settings": {
         "title": "{{ metaobject.parent.value.name.value }} Accessories Installation Guides",
         "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 4,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_36EKU7": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_WikEch": {
+          "type": "column",
+          "repeater": "{{ metaobject.parent.value.accessory_products.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        },
+        "column_3FqFQi": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_WikEch",
+        "column_3FqFQi"
+      ],
+      "custom_css": [
+        ".multicolumn-list__item--empty > * {background: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
         "column_alignment": "left",
         "background_style": "primary",
         "button_label": "< Back to {{ metaobject.parent.value.name.value }}",
@@ -124,7 +171,7 @@
         "color_scheme": "scheme-4",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
+        "padding_top": 0,
         "padding_bottom": 36
       }
     }
@@ -132,6 +179,7 @@
   "order": [
     "rich_text_UxhLbx",
     "multicolumn_LFaVcq",
+    "multicolumn_kRjDEr",
     "multicolumn_36EKU7"
   ]
 }
