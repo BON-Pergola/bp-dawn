@@ -42,7 +42,7 @@
             "title": "{{ block.repeater.name.value }}",
             "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
             "link_label": "See instructions",
-            "link": "{{ block.repeater.video_url.value }}"
+            "link": "{{ block.repeater.system.url }}"
           }
         }
       },
