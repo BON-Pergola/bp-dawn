@@ -196,6 +196,53 @@
         "padding_bottom": 48
       }
     },
+    "image_with_text_MDe4MN": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_g9hnzW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and smooth assembly",
+            "heading_size": "h1"
+          }
+        },
+        "text_gbkWpd": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "button_Qd6fUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_g9hnzW",
+        "text_gbkWpd",
+        "button_Qd6fUn"
+      ],
+      "settings": {
+        "image": "{{ product.metafields.custom.installation_guide.value.image.value }}",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "rich_text_DHcF6c": {
       "type": "rich-text",
       "blocks": {
@@ -260,7 +307,7 @@
         "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 4,
+        "columns_desktop": 2,
         "column_alignment": "left",
         "background_style": "none",
         "button_label": "See installation guides",
@@ -392,66 +439,6 @@
         "padding_bottom": 52
       }
     },
-    "rich_text_ViiV8Q": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_VH9iax": {
-          "type": "heading",
-          "settings": {
-            "heading": "Talk about your brand",
-            "heading_size": "h1"
-          }
-        },
-        "text_V7pmmD": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
-          }
-        },
-        "button_3bFPqc": {
-          "type": "button",
-          "settings": {
-            "button_label": "Button label",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_VH9iax",
-        "text_V7pmmD",
-        "button_3bFPqc"
-      ],
-      "custom_css": [
-
-      ],
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "video_j6kc7A": {
-      "type": "video",
-      "settings": {
-        "heading": "Example Assembly video",
-        "heading_size": "h1",
-        "enable_video_looping": true,
-        "video": "{{ product.metafields.pergola.assembly_video.value }}",
-        "video_url": "",
-        "description": "",
-        "full_width": false,
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "collapsible_content_BUhxgE": {
       "type": "collapsible-content",
       "blocks": {
@@ -498,6 +485,7 @@
     "main",
     "custom_liquid_8GXLDg",
     "collapsible_content_XeBDNQ",
+    "image_with_text_MDe4MN",
     "rich_text_DHcF6c",
     "multicolumn_nARHT9",
     "172322797970b0fe80",
@@ -505,8 +493,6 @@
     "rich_text_6cfyik",
     "related-products",
     "custom_liquid_qbHWkB",
-    "rich_text_ViiV8Q",
-    "video_j6kc7A",
     "collapsible_content_BUhxgE",
     "custom_liquid_4nW9dY"
   ]

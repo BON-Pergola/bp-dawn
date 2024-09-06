@@ -66,6 +66,67 @@
         "padding_bottom": 36
       }
     },
+    "multicolumn_fbpnhB": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_3EfiW3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/free-delivery_3.png",
+            "title": "",
+            "text": "<p>Free shipping<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WMrzPn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer-satisfaction.png",
+            "title": "",
+            "text": "<p>50,000+ satisfied customers<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UTTBja": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/refer_1.png",
+            "title": "",
+            "text": "<p>Top customer service<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_3EfiW3",
+        "column_WMrzPn",
+        "column_UTTBja"
+      ],
+      "custom_css": [
+        "img {max-width: 64px; max-height: 64px;}",
+        ".media.media--transparent.media--adapt {width: 64px; height: 64px; margin-left: auto; margin-right: auto; padding: 0 !important;}",
+        ".grid {justify-content: center;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 5,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 80,
+        "padding_bottom": 40
+      }
+    },
     "rich_text_YtdeUF": {
       "type": "rich-text",
       "blocks": {
@@ -201,65 +262,6 @@
         "padding_bottom": 52
       }
     },
-    "multicolumn_BM9kFq": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_Q4J76M": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/529-Hermitage-21_final_cc4.jpg",
-            "title": "Villa Pergola",
-            "text": "<p>Post-to-post maximum span: 13 feet<\/p><p>Wind rating: 80 mph<\/p><p>Snow rating: 15 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
-            "link_label": "Shop Villa Pergola",
-            "link": "shopify:\/\/products\/villa-pergola-motorization-lighting-included-medium-duty"
-          }
-        },
-        "column_LXVyPD": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
-            "title": "Custom Size Pergola",
-            "text": "<p>Post-to-post maximum span: 20 feet<\/p><p>Wind rating: 120 mph<\/p><p>Snow rating: 25\/30 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
-            "link_label": "Pick your Pergola",
-            "link": "shopify:\/\/products\/weatherproof-pergola-motorized-with-lighting"
-          }
-        },
-        "column_UxkNFj": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/3_fceb70f3-06c9-4e77-be51-37c9c9d89193.png",
-            "title": "Accessories",
-            "text": "<p>Wind Resistant Screen\/Shade<\/p><p>110V & 220V Heaters<\/p><p>Slat Fencing, Sliding Glass, <br\/>Smart System, Sensor and more!<\/p>",
-            "link_label": "Shop Accessories",
-            "link": "shopify:\/\/collections\/accessories"
-          }
-        }
-      },
-      "block_order": [
-        "column_Q4J76M",
-        "column_LXVyPD",
-        "column_UxkNFj"
-      ],
-      "custom_css": [
-        "img {border-radius: calc(var(--media-radius) - var(--media-border-width));}"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-4",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "slideshow_WbGqjf": {
       "type": "slideshow",
       "blocks": {
@@ -337,65 +339,63 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "multicolumn_fbpnhB": {
+    "multicolumn_BM9kFq": {
       "type": "multicolumn",
       "blocks": {
-        "column_3EfiW3": {
+        "column_Q4J76M": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/free-delivery_3.png",
-            "title": "",
-            "text": "<p>Free shipping<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/529-Hermitage-21_final_cc4.jpg",
+            "title": "Villa Pergola",
+            "text": "<p>Post-to-post maximum span: 13 feet<\/p><p>Wind rating: 80 mph<\/p><p>Snow rating: 15 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
+            "link_label": "Shop Villa Pergola",
+            "link": "shopify:\/\/products\/villa-pergola-motorization-lighting-included-medium-duty"
           }
         },
-        "column_WMrzPn": {
+        "column_LXVyPD": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/customer-satisfaction.png",
-            "title": "",
-            "text": "<p>50,000+ satisfied customers<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
+            "title": "Custom Size Pergola",
+            "text": "<p>Post-to-post maximum span: 20 feet<\/p><p>Wind rating: 120 mph<\/p><p>Snow rating: 25\/30 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
+            "link_label": "Pick your Pergola",
+            "link": "shopify:\/\/products\/weatherproof-pergola-motorized-with-lighting"
           }
         },
-        "column_UTTBja": {
+        "column_UxkNFj": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/refer_1.png",
-            "title": "",
-            "text": "<p>Top customer service<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/3_fceb70f3-06c9-4e77-be51-37c9c9d89193.png",
+            "title": "Accessories",
+            "text": "<p>Wind Resistant Screen\/Shade<\/p><p>110V & 220V Heaters<\/p><p>Slat Fencing, Sliding Glass, <br\/>Smart System, Sensor and more!<\/p>",
+            "link_label": "Shop Accessories",
+            "link": "shopify:\/\/collections\/accessories"
           }
         }
       },
       "block_order": [
-        "column_3EfiW3",
-        "column_WMrzPn",
-        "column_UTTBja"
+        "column_Q4J76M",
+        "column_LXVyPD",
+        "column_UxkNFj"
       ],
       "custom_css": [
-        "img {max-width: 64px; max-height: 64px;}",
-        ".media.media--transparent.media--adapt {width: 64px; height: 64px; margin-left: auto; margin-right: auto; padding: 0 !important;}",
-        ".grid {justify-content: center;}"
+        "img {border-radius: calc(var(--media-radius) - var(--media-border-width));}"
       ],
       "settings": {
         "title": "",
         "heading_size": "h1",
-        "image_width": "third",
+        "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 5,
+        "columns_desktop": 3,
         "column_alignment": "center",
         "background_style": "none",
         "button_label": "",
         "button_link": "",
-        "color_scheme": "",
+        "color_scheme": "scheme-4",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 80,
-        "padding_bottom": 40
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "image_banner_Ub9Tcy": {
@@ -880,13 +880,13 @@
     "custom_liquid_UqPb8C",
     "custom_liquid_JtYgMD",
     "featured_collection_zVXQ6z",
+    "multicolumn_fbpnhB",
     "rich_text_YtdeUF",
     "page_NUXW9w",
     "multicolumn_LkUnM9",
     "rich_text_pmecRj",
-    "multicolumn_BM9kFq",
     "slideshow_WbGqjf",
-    "multicolumn_fbpnhB",
+    "multicolumn_BM9kFq",
     "image_banner_Ub9Tcy",
     "multicolumn_Crc3iW",
     "multicolumn_fpnmrT",
