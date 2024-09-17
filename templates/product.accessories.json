@@ -137,7 +137,6 @@
     },
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
-      "disabled": true,
       "settings": {
         "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t<\/div>\n<\/div>\n{%- endif -%}",
         "color_scheme": "",
@@ -161,6 +160,7 @@
       "block_order": [
         "collapsible_row_t9QiFb"
       ],
+      "disabled": true,
       "settings": {
         "caption": "alternate way to display the product description - requires metafields\/description cleanup. also recommend making a short version of the title",
         "heading": "{{ product.title }}",
