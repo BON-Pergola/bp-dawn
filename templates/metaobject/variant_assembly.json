@@ -9,6 +9,68 @@
 */
 {
   "sections": {
+    "multicolumn_PryEFt": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_fYWemy": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "Installation Guides",
+            "link": "shopify:\/\/pages\/installation-guides"
+          }
+        },
+        "column_jrbptp": {
+          "type": "column",
+          "source": "{{ metaobject.parent.value }}",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "{{ metaobject.parent.value.name.value }}",
+            "link": "{{ metaobject.parent.value.system.url }}"
+          }
+        },
+        "column_BAx3c7": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ metaobject.name.value }}<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_fYWemy",
+        "column_jrbptp",
+        "column_BAx3c7"
+      ],
+      "custom_css": [
+        "li.grid__item {width: unset; flex-grow: 0; display: inline; max-width: unset;}",
+        ".multicolumn-card__info {padding: 0;}",
+        "a {margin: 0;}",
+        ".grid {display: block;}",
+        "li div,.link,p {display: inline;}",
+        ".content-container:after {display: none;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
     "image_with_text_8jkgPQ": {
       "type": "image-with-text",
       "blocks": {
@@ -244,6 +306,7 @@
     }
   },
   "order": [
+    "multicolumn_PryEFt",
     "image_with_text_8jkgPQ",
     "multicolumn_8nw7Jb",
     "multicolumn_nUxQi7",
