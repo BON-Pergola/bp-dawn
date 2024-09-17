@@ -156,30 +156,10 @@
             "row_content": "<p><em>short 1-2 paragraphs goes here. Don't repeat anything that is in the main product block above the fold (e.g. snow rating etc)<\/em><\/p>",
             "page": ""
           }
-        },
-        "collapsible_row_ANxKNT": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Free stand sizes",
-            "icon": "check_mark",
-            "row_content": "<p><em>List of free standing sizes that is currently in the description would go here<\/em><\/p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_KTKq3j": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Wall mount sizes",
-            "icon": "check_mark",
-            "row_content": "<p><em>List of wall mount sizes that is currently in the description would go here<\/em><\/p>",
-            "page": ""
-          }
         }
       },
       "block_order": [
-        "collapsible_row_t9QiFb",
-        "collapsible_row_ANxKNT",
-        "collapsible_row_KTKq3j"
+        "collapsible_row_t9QiFb"
       ],
       "settings": {
         "caption": "alternate way to display the product description - requires metafields\/description cleanup. also recommend making a short version of the title",
@@ -296,6 +276,7 @@
       "block_order": [
         "column_cGK6XV"
       ],
+      "disabled": true,
       "custom_css": [
         ".rte iframe {aspect-ratio: 16 \/ 9; width: 100%;}",
         ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
@@ -428,6 +409,7 @@
     },
     "custom_liquid_qbHWkB": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}"
@@ -456,6 +438,7 @@
       "block_order": [
         "collapsible_row_jQmcJ7"
       ],
+      "disabled": true,
       "settings": {
         "caption": "",
         "heading": "{{ product.metafields.custom.faq_group.value.name.value }}",
@@ -473,6 +456,7 @@
     },
     "custom_liquid_4nW9dY": {
       "type": "custom-liquid",
+      "disabled": true,
       "settings": {
         "custom_liquid": "",
         "color_scheme": "",
