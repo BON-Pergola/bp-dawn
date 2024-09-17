@@ -9,6 +9,68 @@
 */
 {
   "sections": {
+    "multicolumn_9M4mkE": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_3Bi6gn": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "Installation Guides",
+            "link": "shopify:\/\/pages\/installation-guides"
+          }
+        },
+        "column_RJwQDb": {
+          "type": "column",
+          "source": "{{ metaobject.parent.value }}",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "{{ metaobject.parent.value.name.value }}",
+            "link": "{{ metaobject.parent.value.system.url }}"
+          }
+        },
+        "column_NjkNPz": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ metaobject.name.value }}<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_3Bi6gn",
+        "column_RJwQDb",
+        "column_NjkNPz"
+      ],
+      "custom_css": [
+        "li.grid__item {width: unset; flex-grow: 0; display: inline; max-width: unset;}",
+        ".multicolumn-card__info {padding: 0;}",
+        "a {margin: 0;}",
+        ".grid {display: block;}",
+        "li div,.link, p {display: inline;}",
+        ".content-container:after {display: none;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
     "image_with_text_8jkgPQ": {
       "type": "image-with-text",
       "blocks": {
@@ -43,8 +105,8 @@
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
         "content_layout": "no-overlap",
-        "section_color_scheme": "scheme-4",
-        "color_scheme": "scheme-4",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
         "image_behavior": "none",
         "mobile_content_alignment": "left",
         "padding_top": 36,
@@ -144,6 +206,7 @@
       "block_order": [
         "column_4HXqrF"
       ],
+      "disabled": true,
       "settings": {
         "title": "More {{ metaobject.parent.value.name.value }} Installation Guides",
         "heading_size": "h2",
@@ -178,6 +241,7 @@
       "block_order": [
         "column_WfgG4q"
       ],
+      "disabled": true,
       "settings": {
         "title": "{{ metaobject.parent.value.name.value }} Accessories Installation Guides",
         "heading_size": "h2",
@@ -200,6 +264,7 @@
       "blocks": {
         "column_WikEch": {
           "type": "column",
+          "disabled": true,
           "repeater": "{{ metaobject.parent.value.accessory_products.value }}",
           "settings": {
             "title": "{{ block.repeater.name.value }}",
@@ -244,6 +309,7 @@
     }
   },
   "order": [
+    "multicolumn_9M4mkE",
     "image_with_text_8jkgPQ",
     "multicolumn_8nw7Jb",
     "multicolumn_nUxQi7",

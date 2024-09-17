@@ -223,7 +223,7 @@
       },
       "scheme-13571ba9-2397-4f48-b908-508c2066649c": {
         "settings": {
-          "background": "{{ shop.brand.colors.secondary[1].background }}",
+          "background": "#f1f1f1",
           "background_gradient": "",
           "text": "{{ shop.brand.colors.secondary[0].foreground }}",
           "button": "{{ shop.brand.colors.primary[0].background }}",
