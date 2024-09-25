@@ -45,6 +45,28 @@
         "show_text_below": true
       }
     },
+    "rich_text_DhBFkM": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Y7KePB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your outdoor haven should meet your exact specifications. Work with the experienced Bon Pergola team to bring your plans to life. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Y7KePB"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "172728365813d3aec4": {
       "type": "apps",
       "blocks": {
@@ -62,6 +84,29 @@
         "include_margins": true
       }
     },
+    "rich_text_eNkMCj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gDJ7Mp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find Inspiration",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gDJ7Mp"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "custom_liquid_Jpt8AB": {
       "type": "custom-liquid",
       "settings": {
@@ -75,7 +120,9 @@
   "order": [
     "main",
     "image_banner_qqTXRk",
+    "rich_text_DhBFkM",
     "172728365813d3aec4",
+    "rich_text_eNkMCj",
     "custom_liquid_Jpt8AB"
   ]
 }
