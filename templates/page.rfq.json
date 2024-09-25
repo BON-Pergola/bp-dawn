@@ -11,9 +11,38 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
+      }
+    },
+    "image_banner_qqTXRk": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_iyXxfb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Design your perfect pergola",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iyXxfb"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/bp-rfq-page-banner.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
       }
     },
     "172728365813d3aec4": {
@@ -32,10 +61,21 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "custom_liquid_Jpt8AB": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> <div class=\"wdt_gallery\" gallery_id=\"931\"></div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "main",
-    "172728365813d3aec4"
+    "image_banner_qqTXRk",
+    "172728365813d3aec4",
+    "custom_liquid_Jpt8AB"
   ]
 }
