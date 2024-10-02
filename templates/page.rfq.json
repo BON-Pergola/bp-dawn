@@ -51,12 +51,24 @@
         "text_Y7KePB": {
           "type": "text",
           "settings": {
-            "text": "<p>Your outdoor haven should meet your exact specifications. Work with the experienced Bon Pergola team to bring your plans to life. </p>"
+            "text": "<p>Your outdoor haven should meet your exact specifications. Work with the experienced Bon Pergola team to bring your plans to life. </p><p>Questions? Give us a call.</p>"
+          }
+        },
+        "button_yTMUXM": {
+          "type": "button",
+          "settings": {
+            "button_label": "(949) 716-3678",
+            "button_link": "tel:+19497163678",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
           }
         }
       },
       "block_order": [
-        "text_Y7KePB"
+        "text_Y7KePB",
+        "button_yTMUXM"
       ],
       "settings": {
         "desktop_content_position": "center",
