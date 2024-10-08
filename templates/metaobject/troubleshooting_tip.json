@@ -8,6 +8,48 @@
 * ------------------------------------------------------------
 */
 {
-  "sections": {},
-  "order": []
+  "sections": {
+    "rich_text_bN3q8H": {
+      "type": "rich-text",
+      "blocks": {
+        "text_JWewGp": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>{{ metaobject.issue.value }}</h1>"
+          }
+        },
+        "text_cat89F": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ metaobject.video.value.video_embed.value }}</p>"
+          }
+        },
+        "text_Cc3zDV": {
+          "type": "text",
+          "settings": {
+            "text": "{{ metaobject.body | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "text_JWewGp",
+        "text_cat89F",
+        "text_Cc3zDV"
+      ],
+      "custom_css": [
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "rich_text_bN3q8H"
+  ]
 }
