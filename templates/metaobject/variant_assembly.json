@@ -95,7 +95,8 @@
         "button_fhPY7F"
       ],
       "custom_css": [
-        "h1 em {display: block; font-style: normal; text-transform: uppercase; font-size: 50%;}"
+        "h1 em {display: block; font-style: normal; text-transform: uppercase; font-size: 50%;}",
+        ".image-with-text__media-item:has(.placeholder),.button[aria-disabled=\"true\"] {display: none;}"
       ],
       "settings": {
         "image": "{{ metaobject.parent.value.image.value }}",
@@ -105,8 +106,8 @@
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
         "content_layout": "no-overlap",
-        "section_color_scheme": "scheme-4",
-        "color_scheme": "scheme-4",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
         "image_behavior": "none",
         "mobile_content_alignment": "left",
         "padding_top": 36,
@@ -192,7 +193,7 @@
     "custom_liquid_iHVnQM": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{% if metaobject.troubleshooting.value.count > 0 %}\n<div class=\"page-width center\">\n<h2 class=\"h1\">Troubleshooting</h2>\n</div>\n{% endif %}",
+        "custom_liquid": "{% if metaobject.troubleshooting.value.count > 0 %}\n<div class=\"page-width center\">\n<h2 class=\"h1\">Troubleshooting</h2>\n</div>\n{% else %}\n{% style %}\n#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }}+.section {\ndisplay: none;\n}\n{% endstyle %}\n{% endif %}",
         "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
         "padding_top": 20,
         "padding_bottom": 4

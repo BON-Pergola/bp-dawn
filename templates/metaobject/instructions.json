@@ -73,6 +73,15 @@
         "padding_bottom": 36
       }
     },
+    "custom_liquid_BFyCRy": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless metaobject.accessory_variants.value.count == 0 %}\n<div class=\"page-width center\">\n<h2>Accessories</h2>\n</div>\n{% endunless %}",
+        "color_scheme": "scheme-4",
+        "padding_top": 20,
+        "padding_bottom": 4
+      }
+    },
     "multicolumn_tN7XEC": {
       "type": "multicolumn",
       "blocks": {
@@ -94,42 +103,6 @@
         ".multicolumn-list__item--empty > * {background: unset;}"
       ],
       "settings": {
-        "title": "Accessories Installation Guides: {{ metaobject.name.value }}",
-        "heading_size": "h2",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-4",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 20
-      }
-    },
-    "multicolumn_dNkqYB": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_kGgDUT": {
-          "type": "column",
-          "settings": {
-            "title": "",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_kGgDUT"
-      ],
-      "custom_css": [
-        ".multicolumn-list__item--empty > * {background: unset;}"
-      ],
-      "settings": {
         "title": "",
         "heading_size": "h2",
         "image_width": "full",
@@ -142,15 +115,15 @@
         "color_scheme": "scheme-4",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 0,
-        "padding_bottom": 52
+        "padding_top": 4,
+        "padding_bottom": 20
       }
     }
   },
   "order": [
     "rich_text_RcAb8U",
     "multicolumn_AQjDFf",
-    "multicolumn_tN7XEC",
-    "multicolumn_dNkqYB"
+    "custom_liquid_BFyCRy",
+    "multicolumn_tN7XEC"
   ]
 }
