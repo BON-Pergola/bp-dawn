@@ -17,6 +17,57 @@
         "padding_bottom": 28
       }
     },
+    "multicolumn_WKcfFz": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_X7yzyX": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "Installation Guides",
+            "link": "shopify://pages/installation-guides"
+          }
+        },
+        "column_xdLpke": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>Troubleshooting</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_X7yzyX",
+        "column_xdLpke"
+      ],
+      "custom_css": [
+        "li.grid__item {width: unset; flex-grow: 0; display: inline; max-width: unset;}",
+        ".multicolumn-card__info {padding: 0;}",
+        "a {margin: 0;}",
+        ".grid {display: block;}",
+        "li div,.link,p {display: inline;}",
+        ".content-container:after {display: none;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
     "rich_text_et6RjC": {
       "type": "rich-text",
       "blocks": {
@@ -43,10 +94,14 @@
       "type": "custom-liquid",
       "custom_css": [
         ".grid__item iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
-        ".grid_item {display: flex; flex-direction: column;}"
+        ".grid__item {background-color: #f1f1f1; padding: 2rem;}",
+        ".grid__item,.content {display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between;}",
+        ".content {flex: 1 1 66%;}",
+        ".video {flex: 1 1 33%;}",
+        ".content > * {margin: 1rem 0;}"
       ],
       "settings": {
-        "custom_liquid": "{% assign guides = pages['installation-guides'].metafields.guides %}\n{% assign guides_array = null | sort %}\n{% assign tips_array = null | sort %}\n\n{% for product in guides.pergolas.value %}\n{% for item in product.items.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% for item in product.accessory_variants.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% endfor %}\n\n{% assign guides_array = guides_array | uniq %}\n\n{% for guide in guides_array %}\n{% for item in guide.troubleshooting.value %}\n{% assign tip = item | sort %}\n{% assign tips_array = tips_array | concat: tip %}\n{% endfor %}\n{% endfor %}\n\n{% assign tips_array = tips_array | uniq %}\n<div class=\"page-width\">\n<div class=\"grid grid--2-col grid--3-col-desktop\">\n\n{% for tip in tips_array %}\n\t<div class=\"grid__item\">\n{{ tip.video.value.video_embed }}\n<div class=\"rte\">\n<h2 class=\"h3\">{{ tip.issue }}</h2>\n<p>{{ tip.body | metafield_tag | strip_html | truncate: 100  }}</p>\n</div>\n<a class=\"button button--primary\" href=\"{{ tip.system.url }}\">See tip</a>\n</div>\n\n{% endfor %}\n</div>\n</div>",
+        "custom_liquid": "{% assign guides = pages['installation-guides'].metafields.guides %}\n{% assign guides_array = null | sort %}\n{% assign tips_array = null | sort %}\n\n{% for product in guides.pergolas.value %}\n{% for item in product.items.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% for item in product.accessory_variants.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% endfor %}\n\n{% assign guides_array = guides_array | uniq %}\n\n{% for guide in guides_array %}\n{% for item in guide.troubleshooting.value %}\n{% assign tip = item | sort %}\n{% assign tips_array = tips_array | concat: tip %}\n{% endfor %}\n{% endfor %}\n\n{% assign tips_array = tips_array | uniq %}\n<div class=\"page-width\">\n<div class=\"grid grid--1-col grid--3-col-desktop\">\n\n{% for tip in tips_array %}\n\t<div class=\"grid__item\">\n<div class=\"video\">{{ tip.video.value.video_embed }}\n</div>\n<div class=\"content\">\n<h2 class=\"h3\">{{ tip.issue }}</h2>\n<p>{{ tip.body | metafield_tag | strip_html | truncate: 100  }}</p>\n<a class=\"button button--primary\" href=\"{{ tip.system.url }}\">See tip</a>\n</div>\n</div>\n\n{% endfor %}\n</div>\n</div>",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -55,6 +110,7 @@
   },
   "order": [
     "main",
+    "multicolumn_WKcfFz",
     "rich_text_et6RjC",
     "custom_liquid_QU9Pii"
   ]
