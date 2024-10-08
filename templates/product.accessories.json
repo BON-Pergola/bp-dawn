@@ -204,7 +204,8 @@
         "button_Qd6fUn"
       ],
       "custom_css": [
-        ".gradient:has(.placeholder) {display: none;}"
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
       ],
       "settings": {
         "image": "{{ product.metafields.guide.product.value.image.value }}",
@@ -246,7 +247,8 @@
         "button_aGAxrk"
       ],
       "custom_css": [
-        ".gradient:has(.placeholder) {display: none;}"
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
       ],
       "settings": {
         "image": "{{ product.metafields.guide.variant.value.parent.value.image.value }}",
