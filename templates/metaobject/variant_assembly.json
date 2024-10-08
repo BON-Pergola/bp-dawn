@@ -207,9 +207,9 @@
           "repeater": "{{ metaobject.troubleshooting.value }}",
           "settings": {
             "title": "{{ block.repeater.issue.value }}",
-            "text": "<p>{{ block.repeater.video.value.video_embed.value }}</p>{{ block.repeater.body | metafield_tag }}",
-            "link_label": "",
-            "link": ""
+            "text": "",
+            "link_label": "Troubleshoot this",
+            "link": "{{ block.repeater.system.url }}"
           }
         }
       },

@@ -76,7 +76,7 @@
     "custom_liquid_BFyCRy": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{{ metaobject.accessory_variants.count }}\n{% unless metaobject.accessory_variants.value.count == 0 %}\n<div class=\"page-width center\">\n<h2>Accessories</h2>\n</div>\n{% endunless %}",
+        "custom_liquid": "{% unless metaobject.accessory_variants.value == blank %}\n<div class=\"page-width center\">\n<h2>Accessories</h2>\n</div>\n{% endunless %}",
         "color_scheme": "scheme-4",
         "padding_top": 20,
         "padding_bottom": 4
