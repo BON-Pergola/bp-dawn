@@ -190,28 +190,21 @@
             "heading_size": "h1"
           }
         },
-        "text_gbkWpd": {
-          "type": "text",
-          "settings": {
-            "text": "",
-            "text_style": "body"
-          }
-        },
         "button_Qd6fUn": {
           "type": "button",
           "settings": {
             "button_label": "See installation guide",
-            "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
+            "button_link": "{{ product.metafields.guide.product.value.system.url }}",
             "button_style_secondary": false
           }
         }
       },
       "block_order": [
         "heading_g9hnzW",
-        "text_gbkWpd",
         "button_Qd6fUn"
       ],
       "settings": {
+        "image": "{{ product.metafields.guide.product.value.image.value }}",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
