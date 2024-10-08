@@ -38,10 +38,24 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "custom_liquid_QU9Pii": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".grid__item iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
+        ".grid_item {display: flex; flex-direction: column;}"
+      ],
+      "settings": {
+        "custom_liquid": "{% assign guides = pages['installation-guides'].metafields.guides %}\n{% assign guides_array = null | sort %}\n{% assign tips_array = null | sort %}\n\n{% for product in guides.pergolas.value %}\n{% for item in product.items.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% for item in product.accessory_variants.value %}\n{% assign guide = item | sort %}\n{% assign guides_array = guides_array | concat: guide %}\n{% endfor %}\n{% endfor %}\n\n{% assign guides_array = guides_array | uniq %}\n\n{% for guide in guides_array %}\n{% for item in guide.troubleshooting.value %}\n{% assign tip = item | sort %}\n{% assign tips_array = tips_array | concat: tip %}\n{% endfor %}\n{% endfor %}\n\n{% assign tips_array = tips_array | uniq %}\n<div class=\"page-width\">\n<div class=\"grid grid--2-col grid--3-col-desktop\">\n\n{% for tip in tips_array %}\n\t<div class=\"grid__item\">\n{{ tip.video.value.video_embed }}\n<div class=\"rte\">\n<h2 class=\"h3\">{{ tip.issue }}</h2>\n<p>{{ tip.body | metafield_tag | strip_html | truncate: 100  }}</p>\n</div>\n<a class=\"button button--primary\" href=\"{{ tip.system.url }}\">See tip</a>\n</div>\n\n{% endfor %}\n</div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "main",
-    "rich_text_et6RjC"
+    "rich_text_et6RjC",
+    "custom_liquid_QU9Pii"
   ]
 }
