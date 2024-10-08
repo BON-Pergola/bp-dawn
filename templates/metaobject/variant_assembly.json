@@ -100,7 +100,7 @@
       "settings": {
         "image": "{{ metaobject.parent.value.image.value }}",
         "height": "adapt",
-        "desktop_image_width": "small",
+        "desktop_image_width": "medium",
         "layout": "image_first",
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
@@ -216,15 +216,14 @@
         "column_Ln7gYW"
       ],
       "custom_css": [
-        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
-        "h3 {min-height: 54px;}"
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}"
       ],
       "settings": {
         "title": "",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 3,
+        "columns_desktop": 2,
         "column_alignment": "left",
         "background_style": "none",
         "button_label": "",
@@ -307,16 +306,6 @@
     "multicolumn_36EKU7": {
       "type": "multicolumn",
       "blocks": {
-        "column_WikEch": {
-          "type": "column",
-          "repeater": "{{ metaobject.parent.value.accessory_products.value }}",
-          "settings": {
-            "title": "{{ block.repeater.name.value }}",
-            "text": "",
-            "link_label": "See installation guide",
-            "link": "{{ block.repeater.system.url }}"
-          }
-        },
         "column_3FqFQi": {
           "type": "column",
           "settings": {
@@ -328,7 +317,6 @@
         }
       },
       "block_order": [
-        "column_WikEch",
         "column_3FqFQi"
       ],
       "custom_css": [
