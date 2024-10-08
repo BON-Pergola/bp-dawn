@@ -16,7 +16,7 @@
           "type": "text",
           "source": "{{ metaobject }}",
           "settings": {
-            "text": "<h1>Installation Guides:<br\/>{{ metaobject.name.value }} <\/h1>"
+            "text": "<h1>Installation Guides:<br/>{{ metaobject.name.value }} </h1>"
           }
         }
       },
@@ -40,7 +40,7 @@
           "repeater": "{{ metaobject.items.value }}",
           "settings": {
             "title": "{{ block.repeater.name.value }}",
-            "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
+            "text": "<p>{{ block.repeater.video_main.value.video_embed.value }}</p>",
             "link_label": "See installation guide",
             "link": "{{ block.repeater.system.url }}"
           }
@@ -51,7 +51,7 @@
       ],
       "custom_css": [
         ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
-        ".rte iframe {aspect-ratio: 16 \/ 9; width: 100%;}",
+        ".rte iframe {aspect-ratio: 16 / 9; width: 100%;}",
         ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
         "@media screen and (min-width: 750px) {h3 {font-size: 2.25rem; margin-bottom: 2rem; }}",
         ".rte {margin-top: auto;}"
@@ -113,16 +113,6 @@
     "multicolumn_dNkqYB": {
       "type": "multicolumn",
       "blocks": {
-        "column_tNNqqa": {
-          "type": "column",
-          "repeater": "{{ metaobject.accessory_products.value }}",
-          "settings": {
-            "title": "{{ block.repeater.name.value }}",
-            "text": "",
-            "link_label": "See installation guide",
-            "link": "{{ block.repeater.system.url }}"
-          }
-        },
         "column_kGgDUT": {
           "type": "column",
           "settings": {
@@ -134,7 +124,6 @@
         }
       },
       "block_order": [
-        "column_tNNqqa",
         "column_kGgDUT"
       ],
       "custom_css": [
