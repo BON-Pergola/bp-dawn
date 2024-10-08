@@ -13,7 +13,7 @@
       "type": "main-product",
       "blocks": {
         "judge_me_reviews_preview_badge_DdydKB": {
-          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
           }
         },
@@ -57,7 +57,7 @@
           "type": "custom_liquid",
           "disabled": true,
           "settings": {
-            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    <\/h2>\n  <\/div>\n  {% render 'icon-caret' %}\n<\/summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.<\/p>\n<p>Please note, we recommend having people on site for the unloading process.<\/p>\n<a class=\"link\" href=\"{{ product.metafields.custom.installation_guide.value.system.url }}\">See instructions<\/a>\n<\/div>\n<\/details>\n<\/div>"
+            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    </h2>\n  </div>\n  {% render 'icon-caret' %}\n</summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.</p>\n<p>Please note, we recommend having people on site for the unloading process.</p>\n<a class=\"link\" href=\"{{ product.metafields.custom.installation_guide.value.system.url }}\">See instructions</a>\n</div>\n</details>\n</div>"
           }
         },
         "icon_with_text_G8HiNt": {
@@ -90,7 +90,7 @@
           "type": "custom_liquid",
           "disabled": true,
           "settings": {
-            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{%- if awards != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n<\/span>\n<\/li>\n\n{%- endfor -%}\n<\/ul>\n{%- endif -%}"
+            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{%- if awards != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
           }
         },
         "icon_with_text_F9hepQ": {
@@ -142,7 +142,7 @@
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t<\/div>\n<\/div>\n{%- endif -%}",
+        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -156,7 +156,7 @@
           "settings": {
             "heading": "Description",
             "icon": "check_mark",
-            "row_content": "<p><em>short 1-2 paragraphs goes here. Don't repeat anything that is in the main product block above the fold (e.g. snow rating etc)<\/em><\/p>",
+            "row_content": "<p><em>short 1-2 paragraphs goes here. Don't repeat anything that is in the main product block above the fold (e.g. snow rating etc)</em></p>",
             "page": ""
           }
         }
@@ -166,7 +166,7 @@
       ],
       "disabled": true,
       "settings": {
-        "caption": "alternate way to display the product description - requires metafields\/description cleanup. also recommend making a short version of the title",
+        "caption": "alternate way to display the product description - requires metafields/description cleanup. also recommend making a short version of the title",
         "heading": "{{ product.title }}",
         "heading_size": "h1",
         "heading_alignment": "center",
@@ -212,7 +212,6 @@
         "button_Qd6fUn"
       ],
       "settings": {
-        "image": "{{ product.metafields.custom.installation_guide.value.image.value }}",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -263,52 +262,11 @@
         "padding_bottom": 52
       }
     },
-    "multicolumn_nARHT9": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_cGK6XV": {
-          "type": "column",
-          "repeater": "{{ product.metafields.custom.installation_guide.value.items.value }}",
-          "settings": {
-            "title": "{{ block.repeater.name.value }}",
-            "text": "<p>{{ block.repeater.youtube_embed.value }}<\/p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_cGK6XV"
-      ],
-      "disabled": true,
-      "custom_css": [
-        ".rte iframe {aspect-ratio: 16 \/ 9; width: 100%;}",
-        ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
-        "@media screen and (min-width: 750px) {h3 {font-size: 1.5rem; margin-bottom: 2rem; }}",
-        ".rte {margin-top: auto;}"
-      ],
-      "settings": {
-        "title": "Easy and smooth installation",
-        "heading_size": "h2",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 2,
-        "column_alignment": "left",
-        "background_style": "none",
-        "button_label": "See installation guides",
-        "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
-        "color_scheme": "scheme-4",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
-    },
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
         "judge_me_reviews_review_widget_dLf9eM": {
-          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
           }
         }
@@ -332,7 +290,7 @@
           "settings": {
             "image": "{{ block.repeater.media.value }}",
             "title": "",
-            "text": "<p>{{ block.repeater.name.value }}<\/p>",
+            "text": "<p>{{ block.repeater.name.value }}</p>",
             "link_label": "",
             "link": ""
           }
@@ -375,7 +333,7 @@
         "text_TmyLah": {
           "type": "text",
           "settings": {
-            "text": "<p>Quality aluminum-louvered pergolas are designed to last a long time and resist rust while protecting your family, appliances, and furniture.<\/p>"
+            "text": "<p>Quality aluminum-louvered pergolas are designed to last a long time and resist rust while protecting your family, appliances, and furniture.</p>"
           }
         }
       },
@@ -419,7 +377,7 @@
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}"
       ],
       "settings": {
-        "custom_liquid": "<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>",
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -434,7 +392,7 @@
           "settings": {
             "heading": "{{ block.repeater.question.value }}",
             "icon": "check_mark",
-            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}<\/p>",
+            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}</p>",
             "page": ""
           }
         }
@@ -475,7 +433,6 @@
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",
     "rich_text_DHcF6c",
-    "multicolumn_nARHT9",
     "172322797970b0fe80",
     "multicolumn",
     "rich_text_6cfyik",
