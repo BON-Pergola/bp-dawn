@@ -84,11 +84,18 @@
           "settings": {
             "text": "<p>{{ metaobject.video.value.video_embed.value }}</p>"
           }
+        },
+        "text_pWAGWh": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>{{ metaobject.document | metafield_tag }}</strong></p>"
+          }
         }
       },
       "block_order": [
         "text_JWewGp",
-        "text_cat89F"
+        "text_cat89F",
+        "text_pWAGWh"
       ],
       "custom_css": [
         ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}"
