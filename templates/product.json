@@ -219,6 +219,10 @@
         "heading_g9hnzW",
         "button_Qd6fUn"
       ],
+      "custom_css": [
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+      ],
       "settings": {
         "image": "{{ product.metafields.guide.product.value.image.value }}",
         "height": "adapt",
