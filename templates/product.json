@@ -286,14 +286,16 @@
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
-        "judge_me_reviews_review_widget_dLf9eM": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "okendo_reviews_widget_jUCbYN": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
           "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
           }
         }
       },
       "block_order": [
-        "judge_me_reviews_review_widget_dLf9eM"
+        "okendo_reviews_widget_jUCbYN"
       ],
       "custom_css": [
         ".scroll-trigger {margin-top: 4rem;}"
