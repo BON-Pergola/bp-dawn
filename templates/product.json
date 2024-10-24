@@ -12,9 +12,10 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "judge_me_reviews_preview_badge_DdydKB": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "okendo_star_rating_mE9zmy": {
+          "type": "shopify://apps/okendo/blocks/star-rating/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
           "settings": {
+            "product": "{{product}}"
           }
         },
         "title": {
@@ -103,7 +104,7 @@
         }
       },
       "block_order": [
-        "judge_me_reviews_preview_badge_DdydKB",
+        "okendo_star_rating_mE9zmy",
         "title",
         "caption",
         "price",
