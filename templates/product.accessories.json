@@ -1,20 +1,21 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "main-product",
       "blocks": {
-        "judge_me_reviews_preview_badge_DdydKB": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "okendo_star_rating_Kcfxp4": {
+          "type": "shopify://apps/okendo/blocks/star-rating/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
           "settings": {
+            "product": "{{product}}"
           }
         },
         "title": {
@@ -107,7 +108,7 @@
         }
       },
       "block_order": [
-        "judge_me_reviews_preview_badge_DdydKB",
+        "okendo_star_rating_Kcfxp4",
         "title",
         "caption",
         "price",
@@ -305,14 +306,16 @@
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
-        "judge_me_reviews_review_widget_dLf9eM": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "okendo_reviews_widget_ypGhPe": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
           "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
           }
         }
       },
       "block_order": [
-        "judge_me_reviews_review_widget_dLf9eM"
+        "okendo_reviews_widget_ypGhPe"
       ],
       "custom_css": [
         ".scroll-trigger {margin-top: 4rem;}"
