@@ -139,7 +139,7 @@
       "settings": {
         "caption": "",
         "heading": "{{ product.title }}",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "heading_alignment": "center",
         "layout": "none",
         "color_scheme": "",
