@@ -237,6 +237,43 @@
         "padding_bottom": 36
       }
     },
+    "slideshow_txWKF6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_ieTbni": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.custom.features.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_ieTbni"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
@@ -256,45 +293,6 @@
       ],
       "settings": {
         "include_margins": true
-      }
-    },
-    "multicolumn": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_6MPyTa": {
-          "type": "column",
-          "repeater": "{{ product.metafields.custom.features.value }}",
-          "settings": {
-            "image": "{{ block.repeater.media.value }}",
-            "title": "",
-            "text": "<p>{{ block.repeater.name.value }}</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_6MPyTa"
-      ],
-      "custom_css": [
-        ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
-        ".multicolumn-card__info {padding: 1rem;}"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 1,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-1",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     },
     "custom_liquid_qbHWkB": {
@@ -371,8 +369,8 @@
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
+    "slideshow_txWKF6",
     "172322797970b0fe80",
-    "multicolumn",
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
     "related-products"
