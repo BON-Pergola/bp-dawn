@@ -176,6 +176,14 @@
         "settings": {
           "show_preview_data": false
         }
+      },
+      "17309853810776502128": {
+        "type": "shopify://apps/pify-form-builder-contact-form/blocks/app-embed/0b1d894b-0f30-4027-8d73-7171ce29b1be",
+        "disabled": false,
+        "settings": {
+          "custom_liquid_css": "",
+          "custom_liquid_js": ""
+        }
       }
     },
     "color_schemes": {
