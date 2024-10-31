@@ -151,12 +151,69 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "rich_text_6ar6jc": {
+      "type": "rich-text",
+      "blocks": {
+        "text_z9zdUR": {
+          "type": "text",
+          "settings": {
+            "text": "{{ metaobject.lead_time_alert | metafield_tag }}"
+          }
+        },
+        "button_wDT7tw": {
+          "type": "button",
+          "settings": {
+            "button_label": "Go custom",
+            "button_link": "shopify://pages/request-for-quote",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_z9zdUR",
+        "button_wDT7tw"
+      ],
+      "custom_css": [
+        ".metafield-rich_text_field {font-size: 3rem; text-wrap: balance;}",
+        ".rich-text__blocks {max-width: unset;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "1730392487c1df039a": {
+      "type": "apps",
+      "blocks": {
+        "wdt_responsive_image_gallery_app_block_fnjJwE": {
+          "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
+          "settings": {
+            "wdt_image_code": ""
+          }
+        }
+      },
+      "block_order": [
+        "wdt_responsive_image_gallery_app_block_fnjJwE"
+      ],
+      "settings": {
+        "include_margins": true
+      }
     }
   },
   "order": [
     "rich_text_N9NxXJ",
     "slideshow_Vy4PqB",
     "rich_text_xgNjRW",
-    "multirow_BX6wGj"
+    "multirow_BX6wGj",
+    "rich_text_6ar6jc",
+    "1730392487c1df039a"
   ]
 }
