@@ -190,21 +190,13 @@
         "padding_bottom": 52
       }
     },
-    "1730392487c1df039a": {
-      "type": "apps",
-      "blocks": {
-        "wdt_responsive_image_gallery_app_block_Fckf9e": {
-          "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
-          "settings": {
-            "wdt_image_code": "test"
-          }
-        }
-      },
-      "block_order": [
-        "wdt_responsive_image_gallery_app_block_Fckf9e"
-      ],
+    "custom_liquid_Gg8Rg4": {
+      "type": "custom-liquid",
       "settings": {
-        "include_margins": true
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ metaobject.gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     }
   },
@@ -214,6 +206,6 @@
     "rich_text_xgNjRW",
     "multirow_BX6wGj",
     "rich_text_6ar6jc",
-    "1730392487c1df039a"
+    "custom_liquid_Gg8Rg4"
   ]
 }
