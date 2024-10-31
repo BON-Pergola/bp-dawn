@@ -193,15 +193,15 @@
     "1730392487c1df039a": {
       "type": "apps",
       "blocks": {
-        "wdt_responsive_image_gallery_app_block_fnjJwE": {
+        "wdt_responsive_image_gallery_app_block_Fckf9e": {
           "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
           "settings": {
-            "wdt_image_code": ""
+            "wdt_image_code": "test"
           }
         }
       },
       "block_order": [
-        "wdt_responsive_image_gallery_app_block_fnjJwE"
+        "wdt_responsive_image_gallery_app_block_Fckf9e"
       ],
       "settings": {
         "include_margins": true
