@@ -1,3 +1,7 @@
+{%- comment -%} 
+CDA FILE CUSTOMIZATIONS
+- 10/24/24 custom liquid block + render it + check for content before marking multicolumn-list__item--empty
+{%- endcomment -%}
 {{ 'section-multicolumn.css' | asset_url | stylesheet_tag }}
 {{ 'component-slider.css' | asset_url | stylesheet_tag }}
 
@@ -58,11 +62,14 @@
         -%}
         {%- for block in section.blocks -%}
           {%- assign empty_column = '' -%}
+          {%- comment -%} Custom 10/24/24 {%- endcomment -%}
           {%- if block.settings.image == blank
             and block.settings.title == blank
+            and block.settings.custom_liquid == blank
             and block.settings.text == blank
             and block.settings.link_label == blank
           -%}
+            {%- comment -%} End Custom 10/24/24 {%- endcomment -%}
             {%- assign empty_column = ' multicolumn-list__item--empty' -%}
           {%- endif -%}
 
@@ -76,6 +83,11 @@
             {% endif %}
           >
             <div class="multicolumn-card content-container">
+              {%- comment -%} Custom 10/24/24 {%- endcomment -%}
+              {%- if block.settings.custom_liquid != blank and block.settings.liquid_location == 'media' -%}
+                {{  block.settings.custom_liquid }}
+              {%- endif -%}
+              {%- comment -%} End Custom 10/24/24 {%- endcomment -%}
               {%- if block.settings.image != blank -%}
                 {% if section.settings.image_ratio == 'adapt' or section.settings.image_ratio == 'circle' %}
                   {% assign spaced_image = true %}
@@ -119,17 +131,30 @@
                 </div>
               {%- endif -%}
               <div class="multicolumn-card__info">
+                {%- comment -%} Custom 10/24/24 {%- endcomment -%}
+                {%- if block.settings.custom_liquid != blank and block.settings.liquid_location == 'heading' -%}
+                  {{  block.settings.custom_liquid }}
+                {%- endif -%}
+                {%- comment -%} End Custom 10/24/24 {%- endcomment -%}
                 {%- if block.settings.title != blank -%}
                   <h3 class="inline-richtext">{{ block.settings.title }}</h3>
                 {%- endif -%}
+                {%- comment -%} Custom 10/24/24 {%- endcomment -%}
+                {%- if block.settings.custom_liquid != blank and block.settings.liquid_location == 'text' -%}
+                  {{  block.settings.custom_liquid }}
+                {%- endif -%}
+                {%- comment -%} End Custom 10/24/24 {%- endcomment -%}
                 {%- if block.settings.text != blank -%}
                   <div class="rte">{{ block.settings.text }}</div>
                 {%- endif -%}
-              {%- comment -%} Custom 8/27/24 {%- endcomment -%}
-              <div class="banner__buttons banner__buttons--multiple">
+                {%- comment -%} Custom 10/24/24 {%- endcomment -%}
+                {%- if block.settings.custom_liquid != blank and block.settings.liquid_location == 'link' -%}
+                  {{  block.settings.custom_liquid }}
+                {%- endif -%}
+                {%- comment -%} End Custom 10/24/24 {%- endcomment -%}
                 {%- if block.settings.link_label != blank -%}
                   <a
-                    class="button button--primary"
+                    class="link animate-arrow"
                     {% if block.settings.link == blank %}
                       role="link" aria-disabled="true"
                     {% else %}
@@ -137,23 +162,11 @@
                     {% endif %}
                   >
                     {{- block.settings.link_label | escape -}}
-                 </a>
-                {%- endif -%}
-                {%- if block.settings.link_label2 != blank -%}
-                  <a
-                    class="button button--secondary"
-                    {% if block.settings.link == blank %}
-                      role="link" aria-disabled="true"
-                    {% else %}
-                      href="{{ block.settings.link2 }}"
-                    {% endif %}
-                  >
-                    {{- block.settings.link_label2 | escape -}}
+                    <span class="svg-wrapper"
+                      ><span class="icon-wrap">&nbsp;{{ 'icon-arrow.svg' | inline_asset_content }}</span></span
+                    >
                   </a>
                 {%- endif -%}
-            </div>
-                	{{ block.settings.custom_liquid }}
-                {%- comment -%} End Custom 8/27/24 {%- endcomment -%}
               </div>
             </div>
           </li>
@@ -168,7 +181,7 @@
             name="previous"
             aria-label="{{ 'general.slider.previous_slide' | t }}"
           >
-            {% render 'icon-caret' %}
+            <span class="svg-wrapper">{{ 'icon-caret.svg' | inline_asset_content }}</span>
           </button>
           <div class="slider-counter caption">
             <span class="slider-counter--current">1</span>
@@ -182,7 +195,7 @@
             name="next"
             aria-label="{{ 'general.slider.next_slide' | t }}"
           >
-            {% render 'icon-caret' %}
+            <span class="svg-wrapper">{{ 'icon-caret.svg' | inline_asset_content }}</span>
           </button>
         </div>
       {%- endif -%}
@@ -205,13 +218,12 @@
 </div>
 {%- comment -%} 
 Custom adds to schema:
-- liquid block
-- section name
-- preset name
+- Custom liquid
+- Section name
 {%- endcomment -%}
 {% schema %}
 {
-  "name": "Multicolumn with Liquid",
+  "name": "Multicolumn Custom Liquid",
   "class": "section",
   "tag": "section",
   "disabled_on": {
@@ -438,26 +450,40 @@ Custom adds to schema:
           "label": "t:sections.multicolumn.blocks.column.settings.link.label"
         },
         {
-          "type": "text",
-          "id": "link_label2",
-          "label": "t:sections.multicolumn.blocks.column.settings.link_label.label"
-        },
-        {
-          "type": "url",
-          "id": "link2",
-          "label": "t:sections.multicolumn.blocks.column.settings.link.label"
+          "type": "select",
+          "id": "liquid_location",
+          "label": "Custom liquid location",
+          "options": [
+            {
+              "value": "media",
+              "label": "Above media"
+            },
+            {
+              "value": "heading",
+              "label": "Above heading"
+            },
+            {
+              "value": "text",
+              "label": "Above text"
+            },
+            {
+              "value": "link",
+              "label": "Above link"
+            }
+          ]
         },
         {
           "type": "liquid",
           "id": "custom_liquid",
-          "label": "Custom Liquid"
+          "label": "Custom Liquid",
+          "info": "Custom liquid - added by CDA"
         }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Multicolumn with Liquid",
+      "name": "Multicolumn Custom Liquid",
       "blocks": [
         {
           "type": "column"
