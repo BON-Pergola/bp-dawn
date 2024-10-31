@@ -152,6 +152,15 @@
         "padding_bottom": 36
       }
     },
+    "custom_liquid_UnQC3z": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{{ 'video-section.css' | asset_url | stylesheet_tag }}\n{{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}\n\n{% assign video_id = metaobject.video.value.video_url | split: \"?v=\" | last %}\n\n{% unless video_id == null %}\n<div class=\"video-section isolate\">\n    <deferred-media\n      class=\"video-section__media deferred-media gradient global-media-settings global-media-settings--full-width\"\n      data-media-id=\"{{ video_id }}\">\n<iframe src=\"https://www.youtube.com/embed/{{ video_id }}?autoplay=1&mute=1&controls=0&loop=1&playlist={{ video_id }}&fs=0&iv_load_policy=3&rel=0\"\nclass=\"js-youtube\"       allow=\"autoplay; encrypted-media\"\nallowfullscreen\ntitle=\"{{ metaobject.title }}\"\n></iframe>\n</deferred-media>\n</div>\n{% endunless %}",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "rich_text_6ar6jc": {
       "type": "rich-text",
       "blocks": {
@@ -179,7 +188,8 @@
       ],
       "custom_css": [
         ".metafield-rich_text_field {font-size: 3rem; text-wrap: balance;}",
-        ".rich-text__blocks {max-width: unset;}"
+        ".rich-text__blocks {max-width: unset;}",
+        ".isolate:not(:has(.metafield-rich_text_field)) {display: none;}"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -208,6 +218,7 @@
     "slideshow_Vy4PqB",
     "rich_text_xgNjRW",
     "multirow_BX6wGj",
+    "custom_liquid_UnQC3z",
     "rich_text_6ar6jc",
     "custom_liquid_Gg8Rg4"
   ]
