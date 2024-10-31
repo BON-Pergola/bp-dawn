@@ -192,6 +192,9 @@
     },
     "custom_liquid_Gg8Rg4": {
       "type": "custom-liquid",
+      "custom_css": [
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
       "settings": {
         "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ metaobject.gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
