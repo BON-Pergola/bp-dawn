@@ -131,22 +131,55 @@
         "video_url": "https://www.youtube.com/watch?v=JZebgvZE8YQ&t=5s",
         "cover_image": "shopify://shop_images/bon-pergola-process-video-youtube-gif.webp",
         "description": "Bon Pergola Process",
-        "full_width": false,
+        "full_width": true,
         "color_scheme": "",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 0
       }
     },
-    "custom_liquid_r3mLGm": {
-      "type": "custom-liquid",
-      "custom_css": [
-
+    "multicolumn_a9JxYm": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MbjiMA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_b6502fb7-8bf1-40d3-8d89-77aee5200e4e.png",
+            "title": "Silver Global Innovation Award",
+            "text": "<p>Villa Pergola by BON PERGOLA has been awarded the Silver Award for Global Innovation Award from THE NATIONALS (IBS/NAHB)</p>",
+            "link_label": "Villa Pergola",
+            "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
+          }
+        },
+        "column_CzQNHK": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_3737d609-70f5-4ca0-99ea-9800fa10a957.png",
+            "title": "Silver Award for Most Valuable",
+            "text": "<p>Silver Award for Most Valuable Products for your backyard / landscape renovation project to create a modern and comfortable area in your yard.</p>",
+            "link_label": "Weatherproof Pergola",
+            "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
+          }
+        }
+      },
+      "block_order": [
+        "column_MbjiMA",
+        "column_CzQNHK"
       ],
       "settings": {
-        "custom_liquid": "",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 20
       }
     },
     "multicolumn_liquid_npYewB": {
@@ -156,7 +189,7 @@
           "type": "column",
           "settings": {
             "title": "",
-            "text": "<p>BON PERGOLA - <strong>SHOWROOM </strong>22600 Lambert Street, Suite 708<br/>Lake Forest CA, 92630<br/>(949) 716 3678</p><p>Mon - Fri, 10:00am - 5pm<br/><br/>BON PERGOLA - <strong>WAREHOUSE </strong>8945 Dice Rd,<br/>Santa Fe Springs, CA, 90670</p><p>Mon - Fri, 10:00am - 4pm</p>",
+            "text": "<h3>BON PERGOLA - <strong>SHOWROOM</strong></h3><p>22600 Lambert Street, Suite 708<br/>Lake Forest CA, 92630<br/>(949) 716 3678</p><p>Mon - Fri, 10:00am - 5pm</p><h3>BON PERGOLA - <strong>WAREHOUSE</strong></h3><p>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670</p><p>Mon - Fri, 10:00am - 4pm</p>",
             "link_label": "",
             "link": "",
             "liquid_location": "link",
@@ -184,8 +217,8 @@
         ".multicolumn-list p {margin: revert;}"
       ],
       "settings": {
-        "title": "",
-        "heading_size": "h1",
+        "title": "Locations",
+        "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 2,
@@ -196,8 +229,8 @@
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 60,
+        "padding_bottom": 100
       }
     }
   },
@@ -207,7 +240,7 @@
     "custom_liquid_3L9Tb7",
     "multicolumn_PFaWLU",
     "video_4zWweB",
-    "custom_liquid_r3mLGm",
+    "multicolumn_a9JxYm",
     "multicolumn_liquid_npYewB"
   ]
 }
