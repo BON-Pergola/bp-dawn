@@ -23,28 +23,43 @@
         "column_9YYJBY": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "title": "",
+            "text": "<h1>{{ page.title }}</h1>",
             "link_label": "",
             "link": "",
-            "link_label2": "",
-            "link2": "",
+            "liquid_location": "link",
+            "custom_liquid": "<div class=\"rte\">\n{{ page.content }}\n</div>"
+          }
+        },
+        "column_qeiEGw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/pergola-keyhole-collage.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
             "custom_liquid": ""
           }
         }
       },
       "block_order": [
-        "column_9YYJBY"
+        "column_9YYJBY",
+        "column_qeiEGw"
+      ],
+      "custom_css": [
+        ".multicolumn-list p {margin: revert;}"
       ],
       "settings": {
-        "title": "Multicolumn",
+        "title": "",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 3,
+        "columns_desktop": 2,
         "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "Button label",
+        "background_style": "none",
+        "button_label": "",
         "button_link": "",
         "color_scheme": "",
         "columns_mobile": "1",
@@ -61,11 +76,135 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "multicolumn_PFaWLU": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_kGFfNH": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_2000_x_200_px_-2_bffe21c5-0f91-4b73-ad4f-63f125c31ac2.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NDqGz6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_2000_x_200_px_1_44f34092-0d3a-4cd0-a3d0-415a6b0576db.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_kGFfNH",
+        "column_NDqGz6"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_4zWweB": {
+      "type": "video",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=JZebgvZE8YQ&t=5s",
+        "cover_image": "shopify://shop_images/bon-pergola-process-video-youtube-gif.webp",
+        "description": "Bon Pergola Process",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_r3mLGm": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "iframe {width: 100%; min-height: 50rem;}"
+      ],
+      "settings": {
+        "custom_liquid": "<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key=AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k&q={{ shop.address | format_address | strip_html }}\"\n  allowfullscreen>\n</iframe>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_liquid_npYewB": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_ijmaaz": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h1>{{ page.title }}</h1>",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "link",
+            "custom_liquid": "<div class=\"rte\">\n{{ page.content }}\n</div>"
+          }
+        },
+        "column_9AJenD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/pergola-keyhole-collage.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_ijmaaz",
+        "column_9AJenD"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "multicolumn_liquid_yGJBBk",
-    "custom_liquid_3L9Tb7"
+    "custom_liquid_3L9Tb7",
+    "multicolumn_PFaWLU",
+    "video_4zWweB",
+    "custom_liquid_r3mLGm",
+    "multicolumn_liquid_npYewB"
   ]
 }
