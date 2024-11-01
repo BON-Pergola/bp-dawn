@@ -140,10 +140,10 @@
     "custom_liquid_r3mLGm": {
       "type": "custom-liquid",
       "custom_css": [
-        "iframe {width: 100%; min-height: 50rem;}"
+
       ],
       "settings": {
-        "custom_liquid": "<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key=AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k&q={{ shop.address | format_address | strip_html }}\"\n  allowfullscreen>\n</iframe>",
+        "custom_liquid": "",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -156,29 +156,32 @@
           "type": "column",
           "settings": {
             "title": "",
-            "text": "<h1>{{ page.title }}</h1>",
+            "text": "<p>BON PERGOLA - <strong>SHOWROOM </strong>22600 Lambert Street, Suite 708<br/>Lake Forest CA, 92630<br/>(949) 716 3678</p><p>Mon - Fri, 10:00am - 5pm<br/><br/>BON PERGOLA - <strong>WAREHOUSE </strong>8945 Dice Rd,<br/>Santa Fe Springs, CA, 90670</p><p>Mon - Fri, 10:00am - 4pm</p>",
             "link_label": "",
             "link": "",
             "liquid_location": "link",
-            "custom_liquid": "<div class=\"rte\">\n{{ page.content }}\n</div>"
+            "custom_liquid": ""
           }
         },
         "column_9AJenD": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/pergola-keyhole-collage.png",
             "title": "",
             "text": "",
             "link_label": "",
             "link": "",
             "liquid_location": "media",
-            "custom_liquid": ""
+            "custom_liquid": "{% assign api_key = \"AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k\"\n%}\n<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key={{ api_key }}&q={{ shop.address | format_address | strip_html }}&zoom=15\"\n  allowfullscreen>\n</iframe>"
           }
         }
       },
       "block_order": [
         "column_ijmaaz",
         "column_9AJenD"
+      ],
+      "custom_css": [
+        "iframe {width: 100%; min-height: 50rem;}",
+        ".multicolumn-list p {margin: revert;}"
       ],
       "settings": {
         "title": "",
@@ -187,7 +190,7 @@
         "image_ratio": "adapt",
         "columns_desktop": 2,
         "column_alignment": "left",
-        "background_style": "none",
+        "background_style": "primary",
         "button_label": "",
         "button_link": "",
         "color_scheme": "",
