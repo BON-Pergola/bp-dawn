@@ -1,18 +1,18 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "custom_liquid_UqPb8C": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    btn.setAttribute( 'aria-label', 'Pause autoplay' );\n  } else {\n    video.pause();\n    btn.setAttribute( 'aria-label', 'Start autoplay' );\n  }\n}\n<\/script>",
+        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    btn.setAttribute( 'aria-label', 'Pause autoplay' );\n  } else {\n    video.pause();\n    btn.setAttribute( 'aria-label', 'Start autoplay' );\n  }\n}\n</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -32,7 +32,7 @@
         "button > svg {height: 1.5rem;}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/ce03d9042d0c453fa1abb73492b480fc.mp4\"<\/video>\n  <\/div>\n  <div class=\"text\">\n    <h1>North America's #1 Pergola Choice<\/h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.<\/p>\n<a class=\"button button--primary\" href=\"\/products\/villa-pergola-motorization-lighting-included-medium-duty\">Get your Pergola Kit<\/a>\n  <\/div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t<\/button>\n\n<\/div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/ce03d9042d0c453fa1abb73492b480fc.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>North America's #1 Pergola Choice</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Get your Pergola Kit</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
@@ -72,9 +72,9 @@
         "column_3EfiW3": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/free-delivery_3.png",
+            "image": "shopify://shop_images/free-delivery_3.png",
             "title": "",
-            "text": "<p>Free shipping<\/p>",
+            "text": "<p>Free shipping</p>",
             "link_label": "",
             "link": ""
           }
@@ -82,9 +82,9 @@
         "column_WMrzPn": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/customer-satisfaction.png",
+            "image": "shopify://shop_images/customer-satisfaction.png",
             "title": "",
-            "text": "<p>50,000+ satisfied customers<\/p>",
+            "text": "<p>50,000+ satisfied customers</p>",
             "link_label": "",
             "link": ""
           }
@@ -92,9 +92,9 @@
         "column_UTTBja": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/refer_1.png",
+            "image": "shopify://shop_images/refer_1.png",
             "title": "",
-            "text": "<p>Top customer service<\/p>",
+            "text": "<p>Top customer service</p>",
             "link_label": "",
             "link": ""
           }
@@ -140,7 +140,7 @@
         "text_KfbKYg": {
           "type": "text",
           "settings": {
-            "text": "<p>Transform your backyard into a stunning villa with our custom pergola kits. Crafted with a modern look and a sturdy aluminum frame, these pergolas offer long-lasting protection from all weather conditions. Experience the beauty of motorized louver functions and LED lighting.<\/p>"
+            "text": "<p>Transform your backyard into a stunning villa with our custom pergola kits. Crafted with a modern look and a sturdy aluminum frame, these pergolas offer long-lasting protection from all weather conditions. Experience the beauty of motorized louver functions and LED lighting.</p>"
           }
         }
       },
@@ -177,7 +177,7 @@
         "column_kzMWGA": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/the-nationals-silver-award-global-innovation.png",
+            "image": "shopify://shop_images/the-nationals-silver-award-global-innovation.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -188,7 +188,7 @@
           "type": "column",
           "settings": {
             "title": "",
-            "text": "<h2>2023 Silver Global Innovation Award<\/h2><h2>&<\/h2><h2>2022 Most Valuable Product Award<\/h2>",
+            "text": "<h2>2023 Silver Global Innovation Award</h2><h2>&</h2><h2>2022 Most Valuable Product Award</h2>",
             "link_label": "",
             "link": ""
           }
@@ -196,7 +196,7 @@
         "column_3Y8XHb": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/2022-MP-Awards-Silver.png",
+            "image": "shopify://shop_images/2022-MP-Awards-Silver.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -209,9 +209,7 @@
         "column_6gaAp3",
         "column_3Y8XHb"
       ],
-      "custom_css": [
-
-      ],
+      "custom_css": [],
       "settings": {
         "title": "",
         "heading_size": "h1",
@@ -235,14 +233,14 @@
         "heading_JcpFfQ": {
           "type": "heading",
           "settings": {
-            "heading": "<em>★★★★★<\/em>",
+            "heading": "<em>★★★★★</em>",
             "heading_size": "h1"
           }
         },
         "text_wFAjxR": {
           "type": "text",
           "settings": {
-            "text": "<h3>50,000+ pergolas shipped to satisfied businesses and customers<\/h3>"
+            "text": "<h3>50,000+ pergolas shipped to satisfied businesses and customers</h3>"
           }
         }
       },
@@ -268,12 +266,12 @@
         "slide_zcXLpx": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/2_2071ff15-f4b6-475c-b604-b4fa0677b3f4.png",
+            "image": "shopify://shop_images/2_2071ff15-f4b6-475c-b604-b4fa0677b3f4.png",
             "heading": "4 - 6 hour easy assembly",
             "heading_size": "h2",
             "subheading": "✅ Premium-engineered pergolas that provide shade and comfort for your family and friends",
             "button_label": "Shop Pergola Kits",
-            "link": "shopify:\/\/collections\/all",
+            "link": "shopify://collections/all",
             "button_style_secondary": false,
             "box_align": "bottom-left",
             "show_text_box": false,
@@ -286,12 +284,12 @@
         "slide_ejHgmM": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/1_4ac6c07d-444f-4016-9a08-593fad51e7ea.png",
+            "image": "shopify://shop_images/1_4ac6c07d-444f-4016-9a08-593fad51e7ea.png",
             "heading": "Your award-winning pergola manufacturer",
             "heading_size": "h2",
             "subheading": "✅ Real Customer Reviews + Top Customer Service",
             "button_label": "Pick your pergola",
-            "link": "shopify:\/\/collections\/all",
+            "link": "shopify://collections/all",
             "button_style_secondary": false,
             "box_align": "bottom-left",
             "show_text_box": false,
@@ -304,7 +302,7 @@
         "slide_8gWQPy": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/3_c77f799a-4241-4688-96de-cf6146fef19a.png",
+            "image": "shopify://shop_images/3_c77f799a-4241-4688-96de-cf6146fef19a.png",
             "heading": "We will price match any same-grade pergola",
             "heading_size": "h2",
             "subheading": "✅ 10 Year Warranty + 30 Day Guarantee",
@@ -345,31 +343,31 @@
         "column_Q4J76M": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/529-Hermitage-21_final_cc4.jpg",
+            "image": "shopify://shop_images/529-Hermitage-21_final_cc4.jpg",
             "title": "Villa Pergola",
-            "text": "<p>Post-to-post maximum span: 13 feet<\/p><p>Wind rating: 80 mph<\/p><p>Snow rating: 15 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
+            "text": "<p>Post-to-post maximum span: 13 feet</p><p>Wind rating: 80 mph</p><p>Snow rating: 15 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Shop Villa Pergola",
-            "link": "shopify:\/\/products\/villa-pergola-motorization-lighting-included-medium-duty"
+            "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
           }
         },
         "column_LXVyPD": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
+            "image": "shopify://shop_images/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
             "title": "Custom Size Pergola",
-            "text": "<p>Post-to-post maximum span: 20 feet<\/p><p>Wind rating: 120 mph<\/p><p>Snow rating: 25\/30 psf<\/p><p>Motorized<\/p><p>LED lighting<\/p>",
+            "text": "<p>Post-to-post maximum span: 20 feet</p><p>Wind rating: 120 mph</p><p>Snow rating: 25/30 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Pick your Pergola",
-            "link": "shopify:\/\/products\/weatherproof-pergola-motorized-with-lighting"
+            "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
           }
         },
         "column_UxkNFj": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/3_fceb70f3-06c9-4e77-be51-37c9c9d89193.png",
+            "image": "shopify://shop_images/3_fceb70f3-06c9-4e77-be51-37c9c9d89193.png",
             "title": "Accessories",
-            "text": "<p>Wind Resistant Screen\/Shade<\/p><p>110V & 220V Heaters<\/p><p>Slat Fencing, Sliding Glass, <br\/>Smart System, Sensor and more!<\/p>",
+            "text": "<p>Wind Resistant Screen/Shade</p><p>110V & 220V Heaters</p><p>Slat Fencing, Sliding Glass, <br/>Smart System, Sensor and more!</p>",
             "link_label": "Shop Accessories",
-            "link": "shopify:\/\/collections\/accessories"
+            "link": "shopify://collections/accessories"
           }
         }
       },
@@ -401,8 +399,8 @@
     "image_banner_Ub9Tcy": {
       "type": "image-banner",
       "settings": {
-        "image": "shopify:\/\/shop_images\/Pergola-diagram-left.jpg",
-        "image_2": "shopify:\/\/shop_images\/Pergola-diagram-right.jpg",
+        "image": "shopify://shop_images/Pergola-diagram-left.jpg",
+        "image_2": "shopify://shop_images/Pergola-diagram-right.jpg",
         "image_overlay_opacity": 0,
         "image_height": "medium",
         "desktop_content_position": "middle-center",
@@ -421,7 +419,7 @@
         "column_4iWhAP": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/IBS_logo_NAHB_Black_RGB_20210629101443.png",
+            "image": "shopify://shop_images/IBS_logo_NAHB_Black_RGB_20210629101443.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -431,7 +429,7 @@
         "column_W6qTLw": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Screen_Shot_2021-11-22_at_10.58.59_AM.png",
+            "image": "shopify://shop_images/Screen_Shot_2021-11-22_at_10.58.59_AM.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -441,7 +439,7 @@
         "column_PJbGWV": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/602e3366d9ced200045a5787.png",
+            "image": "shopify://shop_images/602e3366d9ced200045a5787.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -451,7 +449,7 @@
         "column_KYbhEW": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Screen_Shot_2022-09-01_at_1.41.47_PM.jpg",
+            "image": "shopify://shop_images/Screen_Shot_2022-09-01_at_1.41.47_PM.jpg",
             "title": "",
             "text": "",
             "link_label": "",
@@ -461,7 +459,7 @@
         "column_ykzyCM": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Screen_Shot_2023-03-06_at_6.19.42_PM.jpg",
+            "image": "shopify://shop_images/Screen_Shot_2023-03-06_at_6.19.42_PM.jpg",
             "title": "",
             "text": "",
             "link_label": "",
@@ -471,7 +469,7 @@
         "column_66eXBa": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Yardzen_DarkGrey.png",
+            "image": "shopify://shop_images/Yardzen_DarkGrey.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -481,7 +479,7 @@
         "column_edBMrJ": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/TheSpruceLogo_1920x1080_64d6a6f0-8d62-4806-ae7e-40eaf311e21c.png",
+            "image": "shopify://shop_images/TheSpruceLogo_1920x1080_64d6a6f0-8d62-4806-ae7e-40eaf311e21c.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -491,7 +489,7 @@
         "column_qJd3Uj": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Wayfair-Logo.png",
+            "image": "shopify://shop_images/Wayfair-Logo.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -501,7 +499,7 @@
         "column_DBjHhk": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/PRODUCTS_logo_2018.png",
+            "image": "shopify://shop_images/PRODUCTS_logo_2018.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -511,7 +509,7 @@
         "column_ipKH4Y": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/SMC-NATIONALS-NAHB_Logo-400x156-1.png",
+            "image": "shopify://shop_images/SMC-NATIONALS-NAHB_Logo-400x156-1.png",
             "title": "",
             "text": "",
             "link_label": "",
@@ -557,31 +555,31 @@
         "column_YiDert": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/4_4bd279d8-5e42-466b-adad-6a594dda611b.png",
+            "image": "shopify://shop_images/4_4bd279d8-5e42-466b-adad-6a594dda611b.png",
             "title": "Easy 4-6 hour Assembly",
             "text": "",
             "link_label": "Learn about assembly",
-            "link": "shopify:\/\/pages\/instructions"
+            "link": "shopify://pages/instructions"
           }
         },
         "column_DgWxpp": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/5.png",
+            "image": "shopify://shop_images/5.png",
             "title": "Who we are",
             "text": "",
             "link_label": "Our Story",
-            "link": "shopify:\/\/pages\/about-us"
+            "link": "shopify://pages/about-us"
           }
         },
         "column_ngxgVa": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/6_5f5f7be6-6d04-4ac1-9444-70e992ebcb17.png",
+            "image": "shopify://shop_images/6_5f5f7be6-6d04-4ac1-9444-70e992ebcb17.png",
             "title": "50,000+ satisfied customers",
             "text": "",
             "link_label": "Read testimonials",
-            "link": "shopify:\/\/pages\/testimonial"
+            "link": "shopify://pages/testimonials"
           }
         }
       },
@@ -614,7 +612,7 @@
       "type": "apps",
       "blocks": {
         "judge_me_reviews_featured_carousel_tHEU8p": {
-          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
             "maxwidth": 1080
           }
@@ -648,7 +646,7 @@
         "text_fDjWXD": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Truly factory direct—we provide real time troubleshooting and solutions<\/li><li>Our own factory, our own production, our own warehouse, our own team<\/li><li>Ready to ship directly from California!<\/li><\/ul>",
+            "text": "<ul><li>Truly factory direct—we provide real time troubleshooting and solutions</li><li>Our own factory, our own production, our own warehouse, our own team</li><li>Ready to ship directly from California!</li></ul>",
             "text_style": "body"
           }
         }
@@ -663,7 +661,7 @@
         "li {margin-bottom: 1rem;}"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/IMG_0934.jpg",
+        "image": "shopify://shop_images/IMG_0934.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -684,8 +682,8 @@
         "heading": "",
         "heading_size": "h1",
         "enable_video_looping": true,
-        "video_url": "https:\/\/youtu.be\/JZebgvZE8YQ",
-        "cover_image": "shopify:\/\/shop_images\/bon-pergola-process-video-youtube-gif.webp",
+        "video_url": "https://youtu.be/JZebgvZE8YQ",
+        "cover_image": "shopify://shop_images/bon-pergola-process-video-youtube-gif.webp",
         "description": "Bon pergola process",
         "full_width": false,
         "color_scheme": "",
@@ -701,7 +699,7 @@
           "settings": {
             "heading": "We are the leader in the industry.",
             "icon": "check_mark",
-            "row_content": "<p>Not only we have sold more than 50,000 pergolas worldwide, but we also have 10 years of experience in fashion and 46 years of experience in manufacturing, making indoor and outdoor shading systems. We have not only true know-how, but years of developing good products from the heart.<\/p>",
+            "row_content": "<p>Not only we have sold more than 50,000 pergolas worldwide, but we also have 10 years of experience in fashion and 46 years of experience in manufacturing, making indoor and outdoor shading systems. We have not only true know-how, but years of developing good products from the heart.</p>",
             "page": ""
           }
         },
@@ -710,7 +708,7 @@
           "settings": {
             "heading": "Peace of mind.",
             "icon": "check_mark",
-            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with an industry-leading 10-year warranty.<\/p>",
+            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with an industry-leading 10-year warranty.</p>",
             "page": ""
           }
         },
@@ -719,7 +717,7 @@
           "settings": {
             "heading": "Our pergolas can withstand strong wind.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA is tested and engineered to withstand up to 80 mph winds while its louvers are closed. That's low hurricane-force wind! <\/p><p>If the wind is over 80 mph, you can open the louvers to let the wind go through. We have many customers in Florida reported back to us that their Villa Pergolas lasted through a hurricane while keeping the louvers open.<\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA are tested and engineered to withstand up to 120 mph winds while the louvers are closed.<\/p><p>The WIND-RESISTANT SCREEN is tested and engineered to withstand up to 60 mph winds while closed. We recommend opening the screens during strong winds.<\/p>",
+            "row_content": "<p>The VILLA PERGOLA is tested and engineered to withstand up to 80 mph winds while its louvers are closed. That's low hurricane-force wind! </p><p>If the wind is over 80 mph, you can open the louvers to let the wind go through. We have many customers in Florida reported back to us that their Villa Pergolas lasted through a hurricane while keeping the louvers open.</p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA are tested and engineered to withstand up to 120 mph winds while the louvers are closed.</p><p>The WIND-RESISTANT SCREEN is tested and engineered to withstand up to 60 mph winds while closed. We recommend opening the screens during strong winds.</p>",
             "page": ""
           }
         },
@@ -728,7 +726,7 @@
           "settings": {
             "heading": "Our pergolas can withstand snow.",
             "icon": "check_mark",
-            "row_content": "<p>We are proud to say the VILLA PERGOLA is engineered to withhold 15 psf snow load. <\/p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA is engineered to withhold 25-30 psf. That's a lot of snow! <\/p><p>If the snow is over this amount, we recommend opening the louvers to let the snow fall through.<br\/><br\/>If you have a mix of wet and dry snow, this means the pergola can hold approximately 1 foot of snow on top while the louvers are closed. We recommend opening the louvers during a snowstorm or during your snow season. <\/p><p><em>Online sources state dry snow is about 4 psf, normal snow is about 6 psf, and wet snow is about 14 psf. Please note, this is for reference only.<\/em><\/p>",
+            "row_content": "<p>We are proud to say the VILLA PERGOLA is engineered to withhold 15 psf snow load. </p><p>The WEATHERPROOF PERGOLA and GRAND RETRACTABLE PERGOLA is engineered to withhold 25-30 psf. That's a lot of snow! </p><p>If the snow is over this amount, we recommend opening the louvers to let the snow fall through.<br/><br/>If you have a mix of wet and dry snow, this means the pergola can hold approximately 1 foot of snow on top while the louvers are closed. We recommend opening the louvers during a snowstorm or during your snow season. </p><p><em>Online sources state dry snow is about 4 psf, normal snow is about 6 psf, and wet snow is about 14 psf. Please note, this is for reference only.</em></p>",
             "page": ""
           }
         },
@@ -737,7 +735,7 @@
           "settings": {
             "heading": "Our pergolas are waterproof.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA and WEATHERPROOF PERGOLA are engineered to withhold a good amount of water. Water flows from the louvers into its gutter system on the side, which then empties out to the corner posts at ground level.<\/p>",
+            "row_content": "<p>The VILLA PERGOLA and WEATHERPROOF PERGOLA are engineered to withhold a good amount of water. Water flows from the louvers into its gutter system on the side, which then empties out to the corner posts at ground level.</p>",
             "page": ""
           }
         },
@@ -746,7 +744,7 @@
           "settings": {
             "heading": "Our pergolas reach 13-19 feet in width with 4 posts.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA is engineered to be 13 feet apart without a center post. Our biggest pergola with 4 posts is the 13x13’ pergola with louvers that are 13 feet wide.<br\/><br\/>The WEATHERPROOF PERGOLA is engineered to be 19'8\" apart without a center post.<\/p>",
+            "row_content": "<p>The VILLA PERGOLA is engineered to be 13 feet apart without a center post. Our biggest pergola with 4 posts is the 13x13’ pergola with louvers that are 13 feet wide.<br/><br/>The WEATHERPROOF PERGOLA is engineered to be 19'8\" apart without a center post.</p>",
             "page": ""
           }
         },
@@ -755,7 +753,7 @@
           "settings": {
             "heading": "We have a real factory with real US professional customer service.",
             "icon": "check_mark",
-            "row_content": "<p>BON Pergola is one of only a few companies in the market to build A-Z and retail in the same time.<\/p><p>We have an innovative development team that constantly travels around the world to research and acquire the latest technology to produce great pergolas.<\/p>",
+            "row_content": "<p>BON Pergola is one of only a few companies in the market to build A-Z and retail in the same time.</p><p>We have an innovative development team that constantly travels around the world to research and acquire the latest technology to produce great pergolas.</p>",
             "page": ""
           }
         },
@@ -764,7 +762,7 @@
           "settings": {
             "heading": "We have an industry-leading 10-year warranty.",
             "icon": "check_mark",
-            "row_content": "<p>We offer an industry-leading 10 year limited warranty on the structure (frame, posts, and beams) and 2 years on fabric and electrical parts.* <\/p><p>The VILLA PERGOLA is built to last 20+ years.<\/p><p><em>*If the purchase is made on our own platform.<\/em><\/p>",
+            "row_content": "<p>We offer an industry-leading 10 year limited warranty on the structure (frame, posts, and beams) and 2 years on fabric and electrical parts.* </p><p>The VILLA PERGOLA is built to last 20+ years.</p><p><em>*If the purchase is made on our own platform.</em></p>",
             "page": ""
           }
         },
@@ -773,7 +771,7 @@
           "settings": {
             "heading": "We provide accessories to customize your pergola.",
             "icon": "check_mark",
-            "row_content": "<p>Accessories include: <\/p><ul><li>Screens<\/li><li>Smart System<\/li><li>Heaters<\/li><li>Sensor<\/li><li>Slat Fencing<\/li><li>Sliding Glass <\/li><li>and many more to come!<\/li><\/ul>",
+            "row_content": "<p>Accessories include: </p><ul><li>Screens</li><li>Smart System</li><li>Heaters</li><li>Sensor</li><li>Slat Fencing</li><li>Sliding Glass </li><li>and many more to come!</li></ul>",
             "page": ""
           }
         },
@@ -782,7 +780,7 @@
           "settings": {
             "heading": "Our pergolas win awards.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA received these awards:<\/p><ul><li>the 2023 Silver Award in Global Innovation from <a href=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\" title=\"https:\/\/online.flippingbook.com\/view\/378151609\/106-107\/\">NAHB<\/a><\/li><li>the 2022 Silver Award for Most Valuable Product — Outdoor Living from <a href=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\" title=\"https:\/\/www.probuilder.com\/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\">ProBuilder<\/a><\/li><\/ul>",
+            "row_content": "<p>The VILLA PERGOLA received these awards:</p><ul><li>the 2023 Silver Award in Global Innovation from <a href=\"https://online.flippingbook.com/view/378151609/106-107/\" title=\"https://online.flippingbook.com/view/378151609/106-107/\">NAHB</a></li><li>the 2022 Silver Award for Most Valuable Product — Outdoor Living from <a href=\"https://www.probuilder.com/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\" title=\"https://www.probuilder.com/2022-mvp-awards-%E2%80%94%C2%A0outdoor-living\">ProBuilder</a></li></ul>",
             "page": ""
           }
         },
@@ -791,7 +789,7 @@
           "settings": {
             "heading": "Our pergolas are smart.",
             "icon": "check_mark",
-            "row_content": "<p>With the integration of the Bond Bridge smart home system, your pergola, its lights, and its screens will connect into the Bond home app so you can control it directly from your phone!<\/p>",
+            "row_content": "<p>With the integration of the Bond Bridge smart home system, your pergola, its lights, and its screens will connect into the Bond home app so you can control it directly from your phone!</p>",
             "page": ""
           }
         },
@@ -800,7 +798,7 @@
           "settings": {
             "heading": "You don't have to hand-crank our pergolas—they're motorized.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA comes with motorized louvers and LED lighting.<\/p>",
+            "row_content": "<p>The VILLA PERGOLA comes with motorized louvers and LED lighting.</p>",
             "page": ""
           }
         },
@@ -809,7 +807,7 @@
           "settings": {
             "heading": "Our pergolas are easy to assemble.",
             "icon": "check_mark",
-            "row_content": "<p>Two handy people + 4-6 hours =  Villa in your backyard.<\/p><p>Through our years of experience making aluminum-louvered pergola kits, we've identified the DOs and DON'Ts of pergola assembly—and we've made it as smooth and as fast as possible. Even the lighting simply twists in and it's ready to go!<\/p>",
+            "row_content": "<p>Two handy people + 4-6 hours =  Villa in your backyard.</p><p>Through our years of experience making aluminum-louvered pergola kits, we've identified the DOs and DON'Ts of pergola assembly—and we've made it as smooth and as fast as possible. Even the lighting simply twists in and it's ready to go!</p>",
             "page": ""
           }
         },
@@ -818,7 +816,7 @@
           "settings": {
             "heading": "Our pergolas are a good investment.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA not only adds shade to your yard, but they also protect your loved ones from heat and sunburn, your furniture from damage, and your appliances from rust and weathering. That's the true value of a VILLA PERGOLA.<\/p>",
+            "row_content": "<p>The VILLA PERGOLA not only adds shade to your yard, but they also protect your loved ones from heat and sunburn, your furniture from damage, and your appliances from rust and weathering. That's the true value of a VILLA PERGOLA.</p>",
             "page": ""
           }
         },
@@ -826,9 +824,9 @@
           "type": "collapsible_row",
           "disabled": true,
           "settings": {
-            "heading": "√ Elegant and wide view. It has 13ft or 19ft width span\/length without center post to keep your area clean!",
+            "heading": "√ Elegant and wide view. It has 13ft or 19ft width span/length without center post to keep your area clean!",
             "icon": "check_mark",
-            "row_content": "<p>Our <strong>VILLA PERGOLA<\/strong> is engineered to have 13ft span without a center post. Our biggest villa pergola now with 4 posts is the 13x13’ with louvers that are 13ft wide.This is not what economy brand can do. Guarantee.<br\/><br\/>Our <strong>WEATHERPROOF PERGOLA<\/strong> is engineered to be 20' span without center post! Our Biggest weatherproof pergola kit is 15x19'<\/p>",
+            "row_content": "<p>Our <strong>VILLA PERGOLA</strong> is engineered to have 13ft span without a center post. Our biggest villa pergola now with 4 posts is the 13x13’ with louvers that are 13ft wide.This is not what economy brand can do. Guarantee.<br/><br/>Our <strong>WEATHERPROOF PERGOLA</strong> is engineered to be 20' span without center post! Our Biggest weatherproof pergola kit is 15x19'</p>",
             "page": ""
           }
         },
@@ -837,7 +835,7 @@
           "settings": {
             "heading": "Our pergolas adjust with aluminum louvers.",
             "icon": "check_mark",
-            "row_content": "<p>Step into a world where the louvers on top your pergola open and close, giving you complete control over the amount of protection you desire. Say goodbye to concerns about rust or rot—this is a durable solution that will stand the test of time!<\/p>",
+            "row_content": "<p>Step into a world where the louvers on top your pergola open and close, giving you complete control over the amount of protection you desire. Say goodbye to concerns about rust or rot—this is a durable solution that will stand the test of time!</p>",
             "page": ""
           }
         }
