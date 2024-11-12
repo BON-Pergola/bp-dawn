@@ -11,15 +11,19 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "custom_css": [
+        "div:has(h1) {max-width: var(--pw); padding-left: 5rem; padding-right: 5rem;}",
+        "@media screen and (max-width: 749px) {div:has(h1) {padding-left: 1.5rem; padding-right: 1.5rem; }}"
+      ],
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
       }
     },
-    "custom_liquid_3L9Tb7": {
+    "custom_liquid_4mF6XL": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "custom_liquid": "<div data-oke-widget=\"\"></div>",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -28,6 +32,6 @@
   },
   "order": [
     "main",
-    "custom_liquid_3L9Tb7"
+    "custom_liquid_4mF6XL"
   ]
 }
