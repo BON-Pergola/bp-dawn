@@ -277,32 +277,20 @@
         "heading_mBA8Tw": {
           "type": "heading",
           "settings": {
-            "heading": "Talk about your brand",
+            "heading": "Product Reviews",
             "heading_size": "h1"
           }
         },
         "text_PPRExN": {
           "type": "text",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
-          }
-        },
-        "button_BKGHBc": {
-          "type": "button",
-          "settings": {
-            "button_label": "Button label",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "text": "<p>See all reviews</p>"
           }
         }
       },
       "block_order": [
         "heading_mBA8Tw",
-        "text_PPRExN",
-        "button_BKGHBc"
+        "text_PPRExN"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -310,7 +298,7 @@
         "color_scheme": "",
         "full_width": true,
         "padding_top": 40,
-        "padding_bottom": 52
+        "padding_bottom": 20
       }
     },
     "172322797970b0fe80": {
@@ -327,9 +315,7 @@
       "block_order": [
         "okendo_reviews_widget_jUCbYN"
       ],
-      "custom_css": [
-        ".scroll-trigger {margin-top: 4rem;}"
-      ],
+      "custom_css": [],
       "settings": {
         "include_margins": true
       }
