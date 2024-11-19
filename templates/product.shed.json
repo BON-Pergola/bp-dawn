@@ -300,6 +300,36 @@
         "padding_bottom": 52
       }
     },
+    "rich_text_VMHjVy": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AqjeYD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews",
+            "heading_size": "h1"
+          }
+        },
+        "text_xrrLyX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See all <a href=\"/pages/reviews\" title=\"Reviews\">reviews</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AqjeYD",
+        "text_xrrLyX"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
@@ -314,9 +344,7 @@
       "block_order": [
         "okendo_reviews_widget_ypGhPe"
       ],
-      "custom_css": [
-        ".scroll-trigger {margin-top: 4rem;}"
-      ],
+      "custom_css": [],
       "settings": {
         "include_margins": true
       }
@@ -573,6 +601,7 @@
     "image_with_text_MDe4MN",
     "image_with_text_gUmG43",
     "rich_text_DHcF6c",
+    "rich_text_VMHjVy",
     "172322797970b0fe80",
     "multicolumn",
     "collage_mbw6GY",
