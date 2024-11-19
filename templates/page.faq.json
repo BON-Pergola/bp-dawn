@@ -13,7 +13,7 @@
       "type": "main-page",
       "settings": {
         "padding_top": 28,
-        "padding_bottom": 28
+        "padding_bottom": 0
       }
     },
     "multicolumn_jbGEnX": {
@@ -21,36 +21,20 @@
       "blocks": {
         "column_RXQXbQ": {
           "type": "column",
+          "repeater": "{{ page.metafields.custom.faqs.value }}",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_gHHXft": {
-          "type": "column",
-          "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_8nMWBq": {
-          "type": "column",
-          "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
-            "link": ""
+            "title": "",
+            "text": "",
+            "link_label": "{{ block.repeater.name.value }}",
+            "link": "{{ block.repeater.system.url }}"
           }
         }
       },
       "block_order": [
-        "column_RXQXbQ",
-        "column_gHHXft",
-        "column_8nMWBq"
+        "column_RXQXbQ"
+      ],
+      "custom_css": [
+        "a {margin: 0;}"
       ],
       "settings": {
         "title": "",
@@ -58,14 +42,14 @@
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 3,
-        "column_alignment": "left",
+        "column_alignment": "center",
         "background_style": "primary",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-1",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
+        "padding_top": 0,
         "padding_bottom": 36
       }
     },
