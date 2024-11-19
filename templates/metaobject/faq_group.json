@@ -22,11 +22,7 @@
       "block_order": [
         "text_bHM9qa"
       ],
-      "custom_css": [
-        "a.link.animate-arrow {display: flex; flex-direction: row-reverse; justify-content: center;}",
-        ".multicolumn-card__info {width: fit-content; margin: 0 auto;}",
-        ".icon-wrap {transform: scaleX(-1); -moz-transform: scaleX(-1); -webkit-transform: scaleX(-1); -ms-transform: scaleX(-1);}"
-      ],
+      "custom_css": [],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -51,6 +47,11 @@
       },
       "block_order": [
         "column_midTJV"
+      ],
+      "custom_css": [
+        "a.link.animate-arrow {display: flex; flex-direction: row-reverse; justify-content: center;}",
+        ".multicolumn-card__info {width: fit-content; margin: 0 auto;}",
+        ".icon-wrap {transform: scaleX(-1); -moz-transform: scaleX(-1); -webkit-transform: scaleX(-1); -ms-transform: scaleX(-1);}"
       ],
       "settings": {
         "title": "",
