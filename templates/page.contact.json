@@ -13,7 +13,19 @@
       "type": "main-page",
       "settings": {
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_LkXqtt": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div:has(iframe) {margin: 0 auto;}"
+      ],
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 20
       }
     },
     "multicolumn_liquid_xXUXFJ": {
@@ -58,32 +70,20 @@
         "image_ratio": "adapt",
         "columns_desktop": 2,
         "column_alignment": "center",
-        "background_style": "none",
+        "background_style": "primary",
         "button_label": "",
         "button_link": "",
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
+        "padding_top": 20,
         "padding_bottom": 36
-      }
-    },
-    "custom_liquid_LkXqtt": {
-      "type": "custom-liquid",
-      "custom_css": [
-        "div:has(iframe) {margin: 0 auto;}"
-      ],
-      "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
       }
     }
   },
   "order": [
     "main",
-    "multicolumn_liquid_xXUXFJ",
-    "custom_liquid_LkXqtt"
+    "custom_liquid_LkXqtt",
+    "multicolumn_liquid_xXUXFJ"
   ]
 }
