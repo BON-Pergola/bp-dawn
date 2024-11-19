@@ -284,7 +284,7 @@
         "text_PPRExN": {
           "type": "text",
           "settings": {
-            "text": "<p>See all reviews</p>"
+            "text": "<p>See all <a href=\"/pages/reviews\" title=\"Reviews\">reviews</a></p>"
           }
         }
       },
