@@ -20,8 +20,7 @@
         },
         "title": {
           "type": "title",
-          "settings": {
-          }
+          "settings": {}
         },
         "caption": {
           "type": "text",
@@ -32,8 +31,7 @@
         },
         "price": {
           "type": "price",
-          "settings": {
-          }
+          "settings": {}
         },
         "variant_picker": {
           "type": "variant_picker",
@@ -44,8 +42,7 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
-          "settings": {
-          }
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -274,6 +271,48 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
+    "rich_text_fKNcr9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_mBA8Tw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_PPRExN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "button_BKGHBc": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_mBA8Tw",
+        "text_PPRExN",
+        "button_BKGHBc"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
@@ -370,6 +409,7 @@
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
     "slideshow_txWKF6",
+    "rich_text_fKNcr9",
     "172322797970b0fe80",
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
