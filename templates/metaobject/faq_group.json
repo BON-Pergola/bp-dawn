@@ -29,7 +29,39 @@
         "color_scheme": "",
         "full_width": true,
         "padding_top": 40,
-        "padding_bottom": 0
+        "padding_bottom": 40
+      }
+    },
+    "collapsible_content_KCCezy": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_yLLacb": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobject.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_yLLacb"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
       }
     },
     "multicolumn_gPEqGg": {
@@ -69,43 +101,11 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
-    },
-    "collapsible_content_KCCezy": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_yLLacb": {
-          "type": "collapsible_row",
-          "repeater": "{{ metaobject.faqs.value }}",
-          "settings": {
-            "heading": "{{ block.repeater.question.value }}",
-            "icon": "check_mark",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_yLLacb"
-      ],
-      "settings": {
-        "caption": "",
-        "heading": "",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "layout": "none",
-        "color_scheme": "",
-        "container_color_scheme": "",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 0,
-        "padding_bottom": 36
-      }
     }
   },
   "order": [
     "rich_text_dkwCmH",
-    "multicolumn_gPEqGg",
-    "collapsible_content_KCCezy"
+    "collapsible_content_KCCezy",
+    "multicolumn_gPEqGg"
   ]
 }
