@@ -424,6 +424,41 @@
         "padding_bottom": 36
       }
     },
+    "multicolumn_WQGqyB": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_i79pML": {
+          "type": "column",
+          "repeater": "{{ product.metafields.pdp.brand.value.product_quality.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_i79pML"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "rich_text_6cfyik": {
       "type": "rich-text",
       "blocks": {
@@ -542,6 +577,7 @@
     "multicolumn",
     "collage_mbw6GY",
     "multicolumn_d4VyyU",
+    "multicolumn_WQGqyB",
     "rich_text_6cfyik",
     "related-products",
     "custom_liquid_qbHWkB",
