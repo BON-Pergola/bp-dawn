@@ -9,6 +9,18 @@
  */
 {
   "sections": {
+    "custom_liquid_wU7KAC": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "img {max-width: 100%;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "main": {
       "type": "main-page",
       "custom_css": [
@@ -30,6 +42,7 @@
     }
   },
   "order": [
+    "custom_liquid_wU7KAC",
     "main",
     "custom_liquid_3L9Tb7"
   ]
