@@ -96,6 +96,9 @@
                 >
                   {{- block.settings.text -}}
                 </p>
+              <div class="rich-text__text rte" {{ block.shopify_attributes }}>
+                {{- block.settings.richtext -}}
+              </div>
               {%- when 'title' -%}
                 <div class="product__title" {{ block.shopify_attributes }}>
                   <h1>{{ product.title | escape }}</h1>
@@ -719,7 +722,11 @@
     </script>
   </div>
 </product-info>
-
+{%- comment -%} 
+Custom adds to schema:
+- richtext in text block
+- 
+{%- endcomment -%}
 {% schema %}
 {
   "name": "t:sections.main-product.name",
@@ -738,6 +745,12 @@
           "id": "text",
           "default": "t:sections.main-product.blocks.text.settings.text.default",
           "label": "t:sections.main-product.blocks.text.settings.text.label"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "Rich text",
+          "info": "CDA Custom Add"
         },
         {
           "type": "select",
