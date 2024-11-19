@@ -20,8 +20,7 @@
         },
         "title": {
           "type": "title",
-          "settings": {
-          }
+          "settings": {}
         },
         "caption": {
           "type": "text",
@@ -32,8 +31,7 @@
         },
         "price": {
           "type": "price",
-          "settings": {
-          }
+          "settings": {}
         },
         "variant_picker": {
           "type": "variant_picker",
@@ -44,8 +42,7 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
-          "settings": {
-          }
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -303,6 +300,36 @@
         "padding_bottom": 52
       }
     },
+    "rich_text_EUtqYK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4YEkqn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews",
+            "heading_size": "h1"
+          }
+        },
+        "text_jzNeg4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See all <a href=\"/pages/reviews\" title=\"Reviews\">reviews</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4YEkqn",
+        "text_jzNeg4"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
     "172322797970b0fe80": {
       "type": "apps",
       "blocks": {
@@ -317,9 +344,7 @@
       "block_order": [
         "okendo_reviews_widget_ypGhPe"
       ],
-      "custom_css": [
-        ".scroll-trigger {margin-top: 4rem;}"
-      ],
+      "custom_css": [],
       "settings": {
         "include_margins": true
       }
@@ -477,6 +502,7 @@
     "image_with_text_MDe4MN",
     "image_with_text_gUmG43",
     "rich_text_DHcF6c",
+    "rich_text_EUtqYK",
     "172322797970b0fe80",
     "multicolumn",
     "rich_text_6cfyik",
