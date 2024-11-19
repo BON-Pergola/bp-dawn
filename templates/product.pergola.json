@@ -78,13 +78,7 @@
             "icon_2": "lightning_bolt",
             "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} mph wind resistance rating when closed",
             "icon_3": "star",
-            "heading_3": "{{ product.metafields.pergola.promo_text.value }}"
-          }
-        },
-        "custom_liquid_MxKPgj": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{%- if awards != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
+            "heading_3": ""
           }
         },
         "icon_with_text_F9hepQ": {
@@ -111,7 +105,6 @@
         "custom_liquid_4iVVqJ",
         "icon_with_text_G8HiNt",
         "icon_with_text_8eregh",
-        "custom_liquid_MxKPgj",
         "icon_with_text_F9hepQ"
       ],
       "custom_css": [
