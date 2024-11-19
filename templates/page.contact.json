@@ -16,24 +16,13 @@
         "padding_bottom": 36
       }
     },
-    "custom_liquid_LkXqtt": {
-      "type": "custom-liquid",
-      "custom_css": [
-        "div:has(iframe) {margin: 0 auto;}"
-      ],
-      "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "multicolumn_liquid_xXUXFJ": {
       "type": "multicolumn-liquid",
       "blocks": {
         "column_aLYBch": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/2_b6502fb7-8bf1-40d3-8d89-77aee5200e4e.png",
             "title": "",
             "text": "<p>Speak to a real pergola expert today! Questions are never too small or too big. We are ready to help!</p><p><strong>Question for pergola:<br/></strong>Connect@bonpergola.com</p><p><strong>Customer Service:<br/></strong>Hello@bonpergola.com</p><p><strong>Phone: <br/></strong>949-716-3678</p>",
             "link_label": "",
@@ -45,12 +34,12 @@
         "column_YBRCKt": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "title": "",
+            "text": "",
             "link_label": "",
             "link": "",
             "liquid_location": "media",
-            "custom_liquid": ""
+            "custom_liquid": "{% assign api_key = \"AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k\"\n%}\n<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key={{ api_key }}&q={{ shop.address | format_address | strip_html }}&zoom=15\"\n  allowfullscreen>\n</iframe>"
           }
         }
       },
@@ -59,7 +48,8 @@
         "column_YBRCKt"
       ],
       "custom_css": [
-        "p {margin-top: 1rem;}"
+        "iframe {width: 100%; height: 100%;}",
+        ".multicolumn-list p {margin: revert;}"
       ],
       "settings": {
         "title": "Talk to us",
@@ -67,8 +57,8 @@
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 2,
-        "column_alignment": "left",
-        "background_style": "primary",
+        "column_alignment": "center",
+        "background_style": "none",
         "button_label": "",
         "button_link": "",
         "color_scheme": "",
@@ -77,11 +67,23 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "custom_liquid_LkXqtt": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div:has(iframe) {margin: 0 auto;}"
+      ],
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "main",
-    "custom_liquid_LkXqtt",
-    "multicolumn_liquid_xXUXFJ"
+    "multicolumn_liquid_xXUXFJ",
+    "custom_liquid_LkXqtt"
   ]
 }
