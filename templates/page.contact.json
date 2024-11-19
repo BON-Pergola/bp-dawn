@@ -16,14 +16,37 @@
         "padding_bottom": 0
       }
     },
-    "custom_liquid_LkXqtt": {
-      "type": "custom-liquid",
-      "custom_css": [
-        "div:has(iframe) {margin: 0 auto;}"
+    "multicolumn_liquid_M4LNqx": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_YxgtqU": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}"
+          }
+        }
+      },
+      "block_order": [
+        "column_YxgtqU"
       ],
       "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
         "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
         "padding_top": 0,
         "padding_bottom": 20
       }
@@ -83,7 +106,7 @@
   },
   "order": [
     "main",
-    "custom_liquid_LkXqtt",
+    "multicolumn_liquid_M4LNqx",
     "multicolumn_liquid_xXUXFJ"
   ]
 }
