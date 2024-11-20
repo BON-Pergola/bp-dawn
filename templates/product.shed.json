@@ -71,19 +71,6 @@
             "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
           }
         },
-        "icon_with_text_8eregh": {
-          "type": "icon-with-text",
-          "disabled": true,
-          "settings": {
-            "layout": "vertical",
-            "icon_1": "snowflake",
-            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating when closed",
-            "icon_2": "lightning_bolt",
-            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} mph wind resistance rating when closed",
-            "icon_3": "star",
-            "heading_3": "{{ product.metafields.pergola.promo_text.value }}"
-          }
-        },
         "custom_liquid_MxKPgj": {
           "type": "custom_liquid",
           "disabled": true,
@@ -114,7 +101,6 @@
         "buy_buttons",
         "custom_liquid_4iVVqJ",
         "icon_with_text_G8HiNt",
-        "icon_with_text_8eregh",
         "custom_liquid_MxKPgj",
         "icon_with_text_F9hepQ"
       ],
