@@ -338,7 +338,7 @@
     "multicolumn": {
       "type": "multicolumn",
       "blocks": {
-        "column_6MPyTa": {
+        "column_zf6rnQ": {
           "type": "column",
           "repeater": "{{ product.metafields.custom.features.value }}",
           "settings": {
@@ -351,7 +351,7 @@
         }
       },
       "block_order": [
-        "column_6MPyTa"
+        "column_zf6rnQ"
       ],
       "custom_css": [
         ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
