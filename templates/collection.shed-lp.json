@@ -27,6 +27,193 @@
         "padding_bottom": 0
       }
     },
+    "slideshow_PMhYb6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_6wEitz": {
+          "type": "slide",
+          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "{{ block.repeater.name.value }}",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": true,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6wEitz"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "multicolumn_CMkX76": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_UCgU3p": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.main_feature_grid_items.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_UCgU3p"
+      ],
+      "custom_css": [
+        ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
+        ".multicolumn-card__info {padding: 1rem;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_yBrTWn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_CtjUYm": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.brand.value.product_quality.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_CtjUYm"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_AjCpja": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_iCCWpr": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ collection.metafields.custom.video.value.video_embed.value }}</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_iCCWpr"
+      ],
+      "custom_css": [
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
+        ".multicolumn-list__item:only-child {max-width: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_aWYaBQ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_8Uphpz": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.brand.value.main_items.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_8Uphpz"
+      ],
+      "custom_css": [
+        ".multicolumn-card__image-wrapper {margin: 0;}",
+        ".multicolumn-card__info {padding-left: 0; padding-right: 0;}"
+      ],
+      "settings": {
+        "title": "{{ collection.metafields.custom.brand.value.name.value }} {{ collection.metafields.custom.brand.value.tagline.value }}",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "circle",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "image_banner_c6Xj9E": {
       "type": "image-banner",
       "blocks": {
@@ -91,6 +278,11 @@
   "order": [
     "banner",
     "custom_liquid_FwjbAm",
+    "slideshow_PMhYb6",
+    "multicolumn_CMkX76",
+    "multicolumn_yBrTWn",
+    "multicolumn_AjCpja",
+    "multicolumn_aWYaBQ",
     "image_banner_c6Xj9E",
     "product-grid",
     "custom_liquid_VrbBen"
