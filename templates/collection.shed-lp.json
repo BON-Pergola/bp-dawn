@@ -36,7 +36,7 @@
           "settings": {
             "image": "{{ block.repeater.media.value }}",
             "heading": "",
-            "heading_size": "h2",
+            "heading_size": "h1",
             "subheading": "",
             "button_label": "",
             "link": "",
