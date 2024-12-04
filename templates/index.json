@@ -20,7 +20,6 @@
     },
     "custom_liquid_JtYgMD": {
       "type": "custom-liquid",
-      "disabled": true,
       "custom_css": [
         ".banner,.hero {position: relative;}",
         ".banner {height: 600px; width: 100%;}",
@@ -41,6 +40,7 @@
     },
     "custom_liquid_MQNG9D": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         ".banner,.hero {position: relative;}",
         ".banner {height: 600px; width: 100%;}",
