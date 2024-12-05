@@ -305,7 +305,7 @@
           "settings": {
             "image": "shopify://shop_images/529-Hermitage-21_final_cc4.jpg",
             "title": "Villa Pergola 1.0/2.0",
-            "text": "<p><strong>Post-to-post maximum span: 13/19 feet</strong></p><p><strong>Wind rating: 80/ mph</strong></p><p><strong>Snow rating: 15-40 psf</strong></p><p><strong>Motorized</strong></p><p><strong>LED lighting</strong></p>",
+            "text": "<p>Post-to-post maximum span: 13/19 feet</p><p>Wind rating: 80/100 mph</p><p>Snow rating: 15-40 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Shop Villa Pergola",
             "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
           }
