@@ -304,8 +304,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/529-Hermitage-21_final_cc4.jpg",
-            "title": "Villa Pergola",
-            "text": "<p>Post-to-post maximum span: 13 feet</p><p>Wind rating: 80 mph</p><p>Snow rating: 15 psf</p><p>Motorized</p><p>LED lighting</p>",
+            "title": "Villa Pergola 1.0/2.0",
+            "text": "<p><strong>Post-to-post maximum span: 13/19 feet</strong></p><p><strong>Wind rating: 80/ mph</strong></p><p><strong>Snow rating: 15-40 psf</strong></p><p><strong>Motorized</strong></p><p><strong>LED lighting</strong></p>",
             "link_label": "Shop Villa Pergola",
             "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
           }
@@ -315,7 +315,7 @@
           "settings": {
             "image": "shopify://shop_images/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
             "title": "Custom Size Pergola",
-            "text": "<p>Post-to-post maximum span: 20 feet</p><p>Wind rating: 120 mph</p><p>Snow rating: 25/30 psf</p><p>Motorized</p><p>LED lighting</p>",
+            "text": "<p>Post-to-post maximum span: 20/23 feet</p><p>Wind rating: 120 mph</p><p>Snow rating: 25-50 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Pick your Pergola",
             "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
           }
