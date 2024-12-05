@@ -27,43 +27,6 @@
         "padding_bottom": 0
       }
     },
-    "slideshow_PMhYb6": {
-      "type": "slideshow",
-      "blocks": {
-        "slide_6wEitz": {
-          "type": "slide",
-          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
-          "settings": {
-            "image": "{{ block.repeater.media.value }}",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "",
-            "button_style_secondary": false,
-            "box_align": "bottom-left",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-3",
-            "text_alignment_mobile": "center"
-          }
-        }
-      },
-      "block_order": [
-        "slide_6wEitz"
-      ],
-      "settings": {
-        "layout": "full_bleed",
-        "slide_height": "small",
-        "slider_visual": "counter",
-        "auto_rotate": true,
-        "change_slides_speed": 7,
-        "image_behavior": "none",
-        "show_text_below": true,
-        "accessibility_info": "Slideshow about our brand"
-      }
-    },
     "slideshow_h3Kt3w": {
       "type": "slideshow",
       "blocks": {
@@ -136,6 +99,81 @@
         "image_behavior": "none",
         "show_text_below": true,
         "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "slideshow_PMhYb6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_6wEitz": {
+          "type": "slide",
+          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6wEitz"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "small",
+        "slider_visual": "counter",
+        "auto_rotate": true,
+        "change_slides_speed": 7,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "multicolumn_AjCpja": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_iCCWpr": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ collection.metafields.custom.video.value.video_embed.value }}</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_iCCWpr"
+      ],
+      "custom_css": [
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
+        ".multicolumn-list__item:only-child {max-width: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "product-grid": {
@@ -232,43 +270,6 @@
         "padding_bottom": 36
       }
     },
-    "multicolumn_AjCpja": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_iCCWpr": {
-          "type": "column",
-          "settings": {
-            "title": "",
-            "text": "<p>{{ collection.metafields.custom.video.value.video_embed.value }}</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_iCCWpr"
-      ],
-      "custom_css": [
-        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
-        ".multicolumn-list__item:only-child {max-width: unset;}"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "multicolumn_aWYaBQ": {
       "type": "multicolumn",
       "blocks": {
@@ -339,6 +340,75 @@
         "show_text_below": false
       }
     },
+    "featured_product_TX9mhU": {
+      "type": "featured-product",
+      "blocks": {
+        "text_9QbaAB": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_DeLDB8": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_qJ3GNH": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_jMtfxc": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_BTKyfa": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_qJRigP": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_phkE8D": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_9QbaAB",
+        "title_DeLDB8",
+        "price_qJ3GNH",
+        "variant_picker_jMtfxc",
+        "quantity_selector_BTKyfa",
+        "buy_buttons_qJRigP",
+        "share_phkE8D"
+      ],
+      "settings": {
+        "product": "yodoko-premium-outdoor-shed",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "custom_liquid_VrbBen": {
       "type": "custom-liquid",
       "settings": {
@@ -352,14 +422,15 @@
   "order": [
     "banner",
     "custom_liquid_FwjbAm",
-    "slideshow_PMhYb6",
     "slideshow_h3Kt3w",
+    "slideshow_PMhYb6",
+    "multicolumn_AjCpja",
     "product-grid",
     "multicolumn_CMkX76",
     "multicolumn_yBrTWn",
-    "multicolumn_AjCpja",
     "multicolumn_aWYaBQ",
     "image_banner_c6Xj9E",
+    "featured_product_TX9mhU",
     "custom_liquid_VrbBen"
   ]
 }
