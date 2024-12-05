@@ -1,12 +1,12 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -72,6 +72,18 @@
         "swipe_on_mobile": false,
         "padding_top": 36,
         "padding_bottom": 36
+      }
+    },
+    "custom_liquid_MFR6G9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div:empty {display: block;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div id=\"fire-pit-shed\"></div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multicolumn_mVgkKU": {
@@ -147,6 +159,7 @@
     "main",
     "rich_text_et6RjC",
     "multicolumn_JmGGKN",
+    "custom_liquid_MFR6G9",
     "multicolumn_mVgkKU",
     "multicolumn_VfEBQ6"
   ]
