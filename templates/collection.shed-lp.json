@@ -64,6 +64,80 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
+    "slideshow_h3Kt3w": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_KQYArg": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/ESF-1907A_WE-2_ab010839-4b8a-40ef-a0db-11b740e538e7.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_kyQKiX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/LMD-2225DW_LKD-1825_0ac26fb7-484c-4fc6-aa8e-55d82a510024.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_qAJU4t": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/LMD-2215HSM_LKD-1515H_e1b86d12-29ed-4949-b234-97af959b672e.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_KQYArg",
+        "slide_kyQKiX",
+        "slide_qAJU4t"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
     "product-grid": {
       "type": "main-collection-product-grid",
       "settings": {
@@ -279,6 +353,7 @@
     "banner",
     "custom_liquid_FwjbAm",
     "slideshow_PMhYb6",
+    "slideshow_h3Kt3w",
     "product-grid",
     "multicolumn_CMkX76",
     "multicolumn_yBrTWn",
