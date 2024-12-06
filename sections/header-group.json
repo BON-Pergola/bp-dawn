@@ -81,6 +81,10 @@
     },
     "header": {
       "type": "header",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.header__heading-logo {width: 400px; }}",
+        "@media screen and (max-width: 749px) {.header {padding-left: 1rem; padding-right: 1rem; } .header__heading-link {padding: 0 0 0 1rem; }}"
+      ],
       "settings": {
         "logo_position": "top-center",
         "menu": "main-menu",
@@ -101,7 +105,7 @@
     "custom_liquid_4yryDW": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{% style %}\n{%- comment -%}\nAllow use of page width variable\n{%- endcomment -%}\n\nmain {\n--pw: var(--page-width);\n}\n{% endstyle %}",
+        "custom_liquid": "{% style %}\n{%- comment -%}\nAllow use of page width variable\n{%- endcomment -%}\n\nmain {\n--pw: var(--page-width);\n}\n{% endstyle %}\n\n<script>\nfunction waitForElm(selector) {\n    return new Promise(resolve => {\n        if (document.querySelector(selector)) {\n            return resolve(document.querySelector(selector));\n        }\n\n        const observer = new MutationObserver(mutations => {\n            if (document.querySelector(selector)) {\n                observer.disconnect();\n                resolve(document.querySelector(selector));\n            }\n        });\n\n        // If you get \"parameter 1 is not of type 'Node'\" error, see https://stackoverflow.com/a/77855838/492336\n        observer.observe(document.body, {\n            childList: true,\n            subtree: true\n        });\n    });\n}\nwaitForElm(\".header__heading-logo-wrapper>img\").then((elm) => {\n    elm.sizes = '(max-width: 600px) 50vw, 400px'\n});\n</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
