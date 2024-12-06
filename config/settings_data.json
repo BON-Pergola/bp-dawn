@@ -436,7 +436,8 @@
   },
   "platform_customizations": {
     "custom_css": [
-      ".rte,p,td,th {color: rgba(var(--color-foreground), 1);}"
+      ".rte,p,td,th {color: rgba(var(--color-foreground), 1);}",
+      ".tmenu_item--root .tmenu_item_display_header > .tmenu_item_link > .tmenu_item_text {font-weight: bold !important; color: #db1b7b !important;}"
     ]
   }
 }
