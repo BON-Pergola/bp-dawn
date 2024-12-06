@@ -133,6 +133,7 @@
       "block_order": [
         "collapsible_row_t9QiFb"
       ],
+      "disabled": true,
       "settings": {
         "caption": "",
         "heading": "{{ product.title }}",
