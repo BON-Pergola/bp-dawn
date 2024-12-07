@@ -78,12 +78,48 @@
             "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{%- if awards != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
           }
         },
-        "icon_with_text_F9hepQ": {
+        "icon_with_text_NXnTtf": {
           "type": "icon-with-text",
           "settings": {
             "layout": "vertical",
             "icon_1": "heart",
-            "heading_1": "Designed in California",
+            "heading_1": "Known As Best Shed In The Industry",
+            "icon_2": "heart",
+            "heading_2": "20 Years Structure Warranty",
+            "icon_3": "heart",
+            "heading_3": "Made in Japan. Yodogawa Steel for 100+ Years in History"
+          }
+        },
+        "icon_with_text_FhXyB7": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "star",
+            "heading_1": "Heat Reduction Technology For Storage",
+            "icon_2": "star",
+            "heading_2": "Made With Material Used For Airport/Stadium",
+            "icon_3": "check_mark",
+            "heading_3": "Impact Tested on Sides: 165LB/10ft"
+          }
+        },
+        "icon_with_text_rdXL3J": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "check_mark",
+            "heading_1": "Wind Resistant Rate: 76MPH",
+            "icon_2": "check_mark",
+            "heading_2": "Snow Resistant Test: 25LB/SQFT",
+            "icon_3": "check_mark",
+            "heading_3": "Salt Water Spray Test: 500 hours"
+          }
+        },
+        "icon_with_text_F9hepQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "lock",
+            "heading_1": "Quality Lock For Safety",
             "icon_2": "truck",
             "heading_2": "Free US Shipping",
             "icon_3": "none",
@@ -102,6 +138,9 @@
         "custom_liquid_4iVVqJ",
         "icon_with_text_G8HiNt",
         "custom_liquid_MxKPgj",
+        "icon_with_text_NXnTtf",
+        "icon_with_text_FhXyB7",
+        "icon_with_text_rdXL3J",
         "icon_with_text_F9hepQ"
       ],
       "custom_css": [
