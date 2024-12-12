@@ -326,6 +326,54 @@
         "padding_bottom": 36
       }
     },
+    "image_with_text_tNfdUm": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xTFqUd": {
+          "type": "heading",
+          "settings": {
+            "heading": "Smart Home System - Bond Bridge Pro",
+            "heading_size": "h1"
+          }
+        },
+        "text_aDxrgd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Bond Bridge Smart System is the perfect addition to all elements of your pergola. It’s an all-in-one smart device that’s amazingly convenient. Raise or lower the screens from your smart phone or connect the Bond Bridge Pro to lighting fixtures to illuminate the yard at any moment. The Bond Bridge Smart System is compatible with Bon Villa Pergola, Bon motorized screens, ceiling fans, fireplaces, lighting fixtures or any other RF Remote controlled device. Plus, you can connect it to other smart home devices for peak satisfaction.</p><ul><li>Add Wi-Fi to ceiling fans, fireplaces and shades</li><li>Ethernet port & PoE technology</li><li>Smart home integrations</li><li>Ceiling and wall mount</li><li>Works with Alexa, Google Home, SmartThings, and Siri</li><li>Remote Control with App</li><li>Works with iPhone or Android</li><li>No installation needed</li><li>Smart home functionality without breaking the bank</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "button_iPbyFX": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xTFqUd",
+        "text_aDxrgd",
+        "button_iPbyFX"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Untitled-1.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "rich_text_wNYwLB": {
       "type": "rich-text",
       "blocks": {
@@ -489,6 +537,7 @@
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
     "collapsible_content_wKTDUi",
+    "image_with_text_tNfdUm",
     "rich_text_wNYwLB",
     "172322797970b0fe80",
     "multicolumn",
