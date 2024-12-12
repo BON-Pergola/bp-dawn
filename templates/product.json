@@ -44,6 +44,42 @@
           "type": "quantity_selector",
           "settings": {}
         },
+        "icon_with_text_F9hepQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "check_mark",
+            "heading_1": "Automatically control your outdoor louvers / screens / heater / lighting based on wind speed, rain, or sunlight intensity measurements.",
+            "icon_2": "check_mark",
+            "heading_2": "Require the Bond Bridge Pro as a HUB",
+            "icon_3": "check_mark",
+            "heading_3": "Real time In-App weather data, signal strength and battery status (every 10 seconds)"
+          }
+        },
+        "icon_with_text_YW7DN3": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "check_mark",
+            "heading_1": "Can be linked to control multiple screens, louvers, and shutters via the Bond Home app",
+            "icon_2": "check_mark",
+            "heading_2": "Power options: Solar powered, 2xAA Batteries, and 12VDC when operating under 35ºF (optional)",
+            "icon_3": "check_mark",
+            "heading_3": "Installed on a 1” pole"
+          }
+        },
+        "icon_with_text_Mxe4qm": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "check_mark",
+            "heading_1": "IP67 rated",
+            "icon_2": "none",
+            "heading_2": "",
+            "icon_3": "none",
+            "heading_3": ""
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -55,18 +91,6 @@
           "type": "custom_liquid",
           "settings": {
             "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
-          }
-        },
-        "icon_with_text_F9hepQ": {
-          "type": "icon-with-text",
-          "settings": {
-            "layout": "vertical",
-            "icon_1": "heart",
-            "heading_1": "Designed in California",
-            "icon_2": "truck",
-            "heading_2": "Free US Shipping",
-            "icon_3": "none",
-            "heading_3": ""
           }
         },
         "custom_liquid_GDUqWQ": {
@@ -83,9 +107,11 @@
         "price",
         "variant_picker",
         "quantity_selector",
+        "icon_with_text_F9hepQ",
+        "icon_with_text_YW7DN3",
+        "icon_with_text_Mxe4qm",
         "buy_buttons",
         "custom_liquid_MxKPgj",
-        "icon_with_text_F9hepQ",
         "custom_liquid_GDUqWQ"
       ],
       "custom_css": [
@@ -231,6 +257,67 @@
         "color_scheme": "scheme-4",
         "image_behavior": "none",
         "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_wKTDUi": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_g3X6YQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Spec Sheet",
+            "icon": "check_mark",
+            "row_content": "<p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Breeze-Pro-Spec-Sheet.pdf?v=1725497913\" target=\"_blank\" title=\"Bond Breeze pro Spec Sheet\">Bond Breeze pro Spec Sheet</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dfyyfr": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "User Manual",
+            "icon": "check_mark",
+            "row_content": "<p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Breeze_Pro_User_Manual.pdf?v=1725497910\" target=\"_blank\" title=\"Bond Breeze pro User Manual\">Bond Breeze pro User Manual</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_jVnHYa": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Recommended Power Supply (hard wire)",
+            "icon": "check_mark",
+            "row_content": "<p><a href=\"https://www.amazon.com/Voltage-Waterproof-Transformer-Adapter-Outdoor/dp/B07TJP91QH?th=1\" target=\"_blank\" title=\"If you are trying to connect this hard wired completely.\">If you are trying to connect this hard wired completely.</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VNhU9T": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Recommended Mount (Aluminum)",
+            "icon": "check_mark",
+            "row_content": "<p>Recommended Mount <a href=\"https://www.amazon.com/SureCall-Outdoor-Antenna-Mounting-Adjustable/dp/B01KC1MM0W?th=1\" target=\"_blank\" title=\"Mounting Bracket (Aluminum)\">Mounting Bracket (Aluminum)</a></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_g3X6YQ",
+        "collapsible_row_dfyyfr",
+        "collapsible_row_jVnHYa",
+        "collapsible_row_VNhU9T"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "FAQS",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
         "padding_top": 36,
         "padding_bottom": 36
       }
@@ -397,6 +484,7 @@
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
+    "collapsible_content_wKTDUi",
     "rich_text_wNYwLB",
     "172322797970b0fe80",
     "multicolumn",
