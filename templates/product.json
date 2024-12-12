@@ -46,6 +46,7 @@
         },
         "icon_with_text_F9hepQ": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
@@ -58,6 +59,7 @@
         },
         "icon_with_text_YW7DN3": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
@@ -70,6 +72,7 @@
         },
         "icon_with_text_Mxe4qm": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
