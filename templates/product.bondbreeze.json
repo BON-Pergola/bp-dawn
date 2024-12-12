@@ -44,8 +44,15 @@
           "type": "quantity_selector",
           "settings": {}
         },
+        "custom_liquid_MxKPgj": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
+          }
+        },
         "icon_with_text_F9hepQ": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
@@ -58,6 +65,7 @@
         },
         "icon_with_text_YW7DN3": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
@@ -70,6 +78,7 @@
         },
         "icon_with_text_Mxe4qm": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
@@ -87,12 +96,6 @@
             "show_gift_card_recipient": true
           }
         },
-        "custom_liquid_MxKPgj": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
-          }
-        },
         "custom_liquid_GDUqWQ": {
           "type": "custom_liquid",
           "settings": {
@@ -107,11 +110,11 @@
         "price",
         "variant_picker",
         "quantity_selector",
+        "custom_liquid_MxKPgj",
         "icon_with_text_F9hepQ",
         "icon_with_text_YW7DN3",
         "icon_with_text_Mxe4qm",
         "buy_buttons",
-        "custom_liquid_MxKPgj",
         "custom_liquid_GDUqWQ"
       ],
       "custom_css": [
