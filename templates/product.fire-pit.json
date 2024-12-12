@@ -33,6 +33,12 @@
           "type": "price",
           "settings": {}
         },
+        "custom_liquid_MxKPgj": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
+          }
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -49,12 +55,6 @@
           "settings": {
             "show_dynamic_checkout": true,
             "show_gift_card_recipient": true
-          }
-        },
-        "custom_liquid_MxKPgj": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
           }
         },
         "icon_with_text_F9hepQ": {
@@ -81,10 +81,10 @@
         "title",
         "caption",
         "price",
+        "custom_liquid_MxKPgj",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "custom_liquid_MxKPgj",
         "icon_with_text_F9hepQ",
         "custom_liquid_GDUqWQ"
       ],
