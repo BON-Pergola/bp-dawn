@@ -101,42 +101,24 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "slideshow_PMhYb6": {
-      "type": "slideshow",
-      "blocks": {
-        "slide_6wEitz": {
-          "type": "slide",
-          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
-          "settings": {
-            "image": "{{ block.repeater.media.value }}",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "",
-            "button_style_secondary": false,
-            "box_align": "bottom-left",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-3",
-            "text_alignment_mobile": "center"
-          }
-        }
-      },
-      "block_order": [
-        "slide_6wEitz"
-      ],
-      "disabled": true,
+    "product-grid": {
+      "type": "main-collection-product-grid",
       "settings": {
-        "layout": "full_bleed",
-        "slide_height": "small",
-        "slider_visual": "counter",
-        "auto_rotate": true,
-        "change_slides_speed": 7,
-        "image_behavior": "none",
-        "show_text_below": true,
-        "accessibility_info": "Slideshow about our brand"
+        "products_per_page": 16,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-4",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "multicolumn_AjCpja": {
@@ -176,24 +158,51 @@
         "padding_bottom": 36
       }
     },
-    "product-grid": {
-      "type": "main-collection-product-grid",
+    "custom_liquid_VrbBen": {
+      "type": "custom-liquid",
       "settings": {
-        "products_per_page": 16,
-        "columns_desktop": 3,
-        "color_scheme": "scheme-4",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "enable_filtering": true,
-        "filter_type": "horizontal",
-        "enable_sorting": true,
-        "columns_mobile": "2",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "custom_liquid": "<div class=\"video-row\">\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/kjQSXlHG1E8?si=Fz_7pZQKTvAAETJu\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/nbXBpYtfz1Q?si=GdibvMxbub9PKTks\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/XWIGUHyCzgM?si=QjJwGe80mR5xoP4\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n</div>\n\n<style>\n  .video-row {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: center; \n  }\n\n  .video-item {\n    width: calc(33.33% - 20px); /* Adjusted width to account for margins */\n    margin: 10px; \n  }\n\n  /* Mobile: One video per row */\n  @media (max-width: 768px) { \n    .video-item {\n      width: 100%; \n    }\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "slideshow_PMhYb6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_6wEitz": {
+          "type": "slide",
+          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6wEitz"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "small",
+        "slider_visual": "counter",
+        "auto_rotate": true,
+        "change_slides_speed": 7,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
       }
     },
     "multicolumn_CMkX76": {
@@ -412,25 +421,16 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
-    },
-    "custom_liquid_VrbBen": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/kjQSXlHG1E8?si=BhsWuCEP1ihKyFrG\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n\n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/nbXBpYtfz1Q?si=A38LwviItY1GKw3S\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
     }
   },
   "order": [
     "banner",
     "custom_liquid_FwjbAm",
     "slideshow_h3Kt3w",
+    "product-grid",
+    "multicolumn_AjCpja",
     "custom_liquid_VrbBen",
     "slideshow_PMhYb6",
-    "multicolumn_AjCpja",
-    "product-grid",
     "multicolumn_CMkX76",
     "multicolumn_yBrTWn",
     "multicolumn_aWYaBQ",
