@@ -23,7 +23,7 @@
     "custom_liquid_mtB7jr": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{% assign sheets = page.metafields.custom.spec_sheets.value %}\n<div class=\"page-width rte\">\n\t<ul>\n\t\t{% for sheet in sheets %}\n\t\t\t<li><a href=\"{{ sheet.file.value.url }}\">{{ sheet.name }} spec sheet</a></li>\n\t\t{% endfor %}\n\t</ul>\n</div>",
+        "custom_liquid": "{% assign sheets = page.metafields.custom.spec_sheets.value %}\n<div class=\"page-width rte\">\n\t<ul>\n\t\t{% for sheet in sheets %}\n\t\t\t<li><a href=\"{{ sheet.file.value.url }}\">Spec sheet for {{ sheet.name }}</a></li>\n\t\t{% endfor %}\n\t</ul>\n</div>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 52
