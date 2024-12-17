@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_wU7KAC": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "img {max-width: 100%;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "ul {list-style-position: outside;}",
+        "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem;}}"
+      ],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_3L9Tb7": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_wU7KAC",
+    "main",
+    "custom_liquid_3L9Tb7"
+  ]
+}
