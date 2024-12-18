@@ -201,6 +201,11 @@
           "button_vertical_position": "lowest",
           "greeting_message": ""
         }
+      },
+      "11930381387227303479": {
+        "type": "shopify://apps/common-ninja-comparison-tables/blocks/app-embed-block/ec6400d6-5ee0-4f0c-bc55-28e6510f1481",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
