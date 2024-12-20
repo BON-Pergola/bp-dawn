@@ -356,6 +356,29 @@
         "padding_bottom": 36
       }
     },
+    "rich_text_4NK3xQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_q87iQX": {
+          "type": "heading",
+          "settings": {
+            "heading": "How We Stack Up",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_q87iQX"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "17345542837ae9b389": {
       "type": "apps",
       "blocks": {
@@ -1029,6 +1052,7 @@
     "page_NUXW9w",
     "slideshow_WbGqjf",
     "multicolumn_BM9kFq",
+    "rich_text_4NK3xQ",
     "17345542837ae9b389",
     "rich_text_8zxhyL",
     "slideshow_BfEW3R",
