@@ -374,6 +374,33 @@
         "include_margins": true
       }
     },
+    "rich_text_8zxhyL": {
+      "type": "rich-text",
+      "blocks": {
+        "button_bxWbQj": {
+          "type": "button",
+          "settings": {
+            "button_label": "SEE MORE",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "button_bxWbQj"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "slideshow_BfEW3R": {
       "type": "slideshow",
       "blocks": {
@@ -1003,6 +1030,7 @@
     "slideshow_WbGqjf",
     "multicolumn_BM9kFq",
     "17345542837ae9b389",
+    "rich_text_8zxhyL",
     "slideshow_BfEW3R",
     "multicolumn_fbpnhB",
     "image_banner_Ub9Tcy",
