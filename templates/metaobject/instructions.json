@@ -120,6 +120,100 @@
         "padding_bottom": 0
       }
     },
+    "image_with_text_NH7FJK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Tr4x6m": {
+          "type": "heading",
+          "settings": {
+            "heading": "Projection/Length Adjustment:",
+            "heading_size": "h1"
+          }
+        },
+        "text_YRhKht": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You can size down on the projection/length by cutting the LOUVER BEAM (where the louvers are on). This has to be measured and calculated precisely before doing so. The distance between each louver is 12cm. After you cut the beam, cut the gutter in the exact distance as the beam. Then drill the holes the same as the beam to post connection. Sanding if necessary.<br/><strong>Example</strong>: If you are planning to make reduction of 1 feet on the length = 30.48cm. You can go to closest of either 24 or 36cm. So simply have it cut under CM or have CM divide 2.54 to get each inch. (Never round up, but round down by 1/8 inch gap. Round up the cut down number will make insufficient space to fit the last louver)</p>",
+            "text_style": "body"
+          }
+        },
+        "button_MYpTc9": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Tr4x6m",
+        "text_YRhKht",
+        "button_MYpTc9"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Screen_Shot_2023-05-02_at_1.46.17_PM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_tghpjG": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dL77kj": {
+          "type": "heading",
+          "settings": {
+            "heading": "How Do I Have Two Pergola Butt Flush Next To Each Other?",
+            "heading_size": "h1"
+          }
+        },
+        "text_M77efK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For the top gap, you will need to get some non rust cover like aluminum flushing to cover the gap in between the pergola on the top.</p><p>For the post to be flush together, you will need to modify the base plate like below pictures.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_fNYnqM": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dL77kj",
+        "text_M77efK",
+        "button_fNYnqM"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Screen_Shot_2023-05-02_at_1.47.45_PM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "custom_liquid_BFyCRy": {
       "type": "custom-liquid",
       "settings": {
@@ -171,6 +265,8 @@
     "rich_text_RcAb8U",
     "multicolumn_AQjDFf",
     "image_with_text_manVqm",
+    "image_with_text_NH7FJK",
+    "image_with_text_tghpjG",
     "custom_liquid_BFyCRy",
     "multicolumn_tN7XEC"
   ]
