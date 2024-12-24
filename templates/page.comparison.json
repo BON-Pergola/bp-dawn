@@ -21,6 +21,36 @@
         "padding_bottom": 28
       }
     },
+    "rich_text_34bJDT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hBrMYr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Picking Your Pergola",
+            "heading_size": "h1"
+          }
+        },
+        "text_FGxH7b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We want you to make the best decision for your home or workplace. Compare our pergola offerings against what is available in the market. We are confident that we stack up with the best at competitive prices. Our service is second to none.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hBrMYr",
+        "text_FGxH7b"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "1734654032f2a53845": {
       "type": "apps",
       "blocks": {
@@ -64,6 +94,7 @@
   },
   "order": [
     "main",
+    "rich_text_34bJDT",
     "1734654032f2a53845",
     "rich_text_nmYCUQ"
   ]
