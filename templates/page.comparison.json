@@ -38,10 +38,33 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "rich_text_nmYCUQ": {
+      "type": "rich-text",
+      "blocks": {
+        "text_E3K996": {
+          "type": "text",
+          "settings": {
+            "text": "<p>* Lead Time from Order is the amount of time between the order is finalized and placed and when it is shipped out. This does not include design consultation time that is common in custom orders. </p><p>** Aluminum is a perfect material for lower maintenance and longer product life. Wood rots, vinyl can give off toxic fumes and steel can rust. Premium pergolas (like ours) are built with high-gauge, rust-free aluminum. </p><p>*** Dealer support  may or may not  be included in the price of your pergola. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_E3K996"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "main",
-    "1734654032f2a53845"
+    "1734654032f2a53845",
+    "rich_text_nmYCUQ"
   ]
 }
