@@ -87,6 +87,7 @@
         "content_alignment": "left",
         "color_scheme": "scheme-3",
         "full_width": true,
+
         "padding_top": 40,
         "padding_bottom": 52
       }
@@ -97,5 +98,6 @@
     "rich_text_34bJDT",
     "1734654032f2a53845",
     "rich_text_nmYCUQ"
+
   ]
 }
