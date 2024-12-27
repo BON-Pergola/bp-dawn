@@ -356,6 +356,74 @@
         "padding_bottom": 36
       }
     },
+    "rich_text_4NK3xQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_q87iQX": {
+          "type": "heading",
+          "settings": {
+            "heading": "How We Stack Up",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_q87iQX"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "17345542837ae9b389": {
+      "type": "apps",
+      "blocks": {
+        "common_ninja_comparison_tables_app_block_x3Ge6A": {
+          "type": "shopify://apps/common-ninja-comparison-tables/blocks/app-block/ec6400d6-5ee0-4f0c-bc55-28e6510f1481",
+          "settings": {
+            "isVisible": true,
+            "appId": "c89bed42-3f54-4529-bf3a-7214a4635fea"
+          }
+        }
+      },
+      "block_order": [
+        "common_ninja_comparison_tables_app_block_x3Ge6A"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_8zxhyL": {
+      "type": "rich-text",
+      "blocks": {
+        "button_bxWbQj": {
+          "type": "button",
+          "settings": {
+            "button_label": "SEE MORE",
+            "button_link": "shopify://pages/product-comparisons",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "button_bxWbQj"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "slideshow_BfEW3R": {
       "type": "slideshow",
       "blocks": {
@@ -984,6 +1052,9 @@
     "page_NUXW9w",
     "slideshow_WbGqjf",
     "multicolumn_BM9kFq",
+    "rich_text_4NK3xQ",
+    "17345542837ae9b389",
+    "rich_text_8zxhyL",
     "slideshow_BfEW3R",
     "multicolumn_fbpnhB",
     "image_banner_Ub9Tcy",
