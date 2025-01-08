@@ -217,6 +217,13 @@
     "image_with_text_gUmG43": {
       "type": "image-with-text",
       "blocks": {
+        "text_WQYiAA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ product.metafields.guide.variant.value.video_main.value.video_embed.value }}</p>",
+            "text_style": "body"
+          }
+        },
         "heading_FNE8mb": {
           "type": "heading",
           "settings": {
@@ -234,12 +241,15 @@
         }
       },
       "block_order": [
+        "text_WQYiAA",
         "heading_FNE8mb",
         "button_aGAxrk"
       ],
       "custom_css": [
         ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
-        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+        ".image-with-text__media-item:has(.placeholder) {display: none;}",
+        ".rte p iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100% !important;}",
+        ".rte:has(iframe) {width: 100%;}"
       ],
       "settings": {
         "image": "{{ product.metafields.guide.variant.value.parent.value.image.value }}",
