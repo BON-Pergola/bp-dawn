@@ -142,6 +142,24 @@
         "padding_bottom": 52
       }
     },
+    "1737504581360e6a37": {
+      "type": "apps",
+      "blocks": {
+        "common_ninja_comparison_tables_app_block_QEMd94": {
+          "type": "shopify://apps/common-ninja-comparison-tables/blocks/app-block/ec6400d6-5ee0-4f0c-bc55-28e6510f1481",
+          "settings": {
+            "isVisible": true,
+            "appId": "c3ac8651-a5a9-4bbc-a014-9445d1a61a09"
+          }
+        }
+      },
+      "block_order": [
+        "common_ninja_comparison_tables_app_block_QEMd94"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
     "image_with_text_MDe4MN": {
       "type": "image-with-text",
       "blocks": {
@@ -424,6 +442,7 @@
   "order": [
     "main",
     "custom_liquid_8GXLDg",
+    "1737504581360e6a37",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
     "rich_text_p4kLCb",
