@@ -107,9 +107,9 @@
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
-            "heading_1": "Wind Resistant Rate: 76MPH",
+            "heading_1": "Wind Resistant Rate: 76 MPH",
             "icon_2": "check_mark",
-            "heading_2": "Snow Resistant Test: 25LB/SQFT",
+            "heading_2": "Snow Resistant Test: 61 PSF",
             "icon_3": "check_mark",
             "heading_3": "Salt Water Spray Test: 500 hours"
           }
