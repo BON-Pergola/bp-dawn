@@ -264,6 +264,20 @@
         "padding_bottom": 36
       }
     },
+    "video_bgG9Gi": {
+      "type": "video",
+      "settings": {
+        "heading": "Video",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "collapsible_content_wKTDUi": {
       "type": "collapsible-content",
       "blocks": {
@@ -359,7 +373,7 @@
         "button_iPbyFX"
       ],
       "settings": {
-        "image": "shopify://shop_images/Untitled-1.jpg",
+        "image": "shopify://shop_images/Bond_Photo_1.png",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -536,6 +550,7 @@
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
+    "video_bgG9Gi",
     "collapsible_content_wKTDUi",
     "image_with_text_tNfdUm",
     "rich_text_wNYwLB",
