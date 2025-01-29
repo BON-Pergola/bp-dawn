@@ -55,25 +55,13 @@
         "text_bM8qkW": {
           "type": "text",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
-          }
-        },
-        "button_gLDzRU": {
-          "type": "button",
-          "settings": {
-            "button_label": "Button label",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "text": "<p>When we set out to create the world's best pergola we thought about what shopper's were looking for. We decided we wanted to create a product with <strong>a warranty you'll never need, a price you don't have to compare, customer service that gives you peace of mind and that is engineered to fit your life. </strong></p>"
           }
         }
       },
       "block_order": [
         "heading_7VXUqD",
-        "text_bM8qkW",
-        "button_gLDzRU"
+        "text_bM8qkW"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -83,12 +71,79 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "multirow_YMqatJ": {
+      "type": "multirow",
+      "blocks": {
+        "row_iTcBie": {
+          "type": "row",
+          "settings": {
+            "caption": "peace of mind",
+            "heading": "Warranty",
+            "text": "<p><strong>Seriously.</strong> We build our pergolas to stand up to even the most extreme weather conditions—we've weathered huge snowfall and historic hurricanes! That's why we stand behind our products with an industry leading 10-15 year warranty. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_R8QWwi": {
+          "type": "row",
+          "settings": {
+            "caption": "unmatched value",
+            "heading": "Pricing",
+            "text": "<p>When we shop, we're looking for value. That's why our pricing is transparent and fair. From the very beginning we want to give you the most bang for your buck, going above and beyond to make your project a success. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_T99pxa": {
+          "type": "row",
+          "settings": {
+            "caption": "Best-in-class",
+            "heading": "Customer Service",
+            "text": "<p>Our reviews agree. Our customer service is not only what sets us apart, but it is why you can shop our pergolas with confidence. Your dream is specific to YOUR situation, and we want to make sure you get what you need to make it come true.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_h4Utp4": {
+          "type": "row",
+          "settings": {
+            "caption": "design",
+            "heading": "Your Life",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_iTcBie",
+        "row_R8QWwi",
+        "row_T99pxa",
+        "row_h4Utp4"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "custom_liquid_wU7KAC",
     "main",
     "custom_liquid_3L9Tb7",
-    "rich_text_RfAPik"
+    "rich_text_RfAPik",
+    "multirow_YMqatJ"
   ]
 }
