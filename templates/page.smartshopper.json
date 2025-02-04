@@ -137,6 +137,48 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "rich_text_49pek9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Rena3L": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tell Us Your Story",
+            "heading_size": "h1"
+          }
+        },
+        "text_ftbmVj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We will help you build the perfect pergola to fit your story. A play place for your grand kids? Shelter to protect your skin?</p>"
+          }
+        },
+        "button_tBA8YG": {
+          "type": "button",
+          "settings": {
+            "button_label": "Call Now",
+            "button_link": "tel:+19497163678",
+            "button_style_secondary": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Rena3L",
+        "text_ftbmVj",
+        "button_tBA8YG"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -144,6 +186,7 @@
     "main",
     "custom_liquid_3L9Tb7",
     "rich_text_RfAPik",
-    "multirow_YMqatJ"
+    "multirow_YMqatJ",
+    "rich_text_49pek9"
   ]
 }
