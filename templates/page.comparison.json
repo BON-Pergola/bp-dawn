@@ -34,7 +34,7 @@
         "text_FGxH7b": {
           "type": "text",
           "settings": {
-            "text": "<p>When shopping for a pergola consider the \"big three\" of </p>"
+            "text": "<p>When shopping for a pergola start with the \"big three\" of price, warranty and customer service.</p>"
           }
         }
       },
@@ -57,30 +57,32 @@
         "row_T9qXaR": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
+            "image": "shopify://shop_images/VP2.013x19DGWoodburyCollection2.jpg",
+            "caption": "",
+            "heading": "Price",
+            "text": "<p>It's really mostly about value (or bang for buck). As with anything, you pay for what you get, so consider carefully the qualities, features and ease of ownership when you are evaluating the price. </p><p>At Bon Pergola, we try to provide the best possible product at a price that reflects that there are <strong>no middlemen</strong>. That means you can get a luxury product at a reasonable price!</p>",
+            "button_label": "",
             "button_link": ""
           }
         },
         "row_mnxmda": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
+            "image": "shopify://shop_images/a5c34faec0459b5677a26a3d6e08295d.jpg",
+            "caption": "",
+            "heading": "Warranty",
+            "text": "<p>A warranty reflects a company's ability to stand behind their product and their promises. Will the pergola withstand historic weather like the hurricanes and snow that are in the news? What happens if a part wears out our breaks? </p><p>We offer an outstanding warranty because we are confident that you will <strong>never need it.</strong> If you do, we're here for you!</p>",
+            "button_label": "",
             "button_link": ""
           }
         },
         "row_DLWAY7": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
+            "caption": "",
+            "heading": "Customer Service",
+            "text": "<p>Many people are nervous about installing their own pergola, or even buying a pergola for a contractor to install. That's why many companies offer dealer services. </p><p>We work a little differently. We truly want to empower you to get your dream pergola with the guarantee of customer support every step of the way. From choosing the perfect fit, to delivery and even installation and trouble-shooting, you can always <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">pick up the phone to reach a real human being</a>. </p>",
+            "button_label": "",
             "button_link": ""
           }
         }
