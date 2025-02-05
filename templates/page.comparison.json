@@ -60,7 +60,7 @@
             "image": "shopify://shop_images/VP2.013x19DGWoodburyCollection2.jpg",
             "caption": "",
             "heading": "Price",
-            "text": "<p>It's really mostly about value (or bang for buck). As with anything, you pay for what you get, so consider carefully the qualities, features and ease of ownership when you are evaluating the price. </p><p>At Bon Pergola, we try to provide the best possible product at a price that reflects that there are <strong>no middlemen</strong>. That means you can get a luxury product at a reasonable price!</p>",
+            "text": "<p>It's really mostly about value (or bang for buck). As with anything, you pay for what you get, so consider carefully the qualities, features and ease of ownership when you are evaluating the price. (Check the chart below to compare a variety of options!)</p><p>At Bon Pergola, we try to provide the best possible product at a price that reflects that there are <strong>no middlemen</strong>. That means you can get a luxury product at a reasonable price!</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -79,6 +79,7 @@
         "row_DLWAY7": {
           "type": "row",
           "settings": {
+            "image": "shopify://shop_images/20947fdf8f11f8f358aa6e292edd7d92.jpg",
             "caption": "",
             "heading": "Customer Service",
             "text": "<p>Many people are nervous about installing their own pergola, or even buying a pergola for a contractor to install. That's why many companies offer dealer services. </p><p>We work a little differently. We truly want to empower you to get your dream pergola with the guarantee of customer support every step of the way. From choosing the perfect fit, to delivery and even installation and trouble-shooting, you can always <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">pick up the phone to reach a real human being</a>. </p>",
@@ -106,6 +107,36 @@
         "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
+      }
+    },
+    "rich_text_wrWJE3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_q6h4ex": {
+          "type": "heading",
+          "settings": {
+            "heading": "Dare to compare",
+            "heading_size": "h2"
+          }
+        },
+        "text_tN7mTP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>There are so many options available, that we want to help demonstrate where we stack up against the most common ones. </p><p>The bottom line? Bon Pergola is a high-end product, at a reasonable price with customer service you have to experience to believe. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_q6h4ex",
+        "text_tN7mTP"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     },
     "1734654032f2a53845": {
@@ -153,6 +184,7 @@
     "main",
     "rich_text_34bJDT",
     "multirow_Pwjjet",
+    "rich_text_wrWJE3",
     "1734654032f2a53845",
     "rich_text_nmYCUQ"
   ]
