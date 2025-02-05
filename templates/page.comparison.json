@@ -122,7 +122,7 @@
         "text_tN7mTP": {
           "type": "text",
           "settings": {
-            "text": "<p>There are so many options available, that we want to help demonstrate where we stack up against the most common ones. </p><p>The bottom line? Bon Pergola is a high-end product, at a reasonable price with customer service you have to experience to believe. </p>"
+            "text": "<p>There are so many options available, that we want to help demonstrate where we stack up against the most common ones. </p><p><strong>The bottom line?</strong> <strong>Bon Pergola is a high-end product, at a reasonable price with customer service you have to experience to believe. </strong></p>"
           }
         }
       },
@@ -133,7 +133,7 @@
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
-        "color_scheme": "",
+        "color_scheme": "scheme-4",
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
