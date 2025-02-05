@@ -142,6 +142,7 @@
         "padding_bottom": 52
       }
     },
+
     "1737504581360e6a37": {
       "type": "apps",
       "blocks": {
@@ -154,6 +155,7 @@
         }
       },
       "block_order": [
+
         "common_ninja_comparison_tables_app_block_QEMd94"
       ],
       "settings": {
