@@ -142,33 +142,11 @@
         "padding_bottom": 52
       }
     },
-    "rich_text_AhqHBH": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_tNyXJN": {
-          "type": "heading",
-          "settings": {
-            "heading": "Compare Our Kits",
-            "heading_size": "h1"
-          }
-        }
-      },
-      "block_order": [
-        "heading_tNyXJN"
-      ],
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "17362936768bb28cf9": {
+
+    "1737504581360e6a37": {
       "type": "apps",
       "blocks": {
-        "common_ninja_comparison_tables_app_block_N8UjpN": {
+        "common_ninja_comparison_tables_app_block_QEMd94": {
           "type": "shopify://apps/common-ninja-comparison-tables/blocks/app-block/ec6400d6-5ee0-4f0c-bc55-28e6510f1481",
           "settings": {
             "isVisible": true,
@@ -177,7 +155,8 @@
         }
       },
       "block_order": [
-        "common_ninja_comparison_tables_app_block_N8UjpN"
+
+        "common_ninja_comparison_tables_app_block_QEMd94"
       ],
       "settings": {
         "include_margins": true
@@ -465,8 +444,7 @@
   "order": [
     "main",
     "custom_liquid_8GXLDg",
-    "rich_text_AhqHBH",
-    "17362936768bb28cf9",
+    "1737504581360e6a37",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
     "rich_text_p4kLCb",

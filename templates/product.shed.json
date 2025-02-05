@@ -107,9 +107,9 @@
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",
-            "heading_1": "Wind Resistant Rate: 76MPH",
+            "heading_1": "Wind Resistant Rate: 76 MPH",
             "icon_2": "check_mark",
-            "heading_2": "Snow Resistant Test: 25LB/SQFT",
+            "heading_2": "Snow Resistant Test: 61 PSF",
             "icon_3": "check_mark",
             "heading_3": "Salt Water Spray Test: 500 hours"
           }
@@ -217,6 +217,13 @@
     "image_with_text_gUmG43": {
       "type": "image-with-text",
       "blocks": {
+        "text_WQYiAA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ product.metafields.guide.variant.value.video_main.value.video_embed.value }}</p>",
+            "text_style": "body"
+          }
+        },
         "heading_FNE8mb": {
           "type": "heading",
           "settings": {
@@ -234,12 +241,15 @@
         }
       },
       "block_order": [
+        "text_WQYiAA",
         "heading_FNE8mb",
         "button_aGAxrk"
       ],
       "custom_css": [
         ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
-        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+        ".image-with-text__media-item:has(.placeholder) {display: none;}",
+        ".rte p iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100% !important;}",
+        ".rte:has(iframe) {width: 100%;}"
       ],
       "settings": {
         "image": "{{ product.metafields.guide.variant.value.parent.value.image.value }}",
@@ -255,42 +265,6 @@
         "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
-      }
-    },
-    "rich_text_DHcF6c": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_QDjx4h": {
-          "type": "heading",
-          "settings": {
-            "heading": "Easy and Smooth Installation",
-            "heading_size": "h2"
-          }
-        },
-        "button_4e39ht": {
-          "type": "button",
-          "settings": {
-            "button_label": "See installation guide",
-            "button_link": "{{ product.metafields.custom.installation_guide.value.system.url }}",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_QDjx4h",
-        "button_4e39ht"
-      ],
-      "disabled": true,
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "scheme-4",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
       }
     },
     "rich_text_VMHjVy": {
@@ -592,7 +566,6 @@
     "custom_liquid_8GXLDg",
     "image_with_text_MDe4MN",
     "image_with_text_gUmG43",
-    "rich_text_DHcF6c",
     "rich_text_VMHjVy",
     "172322797970b0fe80",
     "multicolumn",
