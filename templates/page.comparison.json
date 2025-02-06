@@ -157,6 +157,51 @@
         "include_margins": true
       }
     },
+    "multirow_k8XF9M": {
+      "type": "multirow",
+      "blocks": {
+        "row_xLfddV": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/76.png",
+            "caption": "",
+            "heading": "Ready to shop?",
+            "text": "<p>Start by taking a look at our kits. Even if you want a completely custom design our kits will give you an idea of all the features and possibilities to fit whatever your story calls for. </p>",
+            "button_label": "SHOP NOW",
+            "button_link": "https://www.bonpergola.com/collections/pergola-kits"
+          }
+        },
+        "row_pVUJRb": {
+          "type": "row",
+          "settings": {
+            "caption": "",
+            "heading": "Still have questions?",
+            "text": "<p>No problem! Our experienced team is happy to hear about your situation and help you make the best possible decision. </p>",
+            "button_label": "CALL NOW",
+            "button_link": "tel:+19497163678"
+          }
+        }
+      },
+      "block_order": [
+        "row_xLfddV",
+        "row_pVUJRb"
+      ],
+      "settings": {
+        "image_height": "small",
+        "desktop_image_width": "small",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "rich_text_nmYCUQ": {
       "type": "rich-text",
       "blocks": {
@@ -186,6 +231,7 @@
     "multirow_Pwjjet",
     "rich_text_wrWJE3",
     "1734654032f2a53845",
+    "multirow_k8XF9M",
     "rich_text_nmYCUQ"
   ]
 }
