@@ -33,6 +33,7 @@
       "block_order": [
         "column_RXQXbQ"
       ],
+      "disabled": true,
       "custom_css": [
         "a {margin: 0;}"
       ],
@@ -55,17 +56,216 @@
     },
     "custom_liquid_3L9Tb7": {
       "type": "custom-liquid",
+      "disabled": true,
       "settings": {
         "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "collapsible_content_9NdRW6": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_zRDEG4": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group[\"urgent-troubleshooting-process\"].faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_zRDEG4"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group[\"urgent-troubleshooting-process\"].name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_tRNbrK": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_ixn6B8": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group[\"shipping-delivery\"].faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_ixn6B8"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group[\"shipping-delivery\"].name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_m334Lb": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_mhw3k8": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group.payment.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_mhw3k8"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group.payment.name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_wkgHf7": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_hCADnj": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group.troubleshooting.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_hCADnj"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group.troubleshooting.name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_FJJJGB": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_nqVtUT": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group[\"assembly-installation\"].faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_nqVtUT"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group[\"assembly-installation\"].name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_g3PgdY": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_CEzgFa": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobjects.faq_group[\"why-bon-pergola\"].faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_CEzgFa"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ metaobjects.faq_group[\"why-bon-pergola\"].name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "multicolumn_jbGEnX",
-    "custom_liquid_3L9Tb7"
+    "custom_liquid_3L9Tb7",
+    "collapsible_content_9NdRW6",
+    "collapsible_content_tRNbrK",
+    "collapsible_content_m334Lb",
+    "collapsible_content_wkgHf7",
+    "collapsible_content_FJJJGB",
+    "collapsible_content_g3PgdY"
   ]
 }
