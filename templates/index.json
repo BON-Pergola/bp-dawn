@@ -400,10 +400,16 @@
     "rich_text_8zxhyL": {
       "type": "rich-text",
       "blocks": {
+        "text_YmrJ6Q": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Learn more about the \"big three\" things you should be considering when you're shopping for a pergola.</p>"
+          }
+        },
         "button_bxWbQj": {
           "type": "button",
           "settings": {
-            "button_label": "SEE MORE",
+            "button_label": "SHOP SMARTER",
             "button_link": "shopify://pages/product-comparisons",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -413,6 +419,7 @@
         }
       },
       "block_order": [
+        "text_YmrJ6Q",
         "button_bxWbQj"
       ],
       "settings": {
