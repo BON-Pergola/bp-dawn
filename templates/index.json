@@ -365,10 +365,17 @@
             "heading": "The Smart Shopper's Choice",
             "heading_size": "h1"
           }
+        },
+        "text_xYzP4C": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We know you're looking for a pergola with the smartest features on the market (easy to install, smart sensors...we could go on).</p><p><strong>But we also know that price, warranty and customer service</strong> are the top three things  our shoppers are considering as they shop. </p>"
+          }
         }
       },
       "block_order": [
-        "heading_q87iQX"
+        "heading_q87iQX",
+        "text_xYzP4C"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -377,6 +384,62 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
+      }
+    },
+    "multicolumn_hTygQC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NGJedN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/noun-price-2011179-DB1B7B.png",
+            "title": "Price",
+            "text": "<p>You're looking for value. With no middlemen, we guaranty you'll get the highest quailty product at a fair price.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Fxq4JN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/noun-warranty-2939461-DB1B7B.png",
+            "title": "Warranty",
+            "text": "<p>We stand behind our product because it will stand the test of time. That's why we offer the most outstanding warranty in the industry.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_d8fQbN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/noun-customer-service-7460367-DB1B7B.png",
+            "title": "Customer Service",
+            "text": "<p>We empower our customers to get their dream pergola with outstanding customer service every step of the way. <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Pick up the phone</a> and get in touch with one of our experts.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_NGJedN",
+        "column_Fxq4JN",
+        "column_d8fQbN"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "third",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "17345542837ae9b389": {
@@ -1060,6 +1123,7 @@
     "slideshow_WbGqjf",
     "multicolumn_BM9kFq",
     "rich_text_4NK3xQ",
+    "multicolumn_hTygQC",
     "17345542837ae9b389",
     "rich_text_8zxhyL",
     "slideshow_BfEW3R",
