@@ -394,7 +394,7 @@
           "settings": {
             "image": "shopify://shop_images/noun-price-2011179-DB1B7B.png",
             "title": "Price",
-            "text": "<p>You're looking for value. With no middlemen, we guaranty you'll get the highest quailty product at a fair price.</p>",
+            "text": "<p>You're looking for value. With <strong>no middlemen</strong>, we guaranty you'll get the highest quality product at a fair price.</p>",
             "link_label": "",
             "link": ""
           }
@@ -404,7 +404,7 @@
           "settings": {
             "image": "shopify://shop_images/noun-warranty-2939461-DB1B7B.png",
             "title": "Warranty",
-            "text": "<p>We stand behind our product because it will stand the test of time. That's why we offer the most outstanding warranty in the industry.</p>",
+            "text": "<p>We stand behind our product because it will stand the test of time. That's why we offer <strong>the most outstanding warranty</strong> in the industry.</p>",
             "link_label": "",
             "link": ""
           }
@@ -414,7 +414,7 @@
           "settings": {
             "image": "shopify://shop_images/noun-customer-service-7460367-DB1B7B.png",
             "title": "Customer Service",
-            "text": "<p>We empower our customers to get their dream pergola with outstanding customer service every step of the way. <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Pick up the phone</a> and get in touch with one of our experts.</p>",
+            "text": "<p>We empower our customers to <strong>get their dream pergola</strong> with friendly customer service every step of the way. <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Pick up the phone</a> and get in touch!</p>",
             "link_label": "",
             "link": ""
           }
