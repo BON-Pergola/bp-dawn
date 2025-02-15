@@ -27,14 +27,14 @@
         "heading_hBrMYr": {
           "type": "heading",
           "settings": {
-            "heading": "Picking Your Pergola",
+            "heading": "You're a smart shopper - Here's how to pick your pergola.",
             "heading_size": "h1"
           }
         },
         "text_FGxH7b": {
           "type": "text",
           "settings": {
-            "text": "<p>We want you to make the best decision for your home or workplace. Compare our pergola offerings against what is available in the market. We are confident that we stack up with the best at competitive prices. Our service is second to none.</p>"
+            "text": "<p>When shopping for a pergola start with the \"big three\" of price, warranty and customer service.</p>"
           }
         }
       },
@@ -46,6 +46,94 @@
         "desktop_content_position": "center",
         "content_alignment": "center",
         "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multirow_Pwjjet": {
+      "type": "multirow",
+      "blocks": {
+        "row_T9qXaR": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/VP2.013x19DGWoodburyCollection2.jpg",
+            "caption": "",
+            "heading": "Price",
+            "text": "<p>It's really mostly about value (or bang for buck). As with anything, you pay for what you get, so consider carefully quality, features and ease of ownership when you are evaluating the price. (Check the chart below to compare a variety of options!)</p><p>At Bon Pergola, we try to provide the best possible product at a price that reflects that there are <strong>no middlemen</strong>. That means you can get a luxury product at a reasonable price!</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_mnxmda": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/a5c34faec0459b5677a26a3d6e08295d.jpg",
+            "caption": "",
+            "heading": "Warranty",
+            "text": "<p>A warranty reflects a company's ability to stand behind their product and their promises. Will the pergola withstand historic weather like the hurricanes and snow that are in the news? What happens if a part wears out or breaks? </p><p>We offer an outstanding warranty because we are confident that you will <strong>never need it.</strong> If you do, we're here for you!</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_DLWAY7": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/20947fdf8f11f8f358aa6e292edd7d92.jpg",
+            "caption": "",
+            "heading": "Customer Service",
+            "text": "<p>Many people are nervous about installing their own pergola, or even buying a pergola for a contractor to install. That's why many companies offer dealer services. </p><p>We work a little differently. We truly want to empower you to get your dream pergola with the guarantee of customer support every step of the way. From choosing the perfect fit, to delivery and even installation and trouble-shooting, you can always <a href=\"tel:+19497163678\" title=\"tel:+19497163678\">pick up the phone to reach a real human being</a>. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_T9qXaR",
+        "row_mnxmda",
+        "row_DLWAY7"
+      ],
+      "settings": {
+        "image_height": "small",
+        "desktop_image_width": "small",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "align-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_wrWJE3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_q6h4ex": {
+          "type": "heading",
+          "settings": {
+            "heading": "Dare to compare",
+            "heading_size": "h2"
+          }
+        },
+        "text_tN7mTP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>There are so many options available, that we want to help demonstrate where we stack up against the most common ones. </p><p><strong>The bottom line?</strong> <strong>Bon Pergola is a high-end product, at a reasonable price with customer service you have to experience to believe. </strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_q6h4ex",
+        "text_tN7mTP"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
@@ -67,6 +155,52 @@
       ],
       "settings": {
         "include_margins": true
+      }
+    },
+    "multirow_k8XF9M": {
+      "type": "multirow",
+      "blocks": {
+        "row_xLfddV": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/76.png",
+            "caption": "",
+            "heading": "Ready to shop?",
+            "text": "<p>Start by taking a look at our kits. Even if you want a completely custom design our kits will give you an idea of all the features and possibilities to fit whatever your story calls for. </p>",
+            "button_label": "SHOP NOW",
+            "button_link": "https://www.bonpergola.com/collections/pergola-kits"
+          }
+        },
+        "row_pVUJRb": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/339dd8421f15aba4701fc82dbf6f9a1e.jpg",
+            "caption": "",
+            "heading": "Still have questions?",
+            "text": "<p>No problem! Our experienced team is happy to hear about your situation and help you make the best possible decision. </p>",
+            "button_label": "CALL NOW",
+            "button_link": "tel:+19497163678"
+          }
+        }
+      },
+      "block_order": [
+        "row_xLfddV",
+        "row_pVUJRb"
+      ],
+      "settings": {
+        "image_height": "small",
+        "desktop_image_width": "small",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "rich_text_nmYCUQ": {
@@ -95,7 +229,10 @@
   "order": [
     "main",
     "rich_text_34bJDT",
+    "multirow_Pwjjet",
+    "rich_text_wrWJE3",
     "1734654032f2a53845",
+    "multirow_k8XF9M",
     "rich_text_nmYCUQ"
   ]
 }
