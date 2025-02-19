@@ -48,7 +48,7 @@
           "type": "text",
           "settings": {
             "text": "<a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Need a different size? Give us a call!</a>",
-            "text_style": "body"
+            "text_style": "uppercase"
           }
         },
         "buy_buttons": {
