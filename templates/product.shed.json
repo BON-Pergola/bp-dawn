@@ -44,6 +44,13 @@
           "type": "quantity_selector",
           "settings": {}
         },
+        "text_nJGkKb": {
+          "type": "text",
+          "settings": {
+            "text": "<a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Need a different size? Give us a call!</a>",
+            "text_style": "body"
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -134,6 +141,7 @@
         "price",
         "variant_picker",
         "quantity_selector",
+        "text_nJGkKb",
         "buy_buttons",
         "custom_liquid_4iVVqJ",
         "icon_with_text_G8HiNt",
