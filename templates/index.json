@@ -1123,6 +1123,7 @@
       "block_order": [
         "powr_youtube_gallery_app_block_ybQQNf"
       ],
+      "disabled": true,
       "settings": {
         "include_margins": true
       }
