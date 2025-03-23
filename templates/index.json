@@ -1109,6 +1109,23 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "1742721805ebe076d3": {
+      "type": "apps",
+      "blocks": {
+        "powr_youtube_gallery_app_block_ybQQNf": {
+          "type": "shopify://apps/powr-youtube-gallery/blocks/app-block/4baabb3b-b46f-4f88-88c9-f6bffe337eb4",
+          "settings": {
+            "app_id": "4db144ac_1742280766"
+          }
+        }
+      },
+      "block_order": [
+        "powr_youtube_gallery_app_block_ybQQNf"
+      ],
+      "settings": {
+        "include_margins": true
+      }
     }
   },
   "order": [
@@ -1134,6 +1151,7 @@
     "1721257052ac0a2af7",
     "image_with_text_FRwVbX",
     "video_baWm4b",
-    "collapsible_content_pdALUJ"
+    "collapsible_content_pdALUJ",
+    "1742721805ebe076d3"
   ]
 }
