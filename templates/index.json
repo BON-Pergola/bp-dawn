@@ -659,6 +659,12 @@
             "video": "shopify://files/videos/Summer Call-to-Action Pergola Ad for IG.mp4"
           }
         },
+        "testimonial_HBNQYh": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/Video - Installation and Reveal.MOV"
+          }
+        },
         "testimonial_UTM63X": {
           "type": "testimonial",
           "settings": {
@@ -677,12 +683,6 @@
             "video": "shopify://files/videos/Testimonial from IBS.mp4"
           }
         },
-        "testimonial_HBNQYh": {
-          "type": "testimonial",
-          "settings": {
-            "video": "shopify://files/videos/Video - Installation and Reveal.MOV"
-          }
-        },
         "testimonial_BwkngX": {
           "type": "testimonial",
           "settings": {}
@@ -690,10 +690,10 @@
       },
       "block_order": [
         "testimonial_irXNpk",
+        "testimonial_HBNQYh",
         "testimonial_UTM63X",
         "testimonial_LCBqiA",
         "testimonial_8BeFFU",
-        "testimonial_HBNQYh",
         "testimonial_BwkngX"
       ],
       "settings": {
