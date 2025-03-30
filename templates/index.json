@@ -650,6 +650,61 @@
         "show_text_below": true
       }
     },
+    "video_slider_DKmGJ6": {
+      "type": "video-slider",
+      "blocks": {
+        "testimonial_irXNpk": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/Summer Call-to-Action Pergola Ad for IG.mp4"
+          }
+        },
+        "testimonial_UTM63X": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/BON Pergola - Manual Screen.mp4"
+          }
+        },
+        "testimonial_LCBqiA": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/BON Pergola - Sliding Shutter.mp4"
+          }
+        },
+        "testimonial_8BeFFU": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/Testimonial from IBS.mp4"
+          }
+        },
+        "testimonial_HBNQYh": {
+          "type": "testimonial",
+          "settings": {
+            "video": "shopify://files/videos/Video - Installation and Reveal.MOV"
+          }
+        },
+        "testimonial_BwkngX": {
+          "type": "testimonial",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "testimonial_irXNpk",
+        "testimonial_UTM63X",
+        "testimonial_LCBqiA",
+        "testimonial_8BeFFU",
+        "testimonial_HBNQYh",
+        "testimonial_BwkngX"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "multicolumn_Crc3iW": {
       "type": "multicolumn",
       "blocks": {
@@ -1147,6 +1202,7 @@
     "slideshow_BfEW3R",
     "multicolumn_fbpnhB",
     "image_banner_Ub9Tcy",
+    "video_slider_DKmGJ6",
     "multicolumn_Crc3iW",
     "multicolumn_fpnmrT",
     "1721257052ac0a2af7",
