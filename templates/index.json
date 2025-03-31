@@ -807,6 +807,26 @@
             "link_label": "",
             "link": ""
           }
+        },
+        "column_eVrfA8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/mmo-log-new-l.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_RDtbz6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/USA-Today-logo.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
         }
       },
       "block_order": [
@@ -819,17 +839,19 @@
         "column_edBMrJ",
         "column_qJd3Uj",
         "column_DBjHhk",
-        "column_ipKH4Y"
+        "column_ipKH4Y",
+        "column_eVrfA8",
+        "column_RDtbz6"
       ],
       "custom_css": [
-        ".grid {--grid-mobile-horizontal-spacing: 4rem; --grid-mobile-vertical-spacing: 4rem; --grid-desktop-vertical-spacing: 8rem;}"
+        ".grid {--grid-mobile-horizontal-spacing: 2rem; --grid-mobile-vertical-spacing: 2rem; --grid-desktop-vertical-spacing: 2rem;}"
       ],
       "settings": {
         "title": "",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
-        "columns_desktop": 5,
+        "columns_desktop": 4,
         "column_alignment": "center",
         "background_style": "none",
         "button_label": "",
@@ -837,8 +859,8 @@
         "color_scheme": "",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
-        "padding_top": 100,
-        "padding_bottom": 40
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multicolumn_fpnmrT": {
@@ -1167,17 +1189,6 @@
     },
     "1742721805ebe076d3": {
       "type": "apps",
-      "blocks": {
-        "powr_youtube_gallery_app_block_ybQQNf": {
-          "type": "shopify://apps/powr-youtube-gallery/blocks/app-block/4baabb3b-b46f-4f88-88c9-f6bffe337eb4",
-          "settings": {
-            "app_id": "4db144ac_1742280766"
-          }
-        }
-      },
-      "block_order": [
-        "powr_youtube_gallery_app_block_ybQQNf"
-      ],
       "disabled": true,
       "settings": {
         "include_margins": true
