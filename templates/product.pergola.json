@@ -295,6 +295,20 @@
         "include_margins": true
       }
     },
+    "custom_liquid_iGVgHx": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
+        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "multicolumn": {
       "type": "multicolumn",
       "blocks": {
@@ -313,6 +327,7 @@
       "block_order": [
         "column_6MPyTa"
       ],
+      "disabled": true,
       "custom_css": [
         ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
         ".multicolumn-card__info {padding: 1rem;}"
@@ -414,6 +429,7 @@
       "block_order": [
         "collapsible_row_jQmcJ7"
       ],
+      "disabled": true,
       "settings": {
         "caption": "",
         "heading": "{{ product.metafields.custom.faq_group.value.name.value }}",
@@ -431,6 +447,7 @@
     },
     "custom_liquid_4nW9dY": {
       "type": "custom-liquid",
+      "disabled": true,
       "settings": {
         "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
@@ -447,6 +464,7 @@
     "image_with_text_zPDJ7d",
     "rich_text_p4kLCb",
     "172322797970b0fe80",
+    "custom_liquid_iGVgHx",
     "multicolumn",
     "rich_text_6cfyik",
     "related-products",
