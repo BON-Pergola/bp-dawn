@@ -437,23 +437,6 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
-    },
-    "1743818710ec4a9316": {
-      "type": "apps",
-      "blocks": {
-        "wdt_responsive_image_gallery_app_block_fgyEQb": {
-          "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
-          "settings": {
-            "wdt_image_code": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> <div class=\"wdt_gallery\" gallery_id=\"1681\"></div>"
-          }
-        }
-      },
-      "block_order": [
-        "wdt_responsive_image_gallery_app_block_fgyEQb"
-      ],
-      "settings": {
-        "include_margins": true
-      }
     }
   },
   "order": [
@@ -469,7 +452,6 @@
     "related-products",
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
-    "custom_liquid_4nW9dY",
-    "1743818710ec4a9316"
+    "custom_liquid_4nW9dY"
   ]
 }
