@@ -135,7 +135,6 @@
     },
     "featured_collection_Pi7Grt": {
       "type": "featured-collection",
-      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "title": "Accessories",
@@ -143,7 +142,7 @@
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "villa-pergola-2-0-accessories",
+        "collection": "{{ product.metafields.custom.accessory_collection.value }}",
         "products_to_show": 12,
         "columns_desktop": 5,
         "full_width": false,
@@ -156,7 +155,7 @@
         "show_secondary_image": false,
         "show_vendor": false,
         "show_rating": false,
-        "quick_add": "none",
+        "quick_add": "bulk",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
         "padding_top": 36,
