@@ -61,9 +61,9 @@
           "settings": {
             "layout": "vertical",
             "icon_1": "ruler",
-            "heading_1": "{{ product.metafields.pergola.bottom_clearance | metafield_tag }} Bottom Clearance",
+            "heading_1": "{{ product.metafields.custom.bottom_clearance_string.value }} bottom clearance",
             "icon_2": "ruler",
-            "heading_2": "{{ product.metafields.pergola.overall_size | metafield_tag }} overall",
+            "heading_2": "{{ product.metafields.custom.pergola_height_string.value }} overall",
             "icon_3": "ruler",
             "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
           }
@@ -275,6 +275,20 @@
         "padding_bottom": 36
       }
     },
+    "custom_liquid_iGVgHx": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
+        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "rich_text_p4kLCb": {
       "type": "rich-text",
       "blocks": {
@@ -322,20 +336,6 @@
       "custom_css": [],
       "settings": {
         "include_margins": true
-      }
-    },
-    "custom_liquid_iGVgHx": {
-      "type": "custom-liquid",
-      "custom_css": [
-        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
-        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
-        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
-      ],
-      "settings": {
-        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
       }
     },
     "multicolumn": {
