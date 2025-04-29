@@ -150,19 +150,8 @@
         "padding_bottom": 16
       }
     },
-    "custom_liquid_LDp8ng": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
-      "disabled": true,
       "settings": {
         "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
         "color_scheme": "",
@@ -508,7 +497,6 @@
   },
   "order": [
     "main",
-    "custom_liquid_LDp8ng",
     "custom_liquid_8GXLDg",
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",
