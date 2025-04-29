@@ -50,6 +50,19 @@
             "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{% assign bullets = product.metafields.pdp.feature_bullets.value %}\n{%- if awards != blank or bullets != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for bullet in bullets -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'check_mark' -%}\n<span class=\"h4 inline-richtext\">\n{{ bullet }}\n</span>\n</li>\n\n{%- endfor -%}\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
           }
         },
+        "icon_with_text_f9LGaV": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "heart",
+            "heading_1": "Heading",
+            "icon_2": "return",
+            "heading_2": "Heading",
+            "icon_3": "truck",
+            "heading_3": "Heading"
+          }
+        },
         "icon_with_text_F9hepQ": {
           "type": "icon-with-text",
           "disabled": true,
@@ -111,6 +124,7 @@
         "variant_picker",
         "quantity_selector",
         "custom_liquid_MxKPgj",
+        "icon_with_text_f9LGaV",
         "icon_with_text_F9hepQ",
         "icon_with_text_YW7DN3",
         "icon_with_text_Mxe4qm",
@@ -134,6 +148,16 @@
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 16
+      }
+    },
+    "custom_liquid_LDp8ng": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     },
     "custom_liquid_8GXLDg": {
@@ -484,6 +508,7 @@
   },
   "order": [
     "main",
+    "custom_liquid_LDp8ng",
     "custom_liquid_8GXLDg",
     "collapsible_content_XeBDNQ",
     "image_with_text_MDe4MN",

@@ -44,13 +44,6 @@
           "type": "quantity_selector",
           "settings": {}
         },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
-        },
         "custom_liquid_4iVVqJ": {
           "type": "custom_liquid",
           "settings": {
@@ -98,6 +91,13 @@
             "icon_3": "none",
             "heading_3": ""
           }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
         }
       },
       "block_order": [
@@ -107,12 +107,12 @@
         "price",
         "variant_picker",
         "quantity_selector",
-        "buy_buttons",
         "custom_liquid_4iVVqJ",
         "custom_liquid_cqgNXi",
         "icon_with_text_G8HiNt",
         "icon_with_text_8eregh",
-        "icon_with_text_F9hepQ"
+        "icon_with_text_F9hepQ",
+        "buy_buttons"
       ],
       "custom_css": [
         ".product__tax.caption.rte {display: none;}"
@@ -274,6 +274,23 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 20
+      }
+    },
+    "174511465651ef53de": {
+      "type": "apps",
+      "blocks": {
+        "wdt_responsive_image_gallery_app_block_ANJxhV": {
+          "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
+          "settings": {
+            "wdt_image_code": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> <div class=\"wdt_gallery\" gallery_id=\"1681\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "wdt_responsive_image_gallery_app_block_ANJxhV"
+      ],
+      "settings": {
+        "include_margins": true
       }
     },
     "172322797970b0fe80": {
@@ -453,23 +470,6 @@
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
-      }
-    },
-    "174511465651ef53de": {
-      "type": "apps",
-      "blocks": {
-        "wdt_responsive_image_gallery_app_block_ANJxhV": {
-          "type": "shopify://apps/wdt-responsive-image-gallery/blocks/app-block/05b813ce-f90c-44cc-aa96-3aaac819e27d",
-          "settings": {
-            "wdt_image_code": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> <div class=\"wdt_gallery\" gallery_id=\"1681\"></div>"
-          }
-        }
-      },
-      "block_order": [
-        "wdt_responsive_image_gallery_app_block_ANJxhV"
-      ],
-      "settings": {
-        "include_margins": true
       }
     }
   },
