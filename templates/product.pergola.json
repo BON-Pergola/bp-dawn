@@ -135,6 +135,7 @@
     },
     "featured_collection_Pi7Grt": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "title": "Accessories",
