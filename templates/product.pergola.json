@@ -144,7 +144,7 @@
         "description_style": "body",
         "collection": "{{ product.metafields.custom.accessory_collection.value }}",
         "products_to_show": 12,
-        "columns_desktop": 5,
+        "columns_desktop": 6,
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
