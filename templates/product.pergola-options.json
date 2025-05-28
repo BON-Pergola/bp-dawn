@@ -40,16 +40,8 @@
             "swatch_shape": "circle"
           }
         },
-        "infinite_options_app_block_price_EyytUp": {
-          "type": "shopify://apps/infinite-options/blocks/app-block-price/7e73b6f9-82b0-45f5-9b9b-04f446ba1a9b",
-          "settings": {
-            "color": "#000000",
-            "font": "Assistant, sans-serif",
-            "font_size": "18px"
-          }
-        },
-        "infinite_options_app_block_aRitPb": {
-          "type": "shopify://apps/infinite-options/blocks/app-block/7e73b6f9-82b0-45f5-9b9b-04f446ba1a9b",
+        "easify_options_easify_product_options_eE7fTq": {
+          "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
           "settings": {}
         },
         "quantity_selector": {
@@ -118,8 +110,7 @@
         "caption",
         "price",
         "variant_picker",
-        "infinite_options_app_block_price_EyytUp",
-        "infinite_options_app_block_aRitPb",
+        "easify_options_easify_product_options_eE7fTq",
         "quantity_selector",
         "custom_liquid_4iVVqJ",
         "custom_liquid_cqgNXi",
