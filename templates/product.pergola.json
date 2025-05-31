@@ -75,7 +75,7 @@
             "icon_1": "snowflake",
             "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating",
             "icon_2": "lightning_bolt",
-            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} MPH wind resistance rating",
+            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} MPH wind resistance rating (Hurricane Proof)",
             "icon_3": "star",
             "heading_3": ""
           }
