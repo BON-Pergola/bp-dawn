@@ -73,9 +73,9 @@
           "settings": {
             "layout": "vertical",
             "icon_1": "snowflake",
-            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating when closed",
+            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating",
             "icon_2": "lightning_bolt",
-            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} mph wind resistance rating when closed",
+            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} MPH wind resistance rating",
             "icon_3": "star",
             "heading_3": ""
           }
