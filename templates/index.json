@@ -500,8 +500,8 @@
         "slide_HdK9FQ": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/1519_WP_White_Diamond_Apollo_a3d847dc-99be-40fc-9b6e-12bb97034947.jpg",
-            "heading": "BON LIVINGS",
+            "image": "shopify://shop_images/Screenshot_2025-06-04_at_12.35.40_AM.png",
+            "heading": "SMART CONTROL",
             "heading_size": "h1",
             "subheading": "",
             "button_label": "",
@@ -510,7 +510,7 @@
             "box_align": "bottom-left",
             "show_text_box": false,
             "text_alignment": "left",
-            "image_overlay_opacity": 0,
+            "image_overlay_opacity": 10,
             "color_scheme": "scheme-3",
             "text_alignment_mobile": "center"
           }
@@ -518,8 +518,8 @@
         "slide_NebQCd": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/1519_WP_Dark_Gray_Oxford_8169b965-b33f-4b9b-bcca-8652dfb1620b.png",
-            "heading": "Premium Fire Pit & Furniture",
+            "image": "shopify://shop_images/edited_WhatsApp_Image_2025-05-10_at_19.12.59.png",
+            "heading": "Custom Design With Slats",
             "heading_size": "h1",
             "subheading": "",
             "button_label": "",
@@ -528,7 +528,7 @@
             "box_align": "bottom-right",
             "show_text_box": false,
             "text_alignment": "center",
-            "image_overlay_opacity": 40,
+            "image_overlay_opacity": 10,
             "color_scheme": "scheme-3",
             "text_alignment_mobile": "center"
           }
@@ -536,8 +536,8 @@
         "slide_JUBUte": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/VP2.013x19DGWoodburyCollection2.jpg",
-            "heading": "Enhance outdoor living",
+            "image": "shopify://shop_images/5a7f0bf7b77ff2090190c3cd83b9888235eb1037-2.jpg",
+            "heading": "Custom Design With Sections",
             "heading_size": "h1",
             "subheading": "",
             "button_label": "",
@@ -546,7 +546,7 @@
             "box_align": "bottom-left",
             "show_text_box": false,
             "text_alignment": "center",
-            "image_overlay_opacity": 40,
+            "image_overlay_opacity": 10,
             "color_scheme": "scheme-3",
             "text_alignment_mobile": "center"
           }
