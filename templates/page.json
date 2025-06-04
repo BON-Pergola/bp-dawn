@@ -11,6 +11,7 @@
   "sections": {
     "custom_liquid_wU7KAC": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         "img {max-width: 100%;}"
       ],
