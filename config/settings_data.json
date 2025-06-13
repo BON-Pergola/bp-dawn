@@ -217,6 +217,11 @@
         "type": "shopify://apps/globo-mega-menu/blocks/app-embed/7a00835e-fe40-45a5-a615-2eb4ab697b58",
         "disabled": false,
         "settings": {}
+      },
+      "13898511915320320050": {
+        "type": "shopify://apps/easy-wholesale/blocks/wholesale-embed-product-widget/c6525ccf-51e5-4e20-978f-8d080c13d285",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
