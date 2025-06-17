@@ -26,38 +26,53 @@
         "row_yQGjTa": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
-            "button_link": ""
+            "image": "{{ metaobjects.systems[\"villa-pergola\"].featured_image.value }}",
+            "caption": "",
+            "heading": "{{ metaobjects.systems[\"villa-pergola\"].title.value }}",
+            "text": "<p>{{ metaobjects.systems[\"villa-pergola\"].selling_prop.value }}</p>",
+            "button_label": "BUILD YOURS",
+            "button_link": "{{ metaobjects.systems[\"villa-pergola\"].link.value }}"
           }
         },
         "row_EQ8qCG": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
-            "button_link": ""
+            "image": "{{ metaobjects.systems[\"villa-pergola-2-0\"].featured_image.value }}",
+            "caption": "",
+            "heading": "{{ metaobjects.systems[\"villa-pergola-2-0\"].title.value }}",
+            "text": "<p>{{ metaobjects.systems[\"villa-pergola-2-0\"].selling_prop.value }}</p>",
+            "button_label": "BUILD YOURS",
+            "button_link": "{{ metaobjects.systems[\"villa-pergola-2-0\"].link.value }}"
           }
         },
         "row_XJd3Dj": {
           "type": "row",
           "settings": {
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
-            "button_link": ""
+            "image": "{{ metaobjects.systems.weatherproof.featured_image.value }}",
+            "caption": "",
+            "heading": "{{ metaobjects.systems.weatherproof.title.value }}",
+            "text": "<p>{{ metaobjects.systems.weatherproof.selling_prop.value }}</p>",
+            "button_label": "BUILD YOURS",
+            "button_link": "{{ metaobjects.systems.weatherproof.link.value }}"
+          }
+        },
+        "row_9CRCyX": {
+          "type": "row",
+          "settings": {
+            "image": "{{ metaobjects.systems[\"grand-retractable\"].featured_image.value }}",
+            "caption": "",
+            "heading": "{{ metaobjects.systems[\"grand-retractable\"].title.value }}",
+            "text": "<p>{{ metaobjects.systems[\"grand-retractable\"].selling_prop.value }}</p>",
+            "button_label": "BUILD YOURS",
+            "button_link": "{{ metaobjects.systems[\"grand-retractable\"].link.value }}"
           }
         }
       },
       "block_order": [
         "row_yQGjTa",
         "row_EQ8qCG",
-        "row_XJd3Dj"
+        "row_XJd3Dj",
+        "row_9CRCyX"
       ],
       "name": "t:sections.multirow.presets.name",
       "settings": {
