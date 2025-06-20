@@ -49,40 +49,25 @@
           "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
           "settings": {}
         },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
         "custom_liquid_4iVVqJ": {
           "type": "custom_liquid",
+          "name": "Easy Installation",
           "settings": {
             "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    </h2>\n  </div>\n  {% render 'icon-caret' %}\n</summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.</p>\n<p>Please note, we recommend having people on site for the unloading process.</p>\n<a class=\"link\" href=\"{{ product.metafields.guide.product.value.system.url }}\">See instructions</a>\n</div>\n</details>\n</div>"
           }
         },
         "custom_liquid_cqgNXi": {
           "type": "custom_liquid",
+          "name": "Feature bullets",
           "settings": {
             "custom_liquid": "{% assign feature_bullets = product.metafields.pdp.feature_bullets %}\n{% assign awards = product.metafields.pergola.awards %}\n\n<ul class=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{% for item in feature_bullets.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n{% for item in awards.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n\n</ul>"
-          }
-        },
-        "icon_with_text_G8HiNt": {
-          "type": "icon-with-text",
-          "settings": {
-            "layout": "vertical",
-            "icon_1": "ruler",
-            "heading_1": "{{ product.metafields.custom.bottom_clearance_string.value }} bottom clearance",
-            "icon_2": "ruler",
-            "heading_2": "{{ product.metafields.custom.pergola_height_string.value }} overall",
-            "icon_3": "ruler",
-            "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
-          }
-        },
-        "icon_with_text_8eregh": {
-          "type": "icon-with-text",
-          "settings": {
-            "layout": "vertical",
-            "icon_1": "snowflake",
-            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating",
-            "icon_2": "lightning_bolt",
-            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} MPH wind resistance rating (Hurricane Proof)",
-            "icon_3": "star",
-            "heading_3": ""
           }
         },
         "icon_with_text_F9hepQ": {
@@ -97,11 +82,28 @@
             "heading_3": ""
           }
         },
-        "buy_buttons": {
-          "type": "buy_buttons",
+        "icon_with_text_8eregh": {
+          "type": "icon-with-text",
           "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
+            "layout": "vertical",
+            "icon_1": "snowflake",
+            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating",
+            "icon_2": "lightning_bolt",
+            "heading_2": "{{ product.metafields.pergola.wind_resistance.value }} MPH wind resistance rating (Hurricane Proof)",
+            "icon_3": "star",
+            "heading_3": ""
+          }
+        },
+        "icon_with_text_G8HiNt": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "ruler",
+            "heading_1": "{{ product.metafields.custom.bottom_clearance_string.value }} bottom clearance",
+            "icon_2": "ruler",
+            "heading_2": "{{ product.metafields.custom.pergola_height_string.value }} overall",
+            "icon_3": "ruler",
+            "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
           }
         }
       },
@@ -113,12 +115,12 @@
         "variant_picker",
         "quantity_selector",
         "easify_options_easify_product_options_ThqmaW",
+        "buy_buttons",
         "custom_liquid_4iVVqJ",
         "custom_liquid_cqgNXi",
-        "icon_with_text_G8HiNt",
-        "icon_with_text_8eregh",
         "icon_with_text_F9hepQ",
-        "buy_buttons"
+        "icon_with_text_8eregh",
+        "icon_with_text_G8HiNt"
       ],
       "custom_css": [
         ".product__tax.caption.rte {display: none;}"
