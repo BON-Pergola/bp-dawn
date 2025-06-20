@@ -42,6 +42,11 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "easify_options_easify_product_options_ThqmaW": {
+          "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
           "settings": {}
         },
         "custom_liquid_4iVVqJ": {
@@ -107,6 +112,7 @@
         "price",
         "variant_picker",
         "quantity_selector",
+        "easify_options_easify_product_options_ThqmaW",
         "custom_liquid_4iVVqJ",
         "custom_liquid_cqgNXi",
         "icon_with_text_G8HiNt",
