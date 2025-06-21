@@ -186,7 +186,7 @@
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "pergola-kits",
+        "collection": "pergola-kits_obsolete",
         "products_to_show": 3,
         "columns_desktop": 3,
         "full_width": false,
