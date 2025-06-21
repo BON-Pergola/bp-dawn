@@ -180,6 +180,7 @@
     },
     "featured_collection_zVXQ6z": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "",
         "heading_size": "h1",
