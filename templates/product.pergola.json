@@ -172,6 +172,7 @@
     },
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
+      "name": "Description below the fold",
       "settings": {
         "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
         "color_scheme": "",
@@ -290,6 +291,7 @@
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
         ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
       ],
+      "name": "Gallery",
       "settings": {
         "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
@@ -437,11 +439,13 @@
     },
     "custom_liquid_qbHWkB": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
         ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
       ],
+      "name": "Duplicate of gallery?",
       "settings": {
         "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
@@ -485,6 +489,7 @@
     "custom_liquid_4nW9dY": {
       "type": "custom-liquid",
       "disabled": true,
+      "name": "Duplicate of gallery?",
       "settings": {
         "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
         "color_scheme": "",
