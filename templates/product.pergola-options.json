@@ -48,6 +48,13 @@
           "type": "quantity_selector",
           "settings": {}
         },
+        "custom_liquid_YitLqy": {
+          "type": "custom_liquid",
+          "name": "delivery status",
+          "settings": {
+            "custom_liquid": "{% for variant in product.variants %}\n{% if product.selected_or_first_available_variant.id == variant.id %}\n<div class=\"custom-description\">\n  {{ product.selected_or_first_available_variant.metafields.custom.delivery_status }}\n </div>\n{% endif %}\n{% endfor %}\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n </script>"
+          }
+        },
         "custom_liquid_3eQCcp": {
           "type": "custom_liquid",
           "disabled": true,
@@ -119,6 +126,7 @@
         "variant_picker",
         "easify_options_easify_product_options_eE7fTq",
         "quantity_selector",
+        "custom_liquid_YitLqy",
         "custom_liquid_3eQCcp",
         "buy_buttons",
         "custom_liquid_4iVVqJ",
