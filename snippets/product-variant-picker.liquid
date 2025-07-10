@@ -21,7 +21,9 @@
 
         if swatch_count > 0 and block.settings.swatch_shape != 'none'
           if block.settings.picker_type == 'dropdown'
-            assign picker_type = 'swatch_dropdown'
+           # Custom 7/10/25 #
+            assign picker_type = 'swatch'
+           # End Custom 7/10/25 #
           else
             assign picker_type = 'swatch'
           endif
