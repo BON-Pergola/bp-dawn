@@ -317,7 +317,7 @@
             "image": "shopify://shop_images/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
             "title": "Custom-Size Pergola",
             "text": "<p>Post-to-post maximum span: 20/23 feet</p><p>Wind rating: 120 mph</p><p>Snow rating: 25-50 psf</p><p>Motorized</p><p>LED lighting</p>",
-            "link_label": "Pick your Pergola",
+            "link_label": "Pick your pergola",
             "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
           }
         },
@@ -327,7 +327,7 @@
             "image": "shopify://shop_images/3_fceb70f3-06c9-4e77-be51-37c9c9d89193.png",
             "title": "Accessories",
             "text": "<p>Wind-resistant screen/shade</p><p>110V & 220V heaters</p><p>Slat fencing, sliding glass, <br/>smart system, smart sensor and more!</p>",
-            "link_label": "Shop Accessories",
+            "link_label": "Shop accessories",
             "link": "shopify://collections/accessories_obsolete"
           }
         }
@@ -346,7 +346,7 @@
         "image_width": "full",
         "image_ratio": "adapt",
         "columns_desktop": 3,
-        "column_alignment": "left",
+        "column_alignment": "center",
         "background_style": "none",
         "button_label": "",
         "button_link": "",
