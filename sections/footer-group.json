@@ -1,12 +1,12 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.footer.name",
   "type": "footer",
@@ -24,7 +24,7 @@
         "link_list_ri3b7K": {
           "type": "link_list",
           "settings": {
-            "heading": "Quick links",
+            "heading": "Policies & more",
             "menu": "custom"
           }
         },
@@ -32,13 +32,13 @@
           "type": "text",
           "settings": {
             "heading": "Locations",
-            "subtext": "<p><strong>Showroom:<\/strong><br\/>Monday-Friday 10am - 5pm<br\/>22600A Lambert Street, Suite 708<br\/>Lake Forest, CA 92630 <br\/>(949) 716-3678<\/p><p><strong>Warehouse:<\/strong><br\/>8945 Dice Rd<br\/>Santa Fe Springs, CA, 90670<br\/>(949) 716-3678<\/p>"
+            "subtext": "<p><strong>Showroom:</strong><br/>Monday-Friday 10am - 5pm<br/>22600A Lambert Street, Suite 708<br/>Lake Forest, CA 92630 <br/>(949) 716-3678</p><p><strong>Warehouse:</strong><br/>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670<br/>(949) 716-3678</p>"
           }
         },
         "image_6UeKQx": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/2_80abb70a-3342-4266-955a-badf9cddecb4.png",
+            "image": "shopify://shop_images/2_80abb70a-3342-4266-955a-badf9cddecb4.png",
             "image_width": 200,
             "alignment": "center"
           }
@@ -46,7 +46,7 @@
         "image_pNNUx4": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/1.png",
+            "image": "shopify://shop_images/1.png",
             "image_width": 200,
             "alignment": "center"
           }
