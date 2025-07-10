@@ -36,15 +36,14 @@
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
-            "picker_type": "button",
+            "picker_type": "dropdown",
             "swatch_shape": "square"
           }
         },
         "custom_liquid_EGRMqD": {
           "type": "custom_liquid",
-          "disabled": true,
           "settings": {
-            "custom_liquid": "{% for variant in product.variants %}\n{% if product.selected_or_first_available_variant.id == variant.id %}\n<div class=\"custom-description\">\n  {{ product.selected_or_first_available_variant.metafields.custom.delivery_status }}\n </div>\n{% endif %}\n{% endfor %}\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n </script>"
+            "custom_liquid": "{%- assign product_form_id = 'product-form-' | append: section.id -%}\n{% for variant in product.variants %}\n  {% assign status = \"\" %}\n  {% assign sofa_variant = product.selected_or_first_available_variant %}\n  {% if sofa_variant.id == variant.id %}\n    {% assign status = variant.metafields.custom.delivery_status %}\n      {% if status != blank %}\n        <div class=\"custom-description\">\n          {{ status }}\n          <input type=\"hidden\" name=\"properties[Status]\" value=\"{{ status | escape }}\" form=\"{{ product_form_id }}\">\n        </div>\n      {% endif %}\n  {% endif %}\n{% endfor %}\n\n\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n </script>"
           }
         },
         "quantity_selector": {

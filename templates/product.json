@@ -138,7 +138,7 @@
     },
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
-      "disabled": true,
+      "name": "Product description",
       "settings": {
         "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
         "color_scheme": "",
