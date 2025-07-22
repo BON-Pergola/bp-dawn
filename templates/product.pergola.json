@@ -131,7 +131,7 @@
       ],
       "custom_css": [
         ".product__tax.caption.rte {display: none;}",
-        ".custom-description {color: #db1b7b;}"
+        ".custom-description {color: #db1b7b; font-weight: bold;}"
       ],
       "settings": {
         "enable_sticky_info": true,
