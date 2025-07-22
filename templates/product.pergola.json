@@ -53,7 +53,6 @@
         },
         "easify_options_easify_product_options_ThqmaW": {
           "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
-          "disabled": true,
           "settings": {}
         },
         "buy_buttons": {
