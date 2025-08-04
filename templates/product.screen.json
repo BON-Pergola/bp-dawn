@@ -40,6 +40,13 @@
             "swatch_shape": "circle"
           }
         },
+        "custom_liquid_gA3bzM": {
+          "type": "custom_liquid",
+          "name": "delivery date",
+          "settings": {
+            "custom_liquid": "{%- assign product_form_id = 'product-form-' | append: section.id -%}\n{% for variant in product.variants %}\n  {% assign status = \"\" %}\n  {% assign sofa_variant = product.selected_or_first_available_variant %}\n  {% if sofa_variant.id == variant.id %}\n    {% assign status = variant.metafields.custom.delivery_status %}\n      {% if status != blank %}\n        <div class=\"custom-description\">\n          {{ status }}\n          <input type=\"hidden\" name=\"properties[Status]\" value=\"{{ status | escape }}\" form=\"{{ product_form_id }}\">\n        </div>\n      {% endif %}\n  {% endif %}\n{% endfor %}\n\n\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n </script>"
+          }
+        },
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
@@ -122,6 +129,7 @@
         "caption",
         "price",
         "variant_picker",
+        "custom_liquid_gA3bzM",
         "quantity_selector",
         "custom_liquid_MxKPgj",
         "icon_with_text_f9LGaV",
