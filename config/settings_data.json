@@ -479,7 +479,8 @@
       ".rte,p,td,th {color: rgba(var(--color-foreground), 1);}",
       ".tmenu_item--root .tmenu_item_display_header > .tmenu_item_link > .tmenu_item_text {font-weight: bold !important; color: #db1b7b !important;}",
       ".product-form__input .form__label {font-weight: bold;}",
-      "span[data-selected-value] {font-weight: initial;}"
+      "span[data-selected-value] {font-weight: initial;}",
+      ".custom-description {color: #db1b7b; font-weight: bold;}"
     ]
   }
 }

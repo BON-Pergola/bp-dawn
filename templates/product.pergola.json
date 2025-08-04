@@ -130,8 +130,7 @@
         "icon_with_text_G8HiNt"
       ],
       "custom_css": [
-        ".product__tax.caption.rte {display: none;}",
-        ".custom-description {color: #db1b7b; font-weight: bold;}"
+        ".product__tax.caption.rte {display: none;}"
       ],
       "settings": {
         "enable_sticky_info": true,
