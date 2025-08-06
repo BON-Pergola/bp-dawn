@@ -305,13 +305,13 @@
       "block_order": [
         "xo_gallery_xo_gallery_y7WFyn"
       ],
-      "disabled": true,
       "settings": {
         "include_margins": true
       }
     },
     "custom_liquid_iGVgHx": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
