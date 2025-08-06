@@ -291,8 +291,28 @@
         "padding_bottom": 36
       }
     },
+    "17545117383de16bf0": {
+      "type": "apps",
+      "blocks": {
+        "xo_gallery_xo_gallery_y7WFyn": {
+          "type": "shopify://apps/xo-gallery/blocks/xo-gallery/e61dfbaa-1a75-4e4e-bffc-324f17325251",
+          "settings": {
+            "id": 0,
+            "mid": "{{ product.metafields.custom.image_gallery_id.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "xo_gallery_xo_gallery_y7WFyn"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
     "custom_liquid_iGVgHx": {
       "type": "custom-liquid",
+      "disabled": true,
       "custom_css": [
         "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
         "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
@@ -503,25 +523,6 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
-    },
-    "17545117383de16bf0": {
-      "type": "apps",
-      "blocks": {
-        "xo_gallery_xo_gallery_y7WFyn": {
-          "type": "shopify://apps/xo-gallery/blocks/xo-gallery/e61dfbaa-1a75-4e4e-bffc-324f17325251",
-          "settings": {
-            "id": 1,
-            "mid": ""
-          }
-        }
-      },
-      "block_order": [
-        "xo_gallery_xo_gallery_y7WFyn"
-      ],
-      "disabled": true,
-      "settings": {
-        "include_margins": true
-      }
     }
   },
   "order": [
@@ -531,6 +532,7 @@
     "1737504581360e6a37",
     "image_with_text_MDe4MN",
     "image_with_text_zPDJ7d",
+    "17545117383de16bf0",
     "custom_liquid_iGVgHx",
     "rich_text_p4kLCb",
     "172322797970b0fe80",
@@ -539,7 +541,6 @@
     "related-products",
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
-    "custom_liquid_4nW9dY",
-    "17545117383de16bf0"
+    "custom_liquid_4nW9dY"
   ]
 }
