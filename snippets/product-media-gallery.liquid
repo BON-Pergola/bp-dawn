@@ -62,10 +62,7 @@
       role="list"
     >
       {%- if product.selected_or_first_available_variant.featured_media != null -%}
-        {%- comment -%} Custom 8/20/25 CDA - use non-variant img as default, also see line XXXX FILL IN HERE {%- endcomment -%}
-        {%- assign featured_media = product.featured_media -%}
-        {%- assign sofa_media = product.selected_or_first_available_variant.featured_media -%}
-        {%- comment -%} End Custom 8/20/25 {%- endcomment -%}
+        {%- assign featured_media = product.selected_or_first_available_variant.featured_media -%}
         <li
           id="Slide-{{ section.id }}-{{ featured_media.id }}"
           class="product__media-item grid__item slider__slide is-active{% if single_media_visible %} product__media-item--single{% endif %}{% if featured_media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
@@ -218,9 +215,7 @@
           -%}
           <li
             id="Slide-Thumbnails-{{ section.id }}-0"
-            {%- comment -%} Custom 8/20/25 CDA - show non variant image as default - change variable to SOFA here so js doesn't break{%- endcomment -%}
-            class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains sofa_media.src %} thumbnail-list_item--variant{% endif %}"
-            {%- comment -%} End Custom 8/20/25 {%- endcomment -%}
+            class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains featured_media.src %} thumbnail-list_item--variant{% endif %}"
             data-target="{{ section.id }}-{{ featured_media.id }}"
             data-media-position="{{ media_index }}"
           >
