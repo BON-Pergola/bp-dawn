@@ -297,7 +297,7 @@
         "xo_gallery_xo_gallery_y7WFyn": {
           "type": "shopify://apps/xo-gallery/blocks/xo-gallery/e61dfbaa-1a75-4e4e-bffc-324f17325251",
           "settings": {
-            "id": 0,
+            "id": 5,
             "mid": "{{ product.metafields.custom.image_gallery_id.value }}"
           }
         }
