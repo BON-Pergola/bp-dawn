@@ -1,9 +1,13 @@
-
-<div style=" width: 100%; ">
- 
-
-
-<iframe name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0" style="border:0px none #ffffff;"  ></iframe>
+<style>
+     iframe {
+    width: {{ section.settings.width }};
+    height: {{ section.settings.height }};
+    margin: 0 auto;
+    display:block;
+}
+</style>   
+<div>
+ <iframe name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0" style="border:0px none #ffffff;"  ></iframe>
 </div>
 {% schema %}
     {
