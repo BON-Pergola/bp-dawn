@@ -480,6 +480,15 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "configurator_6VMbCJ": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "800",
+        "height": "600",
+        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
+      }
     }
   },
   "order": [
@@ -494,6 +503,7 @@
     "multicolumn",
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
-    "related-products"
+    "related-products",
+    "configurator_6VMbCJ"
   ]
 }
