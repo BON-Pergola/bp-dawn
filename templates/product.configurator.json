@@ -160,7 +160,7 @@
       "type": "configurator",
       "name": "Configurator",
       "settings": {
-        "width": "800px",
+        "width": "1200px",
         "height": "600px",
         "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
       }
