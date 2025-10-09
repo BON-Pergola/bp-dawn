@@ -9,15 +9,6 @@
  */
 {
   "sections": {
-    "configurator_6VMbCJ": {
-      "type": "configurator",
-      "name": "Configurator",
-      "settings": {
-        "width": "800",
-        "height": "600",
-        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
-      }
-    },
     "main": {
       "type": "main-product",
       "blocks": {
@@ -164,11 +155,20 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "configurator_txqdyH": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "800px",
+        "height": "600px",
+        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
+      }
     }
   },
   "order": [
-    "configurator_6VMbCJ",
     "main",
-    "related-products"
+    "related-products",
+    "configurator_txqdyH"
   ]
 }
