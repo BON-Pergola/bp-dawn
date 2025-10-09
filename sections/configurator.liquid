@@ -1,17 +1,31 @@
 
 <div>
-   {{ section.settings.html }}
+   {{ section.settings.link }}
 </div>
+
+<iframe name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0"  ></iframe>
+
 {% schema %}
     {
         "name": "Configurator",
         "settings": [
-            
             {
-                "type": "html",
-                "id": "desc",
-                "label": "Description",
-                "default": "<div style='text-align:center;'><h2>Use HTML to format your text so it can be easily read.</h2>This text can be used to share information about your brand with customers.</div>"
+                "type": "text",
+                "id": "width",
+                "label": "width",
+                "placeholder": "600px"
+            },
+            {
+                "type": "text",
+                "id": "height",
+                "label": "height",
+                "placeholder": "400px"
+            },            
+            {
+                "type": "text",
+                "id": "link",
+                "label": "link",
+                "default": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
             }
         ],
         "presets": [
