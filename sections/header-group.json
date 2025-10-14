@@ -118,16 +118,6 @@
     },
     "custom_liquid_4yryDW": {
       "type": "custom-liquid",
-      "disabled": true,
-      "settings": {
-        "custom_liquid": "{% style %}\n{%- comment -%}\nAllow use of page width variable\n{%- endcomment -%}\n\nmain {\n--pw: var(--page-width);\n}\n{% endstyle %}\n\n<script>\nfunction waitForElm(selector) {\n    return new Promise(resolve => {\n        if (document.querySelector(selector)) {\n            return resolve(document.querySelector(selector));\n        }\n\n        const observer = new MutationObserver(mutations => {\n            if (document.querySelector(selector)) {\n                observer.disconnect();\n                resolve(document.querySelector(selector));\n            }\n        });\n\n        // If you get \"parameter 1 is not of type 'Node'\" error, see https://stackoverflow.com/a/77855838/492336\n        observer.observe(document.body, {\n            childList: true,\n            subtree: true\n        });\n    });\n}\nwaitForElm(\".header__heading-logo-wrapper>img\").then((elm) => {\n    elm.sizes = '(max-width: 600px) 50vw, 400px'\n});\n</script>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "custom_liquid_RArGYH": {
-      "type": "custom-liquid",
       "settings": {
         "custom_liquid": "<!-- \n На сайті клієнта на базі Webflow: \n  1) Перейти в налаштування сторінки, на якій наш iframe з конфігуратором. \n  2) Внизу в в розділі \"Custom Code\" вставити наступний код в поле \"Before </body> tag\": \n-->\n\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  const marevo_conf_origin = \"https://s3.eu-central-1.amazonaws.com\";\n  const iframe = document.getElementById(\"configurator-iframe\");\n  if (!iframe) {\n    console.error(\"iframe с ID 'configurator-iframe' not found\");\n    return;\n  }\n  \n  const baseUrl = window.location.origin + window.location.pathname;\n  const currentUrl = window.location.href;\n  const urlParams = new URLSearchParams(window.location.search);\n  const configParam = urlParams.get(\"config\") || \"\";\n\n  function sendMessageToIframe(message) {\n    iframe.contentWindow.postMessage(message, marevo_conf_origin);\n  }\n\n  iframe.addEventListener(\"load\", function () {\n    sendMessageToIframe(`WEBFLOW_URL_BASE|${baseUrl}`);\n    sendMessageToIframe(`WEBFLOW_CURRENT_URL|${currentUrl}`);\n    if (configParam) {\n      sendMessageToIframe(`WEBFLOW_URL_LOAD_PARAMS|${configParam}`);\n    }\n    sendMessageToIframe(\"WEBFLOW_IS_LOADED|\");\n  });\n\n  window.addEventListener(\"message\", function (event) {\n    if (event.origin !== marevo_conf_origin) {\n      return;\n    }\n\n    const receivedMessage = event.data;\n    if (typeof receivedMessage !== \"string\") {\n      return;\n    }\n\n    if (receivedMessage.includes(\"URL_PARAMS|\")) {\n      const newParams = receivedMessage.replace(\"URL_PARAMS|\", \"\");\n      const newUrl = `${baseUrl}?config=${encodeURIComponent(newParams)}`;\n      window.history.pushState({}, \"\", newUrl);\n    }\n\n    if (receivedMessage.includes(\"WEBFLOW_URL_COPY_TO_CLIPBOARD|\")) {\n      const urlToCopy = window.location.href;\n      navigator.clipboard.writeText(urlToCopy).then(() => {\n        sendMessageToIframe(\"WEBFLOW_CLIPBOARD_SUCCESS|\");\n      }).catch((err) => {\n        sendMessageToIframe(\"WEBFLOW_CLIPBOARD_ERROR|\");\n      });\n    }\n  });\n});\n</script>\n\n<!-- Потім на самій сторінці вставити айфрейм так: -->\n\n<div class=\"configurator-iframe\">\n  <iframe \n    id=\"configurator-iframe\" \n    src=\"https://s3.eu-central-1.amazonaws.com/marevo.vision/RelevantProjects/webAR/Pavlo+Voronin/gbrio_demo/005/index.html\"\n    width=\"100%\"\n    height=\"700px\"\n    frameborder=\"0\"\n    style=\"border:none;\"\n    allowfullscreen>\n  </iframe>\n</div>",
         "color_scheme": "",
@@ -141,7 +131,6 @@
     "custom_liquid_ixW8JF",
     "announcement_bar_BChMrc",
     "header",
-    "custom_liquid_4yryDW",
-    "custom_liquid_RArGYH"
+    "custom_liquid_4yryDW"
   ]
 }
