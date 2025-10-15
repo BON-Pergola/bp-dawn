@@ -162,7 +162,7 @@
       "settings": {
         "width": "1250",
         "height": "800",
-        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/WEBFLOW_integration.html"
+        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
       }
     }
   },
