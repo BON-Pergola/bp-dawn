@@ -119,7 +119,7 @@
     "custom_liquid_4yryDW": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{% style %}\n{%- comment -%}\nAllow use of page width variable\n{%- endcomment -%}\n\nmain {\n--pw: var(--page-width);\n}\n{% endstyle %}\n\n<script>\nfunction waitForElm(selector) {\n    return new Promise(resolve => {\n        if (document.querySelector(selector)) {\n            return resolve(document.querySelector(selector));\n        }\n\n        const observer = new MutationObserver(mutations => {\n            if (document.querySelector(selector)) {\n                observer.disconnect();\n                resolve(document.querySelector(selector));\n            }\n        });\n\n        // If you get \"parameter 1 is not of type 'Node'\" error, see https://stackoverflow.com/a/77855838/492336\n        observer.observe(document.body, {\n            childList: true,\n            subtree: true\n        });\n    });\n}\nwaitForElm(\".header__heading-logo-wrapper>img\").then((elm) => {\n    elm.sizes = '(max-width: 600px) 50vw, 400px'\n});\n</script>",
+        "custom_liquid": "<script src=\"https://bon-pergola-files.s3.eu-north-1.amazonaws.com/WEBFLOW_script.js\"></script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
