@@ -24,6 +24,7 @@
     },
     "main": {
       "type": "main-page",
+      "disabled": true,
       "custom_css": [
         "ul {list-style-position: outside;}",
         "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
@@ -31,6 +32,15 @@
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
+      }
+    },
+    "configurator_NAcM6p": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "1250",
+        "height": "800",
+        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
       }
     },
     "custom_liquid_3L9Tb7": {
@@ -55,6 +65,7 @@
   "order": [
     "custom_liquid_wU7KAC",
     "main",
+    "configurator_NAcM6p",
     "custom_liquid_3L9Tb7",
     "custom_liquid_YjaxV6"
   ]
