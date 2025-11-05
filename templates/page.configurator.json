@@ -50,12 +50,22 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "configurator_gcQtcE": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "1250",
+        "height": "800",
+        "link": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
+      }
     }
   },
   "order": [
     "custom_liquid_wU7KAC",
     "main",
     "custom_liquid_3L9Tb7",
-    "custom_liquid_YjaxV6"
+    "custom_liquid_YjaxV6",
+    "configurator_gcQtcE"
   ]
 }
