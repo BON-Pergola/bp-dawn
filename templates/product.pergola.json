@@ -51,6 +51,13 @@
           "disabled": true,
           "settings": {}
         },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
         "live_product_options_app_block_hBTHHx": {
           "type": "shopify://apps/live-product-options/blocks/app-block/88bfdf40-5e27-4962-a966-70c8d1e87757",
           "settings": {
@@ -60,13 +67,6 @@
         "easify_options_easify_product_options_ThqmaW": {
           "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
           "settings": {}
-        },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": false
-          }
         },
         "custom_liquid_4iVVqJ": {
           "type": "custom_liquid",
@@ -127,9 +127,9 @@
         "variant_picker",
         "custom_liquid_EGRMqD",
         "quantity_selector",
+        "buy_buttons",
         "live_product_options_app_block_hBTHHx",
         "easify_options_easify_product_options_ThqmaW",
-        "buy_buttons",
         "custom_liquid_4iVVqJ",
         "custom_liquid_cqgNXi",
         "icon_with_text_F9hepQ",
