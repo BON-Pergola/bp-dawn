@@ -9,38 +9,8 @@
  */
 {
   "sections": {
-    "custom_liquid_UqPb8C": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<script>\nfunction myFunction() {\nvar video = document.getElementById(\"hero\");\nvar btn = document.getElementById(\"heroToggle\");\n  if (video.paused) {\n    video.play();\n    btn.setAttribute( 'aria-label', 'Pause autoplay' );\n  } else {\n    video.pause();\n    btn.setAttribute( 'aria-label', 'Start autoplay' );\n  }\n}\n</script>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "custom_liquid_JtYgMD": {
-      "type": "custom-liquid",
-      "custom_css": [
-        ".banner,.hero {position: relative;}",
-        ".banner {height: 600px; width: 100%;}",
-        ".banner video {width: 100%; height: 100%; object-fit: cover;}",
-        ".text,button {position: absolute; text-align: center; z-index: 1;}",
-        ".text {width: 95%; top: 50%; left: 50%; transform: translate(-50%, -50%);}",
-        "button {bottom: 2%; right: 2%;}",
-        ".banner:before {position: absolute; background: rgba(0, 0, 0, 0.32); top: 0; right: 0; bottom: 0; left: 0;}",
-        "button[aria-label~=\"Pause\"] .icon-play,button[aria-label~=\"Start\"] .icon-pause {display: none;}",
-        "button > svg {height: 1.5rem;}"
-      ],
-      "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"North America's #1 Pergola Choice\" | upcase }}</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Shop smart & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
-        "color_scheme": "scheme-3",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "custom_liquid_MQNG9D": {
       "type": "custom-liquid",
-      "disabled": true,
       "custom_css": [
         ".banner,.hero {position: relative;}",
         ".banner {height: 600px; width: 100%;}",
@@ -53,8 +23,18 @@
         "button > svg {height: 1.5rem;}"
       ],
       "settings": {
-        "custom_liquid": "{%- comment -%} \nJEFF EDIT VARIABLES HERE\n{%- endcomment -%}\n\n{% assign video = \"https://cdn.shopify.com/videos/c/o/v/95c4786bc698402e8f1a519e26d08a1f.mp4\" %}\n{% assign h1 = \"Thanksgiving sale 11/17-12/2\" %}\n{% assign p = \"Buy a pergola to receive free gift or credit!\" %}\n{% assign btn = \"Get your modern craftsmanship pergola\" %}\n{% assign url = \"/pages/event-reminder\" %}\n\n{%- comment -%} \nDO NOT EDIT BELOW THIS LINE\n{%- endcomment -%}\n\n<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"{{ video }}\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ h1 }} </h1>\n    <p>{{ p }}</p>\n<a class=\"button button--primary\" href=\"{{ url }}\">{{ btn }}</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/47261c7a93974ffcb2b584cd224adb89.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"Thanksgiving Appreciation Sales\" | upcase }}</h1>\n    <p>Biggest sales of the year. Thank you for supporting us!</p>\n<a class=\"button button--primary\" href=\"/pages/event-reminder\">Shop like a smart buyer & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_UqPb8C": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"North America's #1 Pergola Choice\" | upcase }}</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Shop smart & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
       }
@@ -176,6 +156,26 @@
         "full_width": true,
         "padding_top": 0,
         "padding_bottom": 72
+      }
+    },
+    "custom_liquid_JtYgMD": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".banner,.hero {position: relative;}",
+        ".banner {height: 600px; width: 100%;}",
+        ".banner video {width: 100%; height: 100%; object-fit: cover;}",
+        ".text,button {position: absolute; text-align: center; z-index: 1;}",
+        ".text {width: 95%; top: 50%; left: 50%; transform: translate(-50%, -50%);}",
+        "button {bottom: 2%; right: 2%;}",
+        ".banner:before {position: absolute; background: rgba(0, 0, 0, 0.32); top: 0; right: 0; bottom: 0; left: 0;}",
+        "button[aria-label~=\"Pause\"] .icon-play,button[aria-label~=\"Start\"] .icon-pause {display: none;}",
+        "button > svg {height: 1.5rem;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"North America's #1 Pergola Choice\" | upcase }}</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Shop smart & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "featured_collection_zVXQ6z": {
@@ -1186,12 +1186,12 @@
     }
   },
   "order": [
-    "custom_liquid_UqPb8C",
-    "custom_liquid_JtYgMD",
     "custom_liquid_MQNG9D",
+    "custom_liquid_UqPb8C",
     "rich_text_YtdeUF",
     "multicolumn_LkUnM9",
     "rich_text_pmecRj",
+    "custom_liquid_JtYgMD",
     "featured_collection_zVXQ6z",
     "page_NUXW9w",
     "slideshow_WbGqjf",
