@@ -14,6 +14,20 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_iQFQ76": {
+          "type": "announcement",
+          "settings": {
+            "text": "THANKSGIVING APPRECIATION SALES 11/15-12/1/2025 23:59PM",
+            "link": ""
+          }
+        },
+        "announcement_HhRk9i": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
+            "link": ""
+          }
+        },
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
@@ -37,15 +51,17 @@
         }
       },
       "block_order": [
+        "announcement_iQFQ76",
+        "announcement_HhRk9i",
         "announcement-bar-0",
         "announcement_iawJiF",
         "announcement_Kced9B"
       ],
       "settings": {
-        "color_scheme": "scheme-3",
+        "color_scheme": "scheme-28045aae-7074-4615-b4b7-0a246a2887a8",
         "show_line_separator": true,
         "show_social": false,
-        "auto_rotate": true,
+        "auto_rotate": false,
         "change_slides_speed": 5,
         "enable_country_selector": false,
         "enable_language_selector": false
