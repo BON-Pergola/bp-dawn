@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_iQFQ76": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "EXTENDED THANKSGIVING APPRECIATION SALES UNTIL 12/7/2025 23:59PM",
             "link": "shopify://pages/event-reminder"
@@ -23,6 +24,7 @@
         },
         "announcement_HhRk9i": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Welcome to our store",
             "link": ""
@@ -58,7 +60,7 @@
         "announcement_Kced9B"
       ],
       "settings": {
-        "color_scheme": "scheme-28045aae-7074-4615-b4b7-0a246a2887a8",
+        "color_scheme": "scheme-3",
         "show_line_separator": true,
         "show_social": false,
         "auto_rotate": false,
