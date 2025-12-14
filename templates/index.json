@@ -24,7 +24,7 @@
         "button > svg {height: 1.5rem;}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/47261c7a93974ffcb2b584cd224adb89.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"Thanksgiving Appreciation Sales extended to 12/7\" | upcase }}</h1>\n    <p>Biggest sales of the year. Thank you for supporting us!</p>\n<a class=\"button button--primary\" href=\"/pages/event-reminder\">Shop like a smart buyer & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
+        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/8119c9ccc9df4d7eb1d4f6193d81e801.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"Xmas and New Year sales!\" | upcase }}</h1>\n    <p>Holiday Appreication sales! Everything additional 10% off</p>\n<a class=\"button button--primary\" href=\"/pages/event-reminder\">Shop like a smart buyer & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
@@ -46,16 +46,6 @@
       "settings": {
         "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"North America's #1 Pergola Choice\" | upcase }}</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Shop smart & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
         "color_scheme": "scheme-3",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "custom_liquid_UqPb8C": {
-      "type": "custom-liquid",
-      "disabled": true,
-      "settings": {
-        "custom_liquid": "<div class=\"hero\">\n  <div class=\"banner\">\n    <video id=\"hero\" autoplay loop muted playsinline src=\"https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4\"</video>\n  </div>\n  <div class=\"text\">\n    <h1>{{ \"North America's #1 Pergola Choice\" | upcase }}</h1>\n    <p>Best-engineered award-winning Pergola Kits, with top customer service, PERIOD.</p>\n<a class=\"button button--primary\" href=\"/products/villa-pergola-motorization-lighting-included-medium-duty\">Shop smart & get your pergola worry-free!</a>\n  </div>\n\n<button id=\"heroToggle\" class=\"toggle-button slider-button\" type=\"button\" aria-label=\"{{ 'sections.slideshow.pause_slideshow' | t }}\" onclick=\"myFunction()\">\t\t\t\t{%- render 'icon-pause' -%}\n{%- render 'icon-play' -%}\t\t\t</button>\n\n</div>\n\n{% style %}\n.hero .banner:before {\n  content: \"\";\n}\n{% endstyle %}",
-        "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
       }
@@ -1189,7 +1179,6 @@
   "order": [
     "custom_liquid_MQNG9D",
     "custom_liquid_JtYgMD",
-    "custom_liquid_UqPb8C",
     "rich_text_YtdeUF",
     "multicolumn_LkUnM9",
     "rich_text_pmecRj",
