@@ -18,7 +18,7 @@
           "type": "announcement",
           "disabled": true,
           "settings": {
-            "text": "EXTENDED THANKSGIVING APPRECIATION SALES UNTIL 12/7/2025 23:59PM",
+            "text": "XMAS & NEW YEAR SALES UNTIL 1/1/2026 23:59, CODE: HOLIDAY2025",
             "link": "shopify://pages/event-reminder"
           }
         },
@@ -60,7 +60,7 @@
         "announcement_Kced9B"
       ],
       "settings": {
-        "color_scheme": "scheme-3",
+        "color_scheme": "scheme-28045aae-7074-4615-b4b7-0a246a2887a8",
         "show_line_separator": true,
         "show_social": false,
         "auto_rotate": false,
