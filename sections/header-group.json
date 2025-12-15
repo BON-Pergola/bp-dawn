@@ -16,7 +16,6 @@
       "blocks": {
         "announcement_iQFQ76": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "XMAS & NEW YEAR SALES UNTIL 1/1/2026 23:59, CODE: HOLIDAY2025",
             "link": "shopify://pages/event-reminder"
@@ -32,6 +31,7 @@
         },
         "announcement-bar-0": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "#1 North American Aluminum Motorized Louver Pergola Kit ",
             "link": ""
@@ -39,6 +39,7 @@
         },
         "announcement_iawJiF": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "50,000+ Satisfied customers worldwide with 0.07% return rate",
             "link": ""
@@ -46,6 +47,7 @@
         },
         "announcement_Kced9B": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Price match guarantee on same-quality pergolas (ask us for details)",
             "link": ""
