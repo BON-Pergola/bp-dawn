@@ -43,7 +43,7 @@
         "text_UtefaN"
       ],
       "custom_css": [
-        "p,ol{font-size:1.3rem;}"
+        ".rich-text__blocks{max-width:100%;}"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
