@@ -34,7 +34,7 @@
         "text_UtefaN": {
           "type": "text",
           "settings": {
-            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (either Villa Pergola 2.0 or Weatherproof), as the options are different for each model.</li><li>Villa Pergola 2.0 has <strong>a maximum size of 13 feet x 19 feet </strong>before additional support posts are added.</li><li>Weatherproof Pergola has <strong>a maximum size of 15 feet x 20 feet </strong>before additional support posts are added. </li><li>Be sure to <strong>double-check all the options you select</strong> so we can give you the most accurate information in your quote.</li></ol>"
+            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (either Villa Pergola 2.0 or Weatherproof), as the options are different for each model.</li><li>Villa Pergola 2.0 has <strong>a maximum size of 13 feet x 19 feet per bay </strong>before additional support posts are added.</li><li>Weatherproof Pergola has <strong>a maximum size of 15 feet x 20 feet per bay </strong>before additional support posts are added. </li><li>Be sure to <strong>double-check all the options you select</strong> so we can give you the most accurate information in your quote.</li></ol>"
           }
         }
       },
@@ -43,7 +43,7 @@
         "text_UtefaN"
       ],
       "custom_css": [
-        ".rich-text__blocks{max-width:100%;}"
+        ".rich-text__blocks {max-width: 100%;}"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
