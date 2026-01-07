@@ -42,6 +42,9 @@
         "heading_NBxUHw",
         "text_UtefaN"
       ],
+      "custom_css": [
+        "p,ol{font-size:1.3rem;}"
+      ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "desktop_content_position": "left",
