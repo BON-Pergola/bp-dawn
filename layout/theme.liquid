@@ -394,5 +394,24 @@
     {%- if settings.cart_type == 'drawer' -%}
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
+
+    <!-- LP Event Tracking START -->
+    <script>
+      setTimeout(function () {
+        if (window.location.pathname.indexOf('/request-for-quote') != -1) {
+        window.addEventListener('message', function customQuoteTrk(e) {
+          if (customQuoteTrk && e.data && e.data == '{\"SubmittedFormId\":17655}') {
+            gtag('event', 'custom_quote_submit');
+            fbq('track', 'lead');
+            window.uetq = window.uetq || [];
+            window.uetq.push('event', 'custom_quote_submit');
+            this.removeEventListener('message', customQuoteTrk);
+          }
+        })
+      }
+      }, 1500);
+    </script>
+    <!-- LP Event Tracking END -->
+    
   </body>
 </html>
