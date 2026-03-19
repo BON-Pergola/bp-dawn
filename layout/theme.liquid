@@ -402,7 +402,7 @@
         window.addEventListener('message', function customQuoteTrk(e) {
           if (customQuoteTrk && e.data && e.data == '{\"SubmittedFormId\":17655}') {
             gtag('event', 'custom_quote_submit');
-            fbq('track', 'lead');
+            fbq('track', 'Lead');
             window.uetq = window.uetq || [];
             window.uetq.push('event', 'custom_quote_submit');
             this.removeEventListener('message', customQuoteTrk);
