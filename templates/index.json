@@ -166,7 +166,7 @@
         "color_scheme": "",
         "full_width": true,
         "padding_top": 0,
-        "padding_bottom": 72
+        "padding_bottom": 16
       }
     },
     "featured_collection_zVXQ6z": {
@@ -296,8 +296,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/529-Hermitage-21_final_cc4.jpg",
-            "title": "Villa Pergola 1.0/2.0",
-            "text": "<p>Post-to-post maximum span: 13/19 feet</p><p>Wind rating: 80/100 mph</p><p>Snow rating: 15-40 psf</p><p>Motorized</p><p>LED lighting</p>",
+            "title": "VP1.0/2.0, WP",
+            "text": "<p>Maximum span: 13/19 feet</p><p>Wind rating: 80mph - Hurricane</p><p>Snow rating: 20-60 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Shop Villa Pergola",
             "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
           }
@@ -307,7 +307,7 @@
           "settings": {
             "image": "shopify://shop_images/2_a6c6bd48-ab3b-4890-be65-793bbf4efbad.png",
             "title": "Custom-Size Pergola",
-            "text": "<p>Post-to-post maximum span: 20/23 feet</p><p>Wind rating: 120 mph</p><p>Snow rating: 25-50 psf</p><p>Motorized</p><p>LED lighting</p>",
+            "text": "<p>Post-to-post maximum span: 20/23 feet</p><p>Wind rating: 120mph - Hurricane</p><p>Snow rating: 25-60 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Pick your pergola",
             "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
           }
