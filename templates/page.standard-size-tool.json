@@ -27,14 +27,14 @@
         "heading_NBxUHw": {
           "type": "heading",
           "settings": {
-            "heading": "Configure Your Pergola",
+            "heading": "Configure Your Standard Size Pergola",
             "heading_size": "h1"
           }
         },
         "text_UtefaN": {
           "type": "text",
           "settings": {
-            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (either Villa Pergola 2.0 or Weatherproof), as the options are different for each model.</li><li>Villa Pergola 2.0 has <strong>a maximum size of 13 feet x 19 feet per bay </strong>before additional support posts are added.</li><li>Weatherproof Pergola has <strong>a maximum size of 15 feet x 20 feet per bay </strong>before additional support posts are added. </li><li>The <strong>louver direction</strong> that is on the left top corner of the 3D Rendering will matter on where we will need extra center post.</li><li>Be sure to <strong>double-check all the options you select</strong> so we can give you the most accurate information in your quote.</li><li><strong>AR function </strong>will only work on the mobile device.</li></ol>"
+            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (this also determine the size)</li><li><strong>Choose your Accessories </strong>and please note that some accessories only comes in standard height size so you can see the gap that is not filled in.</li><li><strong>AR function </strong>will only work on the mobile device.</li></ol>"
           }
         }
       },
