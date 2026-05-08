@@ -1,0 +1,88 @@
+{%- comment -%}
+  BON Pergola — Warranty FAQ
+  Section: warranty-faq
+{%- endcomment -%}
+
+<section class="bp-warr bp-warr-faq" id="shopify-section-{{ section.id }}">
+  <div class="bp-warr-container">
+    <div class="bp-warr-section-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="bp-warr-eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p>{{ section.settings.subheading }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="bp-warr-faq__list">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'qa' -%}
+          <details class="bp-warr-faq__item"{% if block.settings.open %} open{% endif %} {{ block.shopify_attributes }}>
+            <summary>{{ block.settings.question }}</summary>
+            <div class="bp-warr-faq__a">{{ block.settings.answer }}</div>
+          </details>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% stylesheet %}
+.bp-warr-faq { background: #efe9dc; padding: 72px 28px; }
+.bp-warr-faq .bp-warr-container { max-width: 880px; margin: 0 auto; }
+.bp-warr-faq .bp-warr-section-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+.bp-warr-faq .bp-warr-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #8a6a36; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #b08a4a; border-bottom: 1px solid #b08a4a; }
+.bp-warr-faq .bp-warr-h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #1c1c1c; }
+.bp-warr-faq .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0; }
+.bp-warr-faq__item { border-top: 1px solid #d8d1c1; padding: 4px 0; }
+.bp-warr-faq__item:last-child { border-bottom: 1px solid #d8d1c1; }
+.bp-warr-faq__item summary { list-style: none; padding: 22px 36px 22px 0; cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.25rem; color: #1c1c1c; position: relative; user-select: none; }
+.bp-warr-faq__item summary::-webkit-details-marker { display: none; }
+.bp-warr-faq__item summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-size: 1.6rem; color: #8a6a36; font-weight: 300; transition: transform .3s ease; }
+.bp-warr-faq__item[open] summary::after { content: "−"; }
+.bp-warr-faq__a { padding: 0 0 22px; color: #4a4a48; max-width: 70ch; }
+.bp-warr-faq__a p { margin: 0 0 1rem; }
+.bp-warr-faq__a a { color: #8a6a36; text-decoration: underline; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Warranty FAQ",
+  "tag": "section",
+  "class": "section-warranty-faq",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Common Questions" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Warranty FAQ" },
+    { "type": "textarea", "id": "subheading", "label": "Subheading" }
+  ],
+  "blocks": [
+    {
+      "type": "qa",
+      "name": "Question",
+      "limit": 20,
+      "settings": [
+        { "type": "checkbox", "id": "open", "label": "Open by default", "default": false },
+        { "type": "text", "id": "question", "label": "Question", "default": "Question goes here?" },
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Answer goes here.</p>" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Warranty FAQ",
+      "blocks": [
+        { "type": "qa", "settings": { "open": true, "question": "When does my warranty start?", "answer": "<p>Your coverage begins on the original invoice date — no registration is required for original purchasers, but we recommend keeping your invoice and order confirmation accessible.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "Is the warranty transferable if I sell my home?", "answer": "<p>The limited warranty applies to the original purchaser only and does not transfer with property sale. If you're a new owner, our team can still provide service and replacement parts at standard rates.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "Does the warranty cover commercial installations?", "answer": "<p>Standard coverage applies to residential use. Commercial warranties are available and may differ in duration. Contact our team before purchase for written commercial terms.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "What about storms, hail, or hurricanes?", "answer": "<p>Acts of nature are excluded from the limited warranty. Our Weatherproof Pergola is engineered to demanding wind and snow load specifications, but no outdoor structure is fully storm-proof. Check your homeowners insurance for storm-related coverage.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "Will you cover labor costs for replacement?", "answer": "<p>No. Approved claims include replacement parts shipped to the original delivery region. Disassembly, reinstallation, and service-call labor are the owner's responsibility unless otherwise agreed in writing.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "Does running the pergola at the wrong voltage void coverage?", "answer": "<p>Yes. Damage caused by incorrect electrical voltage, improper wiring, or non-compliant power sources voids the electrical portion of the warranty. Always confirm your home circuit matches your unit's specifications.</p>" } },
+        { "type": "qa", "settings": { "open": false, "question": "What maintenance keeps my warranty valid?", "answer": "<p>Periodic cleaning of louvers and rails, clearing debris from drains and tracks, lubricating moving parts as outlined in the owner's manual, and seasonal inspection. Keep a simple log — it helps if a claim ever needs evaluation.</p>" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

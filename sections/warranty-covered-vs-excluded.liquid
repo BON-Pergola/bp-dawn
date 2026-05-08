@@ -1,0 +1,132 @@
+{%- comment -%}
+  BON Pergola — Covered vs Excluded
+  Section: warranty-covered-vs-excluded
+{%- endcomment -%}
+
+<section class="bp-warr bp-warr-cve" id="shopify-section-{{ section.id }}">
+  <div class="bp-warr-container">
+    <div class="bp-warr-section-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="bp-warr-eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p>{{ section.settings.subheading }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="bp-warr-cve__grid">
+      <div class="bp-warr-cve__col">
+        <div class="bp-warr-panel-head">
+          <h3 class="bp-warr-h3">{{ section.settings.covered_title }}</h3>
+          <span class="bp-warr-tag">{{ section.settings.covered_tag }}</span>
+        </div>
+        <ul class="bp-warr-list bp-warr-list--check">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'covered' -%}
+              <li {{ block.shopify_attributes }}>{{ block.settings.text }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      </div>
+
+      <div class="bp-warr-cve__col">
+        <div class="bp-warr-panel-head">
+          <h3 class="bp-warr-h3">{{ section.settings.excluded_title }}</h3>
+          <span class="bp-warr-tag">{{ section.settings.excluded_tag }}</span>
+        </div>
+        <ul class="bp-warr-list bp-warr-list--x">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'excluded' -%}
+              <li {{ block.shopify_attributes }}>{{ block.settings.text }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      </div>
+    </div>
+
+    {%- if section.settings.fineprint != blank -%}
+      <div class="bp-warr-fineprint">{{ section.settings.fineprint }}</div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% stylesheet %}
+.bp-warr-cve { background: #efe9dc; padding: 72px 28px; }
+.bp-warr-cve .bp-warr-container { max-width: 1200px; margin: 0 auto; }
+.bp-warr-cve .bp-warr-section-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+.bp-warr-cve .bp-warr-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #8a6a36; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #b08a4a; border-bottom: 1px solid #b08a4a; }
+.bp-warr-cve .bp-warr-h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #1c1c1c; }
+.bp-warr-cve .bp-warr-h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.3rem; margin: 0; color: #1c1c1c; }
+.bp-warr-cve .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0; }
+.bp-warr-cve__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+@media (max-width: 800px) { .bp-warr-cve__grid { grid-template-columns: 1fr; gap: 40px; } }
+.bp-warr-panel-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; margin-bottom: 8px; border-bottom: 2px solid #1c1c1c; }
+.bp-warr-tag { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: #8a857c; }
+.bp-warr-list { list-style: none; padding: 0; margin: 0; }
+.bp-warr-list li { padding: 14px 0 14px 36px; border-bottom: 1px solid #e8e2d6; position: relative; color: #4a4a48; }
+.bp-warr-list li::before { position: absolute; left: 0; top: 14px; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+.bp-warr-list--check li::before { content: "✓"; background: #efe9dc; color: #8a6a36; }
+.bp-warr-list--x li::before { content: "✕"; background: #f4ece4; color: #a04a2a; }
+.bp-warr-fineprint { background: #ffffff; border: 1px solid #e8e2d6; border-left: 3px solid #b08a4a; padding: 28px 32px; border-radius: 2px; font-size: 0.92rem; color: #4a4a48; margin-top: 48px; }
+.bp-warr-fineprint strong { color: #1c1c1c; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Warranty Cov./Excl.",
+  "tag": "section",
+  "class": "section-warranty-cve",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The Fine Line" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "What's covered — and what isn't." },
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details." },
+    { "type": "header", "content": "Column titles" },
+    { "type": "text", "id": "covered_title", "label": "Covered column title", "default": "Covered" },
+    { "type": "text", "id": "covered_tag", "label": "Covered column tag", "default": "— Manufacturer Defects" },
+    { "type": "text", "id": "excluded_title", "label": "Excluded column title", "default": "Not Covered" },
+    { "type": "text", "id": "excluded_tag", "label": "Excluded column tag", "default": "— Exclusions" },
+    { "type": "header", "content": "Fine Print" },
+    { "type": "richtext", "id": "fineprint", "label": "Fine print box", "default": "<p><strong>Important:</strong> The warranty applies to the original purchaser only and is non-transferable. Coverage is void if the product is not installed and maintained according to BON Pergola's published instructions. Acts of nature — including hurricanes, tornadoes, hail, lightning, fire, and flood — are excluded.</p>" }
+  ],
+  "blocks": [
+    {
+      "type": "covered",
+      "name": "Covered item",
+      "settings": [
+        { "type": "text", "id": "text", "label": "Text", "default": "Structural defects in frame, posts, and beams" }
+      ]
+    },
+    {
+      "type": "excluded",
+      "name": "Excluded item",
+      "settings": [
+        { "type": "text", "id": "text", "label": "Text", "default": "Normal wear and tear over time" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Covered vs Excluded",
+      "blocks": [
+        { "type": "covered", "settings": { "text": "Structural defects in frame, posts, and beams" } },
+        { "type": "covered", "settings": { "text": "Defective motors, drives, and control units" } },
+        { "type": "covered", "settings": { "text": "Wiring, lighting, and electrical components installed by BON Pergola" } },
+        { "type": "covered", "settings": { "text": "Premature corrosion or finish failure on aluminum components" } },
+        { "type": "covered", "settings": { "text": "Defective fasteners, brackets, and hardware shipped with the kit" } },
+        { "type": "covered", "settings": { "text": "Manufacturing flaws in the retractable canopy mechanism" } },
+        { "type": "excluded", "settings": { "text": "Normal wear and tear over time" } },
+        { "type": "excluded", "settings": { "text": "Damage from misuse, abuse, or vandalism" } },
+        { "type": "excluded", "settings": { "text": "Unauthorized modifications, including non-BON parts or accessories" } },
+        { "type": "excluded", "settings": { "text": "Improper installation, reinstallation, or incorrect measurements" } },
+        { "type": "excluded", "settings": { "text": "Damage from incorrect electrical voltage or improper wiring" } },
+        { "type": "excluded", "settings": { "text": "Abnormal conditions — extreme pressure, temperature, or salt exposure" } },
+        { "type": "excluded", "settings": { "text": "Labor costs for disassembly, reinstallation, or service calls" } },
+        { "type": "excluded", "settings": { "text": "Damage from failure to follow care & maintenance instructions" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

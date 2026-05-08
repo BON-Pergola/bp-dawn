@@ -1,0 +1,115 @@
+{%- comment -%}
+  BON Pergola — Warranty Hero
+  Section: warranty-hero
+{%- endcomment -%}
+
+<section class="bp-warr bp-warr-hero" id="shopify-section-{{ section.id }}">
+  <div class="bp-warr-hero__inner">
+    <div class="bp-warr-hero__copy">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="bp-warr-eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h1 class="bp-warr-h1">{{ section.settings.heading }}</h1>
+      {%- endif -%}
+      {%- if section.settings.lead != blank -%}
+        <p class="bp-warr-lead">{{ section.settings.lead }}</p>
+      {%- endif -%}
+      <div class="bp-warr-hero__cta">
+        {%- if section.settings.primary_label != blank -%}
+          <a href="{{ section.settings.primary_url | default: '#' }}" class="bp-btn bp-btn--primary">{{ section.settings.primary_label }} →</a>
+        {%- endif -%}
+        {%- if section.settings.secondary_label != blank -%}
+          <a href="{{ section.settings.secondary_url | default: '#' }}" class="bp-btn bp-btn--ghost">{{ section.settings.secondary_label }}</a>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <aside class="bp-warr-hero__card">
+      {%- if section.settings.card_title != blank -%}
+        <h3 class="bp-warr-h3">{{ section.settings.card_title }}</h3>
+      {%- endif -%}
+      {%- if section.settings.card_sub != blank -%}
+        <p class="bp-warr-card-sub">{{ section.settings.card_sub }}</p>
+      {%- endif -%}
+      <div class="bp-warr-stats">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'stat' -%}
+            <div class="bp-warr-stat" {{ block.shopify_attributes }}>
+              <div class="bp-warr-stat__num">{{ block.settings.number }}{%- if block.settings.unit != blank -%}<small>{{ block.settings.unit }}</small>{%- endif -%}</div>
+              <div class="bp-warr-stat__lbl">{{ block.settings.label }}</div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </aside>
+  </div>
+</section>
+
+{% stylesheet %}
+.bp-warr { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1c1c1c; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.bp-warr-hero { background: #faf7f2; padding: 0; }
+.bp-warr-hero__inner { max-width: 1200px; margin: 0 auto; padding: 96px 28px 64px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+.bp-warr-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #8a6a36; font-weight: 600; padding: 6px 0; margin-bottom: 20px; border-top: 1px solid #b08a4a; border-bottom: 1px solid #b08a4a; }
+.bp-warr-h1 { font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -0.01em; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.05; margin: 0 0 1rem; color: #1c1c1c; }
+.bp-warr-h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.3rem; margin: 0 0 18px; color: #1c1c1c; }
+.bp-warr-lead { font-size: 1.1rem; max-width: 52ch; margin: 0 0 28px; color: #4a4a48; }
+.bp-warr-hero__cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.bp-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; font-size: 0.9rem; font-weight: 500; letter-spacing: 0.04em; border-radius: 2px; cursor: pointer; transition: all .25s ease; border: 1px solid transparent; text-decoration: none; }
+.bp-btn--primary { background: #1c1c1c; color: #fff; }
+.bp-btn--primary:hover { background: #8a6a36; color: #fff; }
+.bp-btn--ghost { background: transparent; color: #1c1c1c; border-color: #d8d1c1; }
+.bp-btn--ghost:hover { border-color: #1c1c1c; }
+.bp-warr-hero__card { background: #ffffff; border: 1px solid #e8e2d6; border-radius: 4px; padding: 36px; box-shadow: 0 1px 2px rgba(28,28,28,0.04), 0 8px 24px rgba(28,28,28,0.06); position: relative; }
+.bp-warr-hero__card::before { content: ""; position: absolute; top: -1px; left: -1px; right: -1px; height: 4px; background: linear-gradient(90deg, #b08a4a, #d4b478, #b08a4a); border-radius: 4px 4px 0 0; }
+.bp-warr-card-sub { font-size: 0.92rem; margin: 0 0 24px; color: #4a4a48; }
+.bp-warr-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.bp-warr-stat__num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.6rem; line-height: 1; color: #8a6a36; font-weight: 600; }
+.bp-warr-stat__num small { font-size: 1rem; margin-left: 2px; }
+.bp-warr-stat__lbl { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8a857c; margin-top: 4px; }
+@media (max-width: 900px) { .bp-warr-hero__inner { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; } }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Warranty Hero",
+  "tag": "section",
+  "class": "section-warranty-hero",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Limited Warranty" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Built outdoors. Backed in writing." },
+    { "type": "textarea", "id": "lead", "label": "Lead paragraph", "default": "Every BON Pergola is engineered for decades of use — marine-grade aluminum, weather-sealed motors, and finishes tested against sun, storm, and time. Our limited warranty puts that promise in print." },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "primary_label", "label": "Primary button label", "default": "File a Warranty Claim" },
+    { "type": "url", "id": "primary_url", "label": "Primary button link" },
+    { "type": "text", "id": "secondary_label", "label": "Secondary button label", "default": "View Coverage" },
+    { "type": "url", "id": "secondary_url", "label": "Secondary button link" },
+    { "type": "header", "content": "Stat Card" },
+    { "type": "text", "id": "card_title", "label": "Card title", "default": "Coverage at a Glance" },
+    { "type": "text", "id": "card_sub", "label": "Card subtitle", "default": "Original purchaser. Residential use. Effective with your invoice date." }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Stat",
+      "limit": 4,
+      "settings": [
+        { "type": "text", "id": "number", "label": "Number", "default": "15" },
+        { "type": "text", "id": "unit", "label": "Unit (e.g. yr)", "default": "yr" },
+        { "type": "text", "id": "label", "label": "Label", "default": "Max Structural" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Warranty Hero",
+      "blocks": [
+        { "type": "stat", "settings": { "number": "15", "unit": "yr", "label": "Max Structural" } },
+        { "type": "stat", "settings": { "number": "5", "unit": "yr", "label": "Max Electrical" } },
+        { "type": "stat", "settings": { "number": "3", "unit": "", "label": "Models Covered" } },
+        { "type": "stat", "settings": { "number": "∞", "unit": "", "label": "Support Access" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
