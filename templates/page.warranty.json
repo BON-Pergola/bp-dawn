@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "warranty-hero",
+      "settings": {
+        "eyebrow": "Limited Warranty",
+        "heading": "Built outdoors. Backed in writing.",
+        "lead": "Every BON Pergola is engineered for decades of use — marine-grade aluminum, weather-sealed motors, and finishes tested against sun, storm, and time. Our limited warranty puts that promise in print.",
+        "primary_label": "File a Warranty Claim",
+        "primary_url": "#claim",
+        "secondary_label": "View Coverage",
+        "secondary_url": "#coverage",
+        "card_title": "Coverage at a Glance",
+        "card_sub": "Original purchaser. Residential use. Effective with your invoice date."
+      },
+      "blocks": {
+        "stat-1": { "type": "stat", "settings": { "number": "15", "unit": "yr", "label": "Max Structural" } },
+        "stat-2": { "type": "stat", "settings": { "number": "5", "unit": "yr", "label": "Max Electrical" } },
+        "stat-3": { "type": "stat", "settings": { "number": "3", "unit": "", "label": "Models Covered" } },
+        "stat-4": { "type": "stat", "settings": { "number": "∞", "unit": "", "label": "Support Access" } }
+      },
+      "block_order": ["stat-1", "stat-2", "stat-3", "stat-4"]
+    },
+
+    "tiers": {
+      "type": "warranty-coverage-tiers",
+      "settings": {
+        "eyebrow": "Coverage by Model",
+        "heading": "Different builds. Different warranties.",
+        "subheading": "Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page.",
+        "footnote": "Coverage applies to the original purchaser, residential applications, and products under normal & proper care. Commercial use coverage available — contact us for terms."
+      },
+      "blocks": {
+        "tier-weatherproof": {
+          "type": "tier",
+          "settings": {
+            "featured": true,
+            "badge": "Flagship",
+            "name": "Weatherproof Pergola",
+            "tagline": "Heavy-Duty · All-Season",
+            "row1_label": "Frame, posts & beams", "row1_value": "15", "row1_unit": "yr",
+            "row2_label": "Motors & electrical", "row2_value": "5", "row2_unit": "yr",
+            "row3_label": "Finish & hardware", "row3_value": "3", "row3_unit": "yr"
+          }
+        },
+        "tier-villa": {
+          "type": "tier",
+          "settings": {
+            "featured": false,
+            "badge": "",
+            "name": "Villa Pergola",
+            "tagline": "Motorized Louvered · Medium-Duty",
+            "row1_label": "Frame, posts & beams", "row1_value": "10", "row1_unit": "yr",
+            "row2_label": "Motors & electrical", "row2_value": "2", "row2_unit": "yr",
+            "row3_label": "Finish & hardware", "row3_value": "2", "row3_unit": "yr"
+          }
+        },
+        "tier-grand": {
+          "type": "tier",
+          "settings": {
+            "featured": false,
+            "badge": "",
+            "name": "Grand Retractable",
+            "tagline": "Premium Aluminum · Retractable Canopy",
+            "row1_label": "Frame, posts & beams", "row1_value": "10", "row1_unit": "yr",
+            "row2_label": "Motors & electrical", "row2_value": "5", "row2_unit": "yr",
+            "row3_label": "Canopy fabric", "row3_value": "3", "row3_unit": "yr"
+          }
+        }
+      },
+      "block_order": ["tier-weatherproof", "tier-villa", "tier-grand"]
+    },
+
+    "covered-vs-excluded": {
+      "type": "warranty-covered-vs-excluded",
+      "settings": {
+        "eyebrow": "The Fine Line",
+        "heading": "What's covered — and what isn't.",
+        "subheading": "Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details.",
+        "covered_title": "Covered",
+        "covered_tag": "— Manufacturer Defects",
+        "excluded_title": "Not Covered",
+        "excluded_tag": "— Exclusions",
+        "fineprint": "<p><strong>Important:</strong> The warranty applies to the original purchaser only and is non-transferable. Coverage is void if the product is not installed and maintained according to BON Pergola's published instructions. Acts of nature — including hurricanes, tornadoes, hail, lightning, fire, and flood — are excluded. Any approved warranty replacement covers parts only; freight and labor are the responsibility of the owner unless otherwise stated.</p>"
+      },
+      "blocks": {
+        "c1": { "type": "covered", "settings": { "text": "Structural defects in frame, posts, and beams" } },
+        "c2": { "type": "covered", "settings": { "text": "Defective motors, drives, and control units" } },
+        "c3": { "type": "covered", "settings": { "text": "Wiring, lighting, and electrical components installed by BON Pergola" } },
+        "c4": { "type": "covered", "settings": { "text": "Premature corrosion or finish failure on aluminum components" } },
+        "c5": { "type": "covered", "settings": { "text": "Defective fasteners, brackets, and hardware shipped with the kit" } },
+        "c6": { "type": "covered", "settings": { "text": "Manufacturing flaws in the retractable canopy mechanism" } },
+        "x1": { "type": "excluded", "settings": { "text": "Normal wear and tear over time" } },
+        "x2": { "type": "excluded", "settings": { "text": "Damage from misuse, abuse, or vandalism" } },
+        "x3": { "type": "excluded", "settings": { "text": "Unauthorized modifications, including non-BON parts or accessories" } },
+        "x4": { "type": "excluded", "settings": { "text": "Improper installation, reinstallation, or incorrect measurements" } },
+        "x5": { "type": "excluded", "settings": { "text": "Damage from incorrect electrical voltage or improper wiring" } },
+        "x6": { "type": "excluded", "settings": { "text": "Abnormal conditions — extreme pressure, temperature, or salt exposure" } },
+        "x7": { "type": "excluded", "settings": { "text": "Labor costs for disassembly, reinstallation, or service calls" } },
+        "x8": { "type": "excluded", "settings": { "text": "Damage from failure to follow care & maintenance instructions" } }
+      },
+      "block_order": ["c1","c2","c3","c4","c5","c6","x1","x2","x3","x4","x5","x6","x7","x8"]
+    },
+
+    "claim-steps": {
+      "type": "warranty-claim-steps",
+      "settings": {
+        "eyebrow": "Filing a Claim",
+        "heading": "Four steps. Real people.",
+        "subheading": "If something isn't right, we'll move quickly. Most claims are evaluated within 5 business days.",
+        "cta_label": "Start a Claim",
+        "cta_url": "mailto:warranty@bonpergola.com"
+      },
+      "blocks": {
+        "s1": { "type": "step", "settings": { "title": "Gather Your Info", "body": "<p>Order number, invoice date, model name, and a clear description of the issue.</p>" } },
+        "s2": { "type": "step", "settings": { "title": "Document the Issue", "body": "<p>Send 3–6 photos and a short video if applicable. Include wide shots and close-ups.</p>" } },
+        "s3": { "type": "step", "settings": { "title": "Submit the Form", "body": "<p>Email <a href=\"mailto:warranty@bonpergola.com\">warranty@bonpergola.com</a> or use the online claim form.</p>" } },
+        "s4": { "type": "step", "settings": { "title": "We Resolve It", "body": "<p>Approved claims ship replacement parts at no charge to the original delivery region.</p>" } }
+      },
+      "block_order": ["s1","s2","s3","s4"]
+    },
+
+    "faq": {
+      "type": "warranty-faq",
+      "settings": {
+        "eyebrow": "Common Questions",
+        "heading": "Warranty FAQ",
+        "subheading": ""
+      },
+      "blocks": {
+        "q1": { "type": "qa", "settings": { "open": true, "question": "When does my warranty start?", "answer": "<p>Your coverage begins on the original invoice date — no registration is required for original purchasers, but we recommend keeping your invoice and order confirmation accessible.</p>" } },
+        "q2": { "type": "qa", "settings": { "open": false, "question": "Is the warranty transferable if I sell my home?", "answer": "<p>The limited warranty applies to the original purchaser only and does not transfer with property sale. If you're a new owner, our team can still provide service and replacement parts at standard rates.</p>" } },
+        "q3": { "type": "qa", "settings": { "open": false, "question": "Does the warranty cover commercial installations?", "answer": "<p>Standard coverage applies to residential use. Commercial warranties are available and may differ in duration. Contact our team before purchase for written commercial terms.</p>" } },
+        "q4": { "type": "qa", "settings": { "open": false, "question": "What about storms, hail, or hurricanes?", "answer": "<p>Acts of nature are excluded from the limited warranty. Our Weatherproof Pergola is engineered to demanding wind and snow load specifications, but no outdoor structure is fully storm-proof. Check your homeowners insurance for storm-related coverage.</p>" } },
+        "q5": { "type": "qa", "settings": { "open": false, "question": "Will you cover labor costs for replacement?", "answer": "<p>No. Approved claims include replacement parts shipped to the original delivery region. Disassembly, reinstallation, and service-call labor are the owner's responsibility unless otherwise agreed in writing.</p>" } },
+        "q6": { "type": "qa", "settings": { "open": false, "question": "Does running the pergola at the wrong voltage void coverage?", "answer": "<p>Yes. Damage caused by incorrect electrical voltage, improper wiring, or non-compliant power sources voids the electrical portion of the warranty. Always confirm your home circuit matches your unit's specifications.</p>" } },
+        "q7": { "type": "qa", "settings": { "open": false, "question": "What maintenance keeps my warranty valid?", "answer": "<p>Periodic cleaning of louvers and rails, clearing debris from drains and tracks, lubricating moving parts as outlined in the owner's manual, and seasonal inspection. Keep a simple log — it helps if a claim ever needs evaluation.</p>" } }
+      },
+      "block_order": ["q1","q2","q3","q4","q5","q6","q7"]
+    },
+
+    "cta": {
+      "type": "warranty-cta",
+      "settings": {
+        "heading": "Questions before you buy?",
+        "subheading": "Our team can walk you through coverage on any model and provide written warranty terms before purchase.",
+        "primary_label": "Talk to a Specialist",
+        "primary_url": "mailto:support@bonpergola.com",
+        "secondary_label": "Compare Coverage",
+        "secondary_url": "#coverage"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "tiers",
+    "covered-vs-excluded",
+    "claim-steps",
+    "faq",
+    "cta"
+  ]
+}
