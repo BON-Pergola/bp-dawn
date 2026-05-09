@@ -13,7 +13,7 @@
         <h1 class="bp-warr-h1">{{ section.settings.heading }}</h1>
       {%- endif -%}
       {%- if section.settings.lead != blank -%}
-        <p class="bp-warr-lead">{{ section.settings.lead }}</p>
+        <div class="bp-warr-lead">{{ section.settings.lead }}</div>
       {%- endif -%}
       <div class="bp-warr-hero__cta">
         {%- if section.settings.primary_label != blank -%}
@@ -30,7 +30,7 @@
         <h3 class="bp-warr-h3">{{ section.settings.card_title }}</h3>
       {%- endif -%}
       {%- if section.settings.card_sub != blank -%}
-        <p class="bp-warr-card-sub">{{ section.settings.card_sub }}</p>
+        <div class="bp-warr-card-sub">{{ section.settings.card_sub }}</div>
       {%- endif -%}
       <div class="bp-warr-stats">
         {%- for block in section.blocks -%}
@@ -61,6 +61,7 @@
 .bp-warr-h1 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.05; margin: 0 0 1rem; color: #111111; }
 .bp-warr-h3 { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 1.1rem; margin: 0 0 18px; color: #111111; }
 .bp-warr-lead { font-size: 1.1rem; max-width: 52ch; margin: 0 0 28px; color: #4a4a48; }
+.bp-warr-lead p { margin: 0 0 0.6rem; } .bp-warr-lead p:last-child { margin-bottom: 0; }
 .bp-warr-hero__cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .bp-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 2px; cursor: pointer; transition: all .25s ease; border: 1px solid transparent; text-decoration: none; font-family: var(--bp-font-heading, inherit); }
 .bp-btn--primary { background: #111111; color: #fff; }
@@ -70,6 +71,7 @@
 .bp-warr-hero__card { background: #ffffff; border: 1px solid #e6e6e6; border-radius: 4px; padding: 36px; box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06); position: relative; }
 .bp-warr-hero__card::before { content: ""; position: absolute; top: -1px; left: -1px; right: -1px; height: 4px; background: linear-gradient(90deg, #cb317a, #e85ea2, #cb317a); border-radius: 4px 4px 0 0; }
 .bp-warr-card-sub { font-size: 0.92rem; margin: 0 0 24px; color: #4a4a48; }
+.bp-warr-card-sub p { margin: 0; }
 .bp-warr-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .bp-warr-stat__num { font-family: var(--bp-font-heading, inherit); font-size: 2.6rem; line-height: 1; color: #cb317a; font-weight: 700; letter-spacing: -0.02em; }
 .bp-warr-stat__lbl { font-family: var(--bp-font-heading, inherit); }
@@ -86,7 +88,7 @@
   "settings": [
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Limited Warranty" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Built outdoors. Backed in writing." },
-    { "type": "textarea", "id": "lead", "label": "Lead paragraph", "default": "Every BON Pergola is engineered for decades of use — marine-grade aluminum, weather-sealed motors, and finishes tested against sun, storm, and time. Our limited warranty puts that promise in print." },
+    { "type": "richtext", "id": "lead", "label": "Lead paragraph", "default": "<p>Every BON Pergola is engineered for decades of use — sturdy aluminum frames, weather-sealed motors, and powder-coated finishes tested against sun, storm, and time. Our limited warranty puts that promise in print.</p>" },
     { "type": "header", "content": "Buttons" },
     { "type": "text", "id": "primary_label", "label": "Primary button label", "default": "File a Warranty Claim" },
     { "type": "url", "id": "primary_url", "label": "Primary button link" },
@@ -94,7 +96,7 @@
     { "type": "url", "id": "secondary_url", "label": "Secondary button link" },
     { "type": "header", "content": "Stat Card" },
     { "type": "text", "id": "card_title", "label": "Card title", "default": "Coverage at a Glance" },
-    { "type": "text", "id": "card_sub", "label": "Card subtitle", "default": "Original purchaser. Residential use. Effective with your invoice date." }
+    { "type": "richtext", "id": "card_sub", "label": "Card subtitle", "default": "<p>Original purchaser. Residential use. Effective with your invoice date.</p>" }
   ],
   "blocks": [
     {

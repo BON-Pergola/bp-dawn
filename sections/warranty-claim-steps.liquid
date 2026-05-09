@@ -13,7 +13,7 @@
         <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
       {%- endif -%}
       {%- if section.settings.subheading != blank -%}
-        <p>{{ section.settings.subheading }}</p>
+        <div class="bp-warr-subhead">{{ section.settings.subheading }}</div>
       {%- endif -%}
     </div>
 
@@ -53,7 +53,8 @@
 .bp-warr-steps .bp-warr-eyebrow { font-family: var(--bp-font-heading, inherit); display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
 .bp-warr-steps .bp-warr-h2 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #111111; }
 .bp-warr-steps .bp-warr-h3 { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; color: #111111; }
-.bp-warr-steps .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0; }
+.bp-warr-steps .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0 0 0.4rem; line-height: 1.6; }
+.bp-warr-subhead p:last-child { margin-bottom: 0; }
 .bp-warr-steps__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 @media (max-width: 900px) { .bp-warr-steps__grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 540px) { .bp-warr-steps__grid { grid-template-columns: 1fr; } }
@@ -76,7 +77,7 @@
   "settings": [
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Filing a Claim" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Four steps. Real people." },
-    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "If something isn't right, we'll move quickly. Most claims are evaluated within 7 business days." },
+    { "type": "richtext", "id": "subheading", "label": "Subheading", "default": "<p>If something isn't right, we'll move quickly. Most claims are evaluated within 7 business days.</p>" },
     { "type": "header", "content": "CTA" },
     { "type": "text", "id": "cta_label", "label": "Button label", "default": "Start a Claim" },
     { "type": "url", "id": "cta_url", "label": "Button link" }

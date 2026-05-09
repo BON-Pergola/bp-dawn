@@ -13,7 +13,7 @@
         <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
       {%- endif -%}
       {%- if section.settings.subheading != blank -%}
-        <p>{{ section.settings.subheading }}</p>
+        <div class="bp-warr-subhead">{{ section.settings.subheading }}</div>
       {%- endif -%}
     </div>
 
@@ -67,7 +67,8 @@
 .bp-warr-cve .bp-warr-eyebrow { font-family: var(--bp-font-heading, inherit); display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
 .bp-warr-cve .bp-warr-h2 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #111111; }
 .bp-warr-cve .bp-warr-h3 { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 1.1rem; margin: 0; color: #111111; }
-.bp-warr-cve .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0; }
+.bp-warr-cve .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0 0 0.4rem; line-height: 1.6; }
+.bp-warr-subhead p:last-child { margin-bottom: 0; }
 .bp-warr-cve__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 @media (max-width: 800px) { .bp-warr-cve__grid { grid-template-columns: 1fr; gap: 40px; } }
 .bp-warr-panel-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; margin-bottom: 8px; border-bottom: 2px solid #111111; }
@@ -89,7 +90,7 @@
   "settings": [
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The Fine Line" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "What's covered — and what isn't." },
-    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details." },
+    { "type": "richtext", "id": "subheading", "label": "Subheading", "default": "<p>Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details.</p>" },
     { "type": "header", "content": "Column titles" },
     { "type": "text", "id": "covered_title", "label": "Covered column title", "default": "Covered" },
     { "type": "text", "id": "covered_tag", "label": "Covered column tag", "default": "— Manufacturer Defects" },
