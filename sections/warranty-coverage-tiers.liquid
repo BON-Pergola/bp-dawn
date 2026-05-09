@@ -13,7 +13,7 @@
         <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
       {%- endif -%}
       {%- if section.settings.subheading != blank -%}
-        <div class="bp-warr-subhead">{{ section.settings.subheading }}</div>
+        <p>{{ section.settings.subheading }}</p>
       {%- endif -%}
     </div>
 
@@ -49,7 +49,7 @@
     </div>
 
     {%- if section.settings.footnote != blank -%}
-      <div class="bp-warr-footnote">{{ section.settings.footnote }}</div>
+      <p class="bp-warr-footnote">{{ section.settings.footnote }}</p>
     {%- endif -%}
   </div>
 </section>
@@ -58,6 +58,15 @@
   #shopify-section-{{ section.id }} {
     --bp-font-heading: {{ settings.type_header_font.family }}, {{ settings.type_header_font.fallback_families }};
     --bp-font-body: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
+    --bp-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --bp-h2-size: {{ section.settings.h2_size }}px;
+    --bp-subheading-size: {{ section.settings.subheading_size }}px;
+    --bp-tier-name-size: {{ section.settings.tier_name_size }}px;
+    --bp-tier-tagline-size: {{ section.settings.tier_tagline_size }}px;
+    --bp-tier-badge-size: {{ section.settings.tier_badge_size }}px;
+    --bp-row-label-size: {{ section.settings.row_label_size }}px;
+    --bp-row-year-size: {{ section.settings.row_year_size }}px;
+    --bp-footnote-size: {{ section.settings.footnote_size }}px;
   }
 {% endstyle %}
 
@@ -65,27 +74,24 @@
 .bp-warr-tiers { background: #ffffff; padding: 72px 28px; border-top: 1px solid #f0f0f0; }
 .bp-warr-tiers .bp-warr-container { max-width: 1200px; margin: 0 auto; }
 .bp-warr-tiers .bp-warr-section-head { text-align: center; max-width: 760px; margin: 0 auto 56px; }
-.bp-warr-tiers .bp-warr-eyebrow { font-family: var(--bp-font-heading, inherit); display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 700; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
-.bp-warr-tiers .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0 0 0.4rem; line-height: 1.6; }
-.bp-warr-subhead p:last-child { margin-bottom: 0; }
-.bp-warr-tiers .bp-warr-h2 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.15; font-size: clamp(1.6rem, 2.8vw, 2.2rem); margin: 0 0 0.75rem; color: #111111; }
-.bp-warr-tiers .bp-warr-h3 { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 1rem; margin: 0 0 6px; color: #111111; }
+.bp-warr-tiers .bp-warr-eyebrow { font-family: var(--bp-font-heading, inherit); display: inline-block; font-size: var(--bp-eyebrow-size, 13px); letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 700; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
+.bp-warr-tiers .bp-warr-section-head p { font-size: var(--bp-subheading-size, 17px); color: #4a4a48; margin: 0; line-height: 1.6; }
+.bp-warr-tiers .bp-warr-h2 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.15; font-size: var(--bp-h2-size, 36px); margin: 0 0 0.75rem; color: #111111; }
 .bp-warr-tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 @media (max-width: 1100px) { .bp-warr-tier-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .bp-warr-tier-grid { grid-template-columns: 1fr; } }
 .bp-warr-tier { background: #ffffff; border: 1px solid #e6e6e6; padding: 28px 24px; border-radius: 4px; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; position: relative; }
 .bp-warr-tier:hover { transform: translateY(-4px); box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06); border-color: #111111; }
 .bp-warr-tier.is-featured { border-color: #cb317a; }
-.bp-warr-tier__badge { font-family: var(--bp-font-heading, inherit); position: absolute; top: -10px; left: 24px; background: #cb317a; color: #ffffff; font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 800; padding: 5px 10px; border-radius: 2px; }
-.bp-warr-tier__name { font-size: 1rem !important; min-height: 2.4em; }
-.bp-warr-tier__sub { font-family: var(--bp-font-heading, inherit); font-size: 0.7rem; color: #777777; margin-bottom: 22px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; min-height: 2.6em; }
+.bp-warr-tier__badge { font-family: var(--bp-font-heading, inherit); position: absolute; top: -10px; left: 24px; background: #cb317a; color: #ffffff; font-size: var(--bp-tier-badge-size, 10px); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 800; padding: 5px 10px; border-radius: 2px; }
+.bp-warr-tier__name { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: var(--bp-tier-name-size, 16px) !important; min-height: 2.4em; margin: 0 0 6px; color: #111111; }
+.bp-warr-tier__sub { font-family: var(--bp-font-heading, inherit); font-size: var(--bp-tier-tagline-size, 11px); color: #777777; margin-bottom: 22px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; min-height: 2.6em; }
 .bp-warr-tier hr { border: none; border-top: 1px solid #ececec; margin: 14px 0; }
 .bp-warr-cov-row { display: flex; align-items: baseline; justify-content: space-between; padding: 6px 0; gap: 8px; }
-.bp-warr-cov-row__yrs { font-family: var(--bp-font-heading, inherit); font-size: 1.6rem; font-weight: 800; color: #111111; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
-.bp-warr-cov-row__yrs small { font-size: 0.75rem; color: #777777; margin-left: 3px; font-family: var(--bp-font-heading, inherit); font-weight: 600; }
-.bp-warr-cov-row__lbl { font-size: 1rem; font-weight: 600; color: #111111; }
-.bp-warr-footnote { text-align: center; margin-top: 40px; font-size: 0.92rem; color: #777777; }
-.bp-warr-footnote p { margin: 0; }
+.bp-warr-cov-row__yrs { font-family: var(--bp-font-heading, inherit); font-size: var(--bp-row-year-size, 26px); font-weight: 800; color: #111111; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+.bp-warr-cov-row__yrs small { font-size: 0.5em; color: #777777; margin-left: 3px; font-weight: 600; }
+.bp-warr-cov-row__lbl { font-size: var(--bp-row-label-size, 16px); font-weight: 600; color: #111111; }
+.bp-warr-footnote { text-align: center; margin-top: 40px; font-size: var(--bp-footnote-size, 15px); color: #777777; }
 {% endstylesheet %}
 
 {% schema %}
@@ -94,10 +100,21 @@
   "tag": "section",
   "class": "section-warranty-tiers",
   "settings": [
+    { "type": "header", "content": "Content" },
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Coverage by Model" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Different builds. Different warranties." },
-    { "type": "richtext", "id": "subheading", "label": "Subheading", "default": "<p>Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page.</p>" },
-    { "type": "richtext", "id": "footnote", "label": "Footnote", "default": "<p>Coverage applies to the original purchaser, residential applications, and products under normal &amp; proper care. Commercial use coverage available — contact us for terms.</p>" }
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page." },
+    { "type": "textarea", "id": "footnote", "label": "Footnote", "default": "Coverage applies to the original purchaser, residential applications, and products under normal & proper care. Commercial use coverage available — contact us for terms." },
+    { "type": "header", "content": "Typography sizes (px)" },
+    { "type": "range", "id": "eyebrow_size", "label": "Eyebrow", "min": 8, "max": 24, "step": 1, "default": 13, "unit": "px" },
+    { "type": "range", "id": "h2_size", "label": "Section heading (H2)", "min": 20, "max": 64, "step": 1, "default": 36, "unit": "px" },
+    { "type": "range", "id": "subheading_size", "label": "Subheading paragraph", "min": 12, "max": 26, "step": 1, "default": 17, "unit": "px" },
+    { "type": "range", "id": "tier_name_size", "label": "Tier name", "min": 12, "max": 28, "step": 1, "default": 16, "unit": "px" },
+    { "type": "range", "id": "tier_tagline_size", "label": "Tier tagline", "min": 8, "max": 18, "step": 1, "default": 11, "unit": "px" },
+    { "type": "range", "id": "tier_badge_size", "label": "Flagship badge", "min": 8, "max": 16, "step": 1, "default": 10, "unit": "px" },
+    { "type": "range", "id": "row_label_size", "label": "Row label (Structure, Electrical…)", "min": 10, "max": 22, "step": 1, "default": 16, "unit": "px" },
+    { "type": "range", "id": "row_year_size", "label": "Row year number", "min": 16, "max": 48, "step": 1, "default": 26, "unit": "px" },
+    { "type": "range", "id": "footnote_size", "label": "Footnote", "min": 10, "max": 20, "step": 1, "default": 15, "unit": "px" }
   ],
   "blocks": [
     {

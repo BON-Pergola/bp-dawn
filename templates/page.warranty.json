@@ -14,13 +14,13 @@
       "settings": {
         "eyebrow": "Limited Warranty",
         "heading": "Built outdoors. Backed in writing.",
-        "lead": "<p>Every BON Pergola is engineered for decades of use — sturdy aluminum frames, weather-sealed motors, and powder-coated finishes tested against sun, storm, and time. Our limited warranty puts that promise in print.</p>",
+        "lead": "Every BON Pergola is engineered for decades of use — sturdy aluminum frames, weather-sealed motors, and powder-coated finishes tested against sun, storm, and time. Our limited warranty puts that promise in print.",
         "primary_label": "File a Warranty Claim",
         "primary_url": "#claim",
         "secondary_label": "View Coverage",
         "secondary_url": "#coverage",
         "card_title": "Coverage at a Glance",
-        "card_sub": "<p>Original purchaser. Residential use. Effective with your invoice date.</p>"
+        "card_sub": "Original purchaser. Residential use. Effective with your invoice date."
       },
       "blocks": {
         "stat-1": {
@@ -68,8 +68,8 @@
       "settings": {
         "eyebrow": "Coverage by Model",
         "heading": "Different builds. Different warranties.",
-        "subheading": "<p>Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page.</p>",
-        "footnote": "<p>Coverage applies to the original purchaser, residential applications, and products under normal & proper care. Commercial use coverage available — contact us for terms.</p>"
+        "subheading": "Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page.",
+        "footnote": "Coverage applies to the original purchaser, residential applications, and products under normal & proper care. Commercial use coverage available — contact us for terms."
       },
       "blocks": {
         "tier-villa": {
@@ -157,7 +157,7 @@
       "settings": {
         "eyebrow": "The Fine Line",
         "heading": "What's covered — and what isn't.",
-        "subheading": "<p>Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details.</p>",
+        "subheading": "Clear, plain-language terms so there's no surprise when you reach out. Read your full warranty document delivered with each unit for the binding details.",
         "covered_title": "Covered",
         "covered_tag": "— Manufacturer Defects",
         "excluded_title": "Not Covered",
@@ -279,7 +279,7 @@
       "settings": {
         "eyebrow": "Filing a Claim",
         "heading": "Four steps. Real people.",
-        "subheading": "<p>If something isn't right, we'll move quickly. Most claims are evaluated within 7 business days.</p>",
+        "subheading": "If something isn't right, we'll move quickly. Most claims are evaluated within 7 business days.",
         "cta_label": "Start a Claim",
         "cta_url": "mailto:hello@bonpergola.com"
       },
@@ -399,7 +399,7 @@
       "type": "warranty-cta",
       "settings": {
         "heading": "Questions before you buy?",
-        "subheading": "<p>Our team can walk you through coverage on any model and provide written warranty terms before purchase.</p>",
+        "subheading": "Our team can walk you through coverage on any model and provide written warranty terms before purchase.",
         "primary_label": "Talk to a Specialist",
         "primary_url": "mailto:hello@bonpergola.com",
         "secondary_label": "Compare Coverage",
