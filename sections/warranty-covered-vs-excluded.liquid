@@ -57,9 +57,9 @@
 .bp-warr-cve { background: #ffffff; padding: 72px 28px; border-top: 1px solid #f0f0f0; }
 .bp-warr-cve .bp-warr-container { max-width: 1200px; margin: 0 auto; }
 .bp-warr-cve .bp-warr-section-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
-.bp-warr-cve .bp-warr-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #8a6a36; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #b08a4a; border-bottom: 1px solid #b08a4a; }
-.bp-warr-cve .bp-warr-h2 { font-family: inherit; font-weight: 600; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #111111; }
-.bp-warr-cve .bp-warr-h3 { font-family: inherit; font-weight: 600; font-size: 1.3rem; margin: 0; color: #111111; }
+.bp-warr-cve .bp-warr-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 600; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
+.bp-warr-cve .bp-warr-h2 { font-family: inherit; font-weight: 800; text-transform: uppercase; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 0.75rem; color: #111111; }
+.bp-warr-cve .bp-warr-h3 { font-family: inherit; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 1rem; margin: 0; color: #111111; }
 .bp-warr-cve .bp-warr-section-head p { font-size: 1.05rem; color: #4a4a48; margin: 0; }
 .bp-warr-cve__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 @media (max-width: 800px) { .bp-warr-cve__grid { grid-template-columns: 1fr; gap: 40px; } }
@@ -68,9 +68,9 @@
 .bp-warr-list { list-style: none; padding: 0; margin: 0; }
 .bp-warr-list li { padding: 14px 0 14px 36px; border-bottom: 1px solid #ececec; position: relative; color: #4a4a48; }
 .bp-warr-list li::before { position: absolute; left: 0; top: 14px; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
-.bp-warr-list--check li::before { content: "✓"; background: #f4f4f4; color: #8a6a36; }
-.bp-warr-list--x li::before { content: "✕"; background: #f7f0eb; color: #a04a2a; }
-.bp-warr-fineprint { background: #fafafa; border: 1px solid #ececec; border-left: 3px solid #b08a4a; padding: 28px 32px; border-radius: 2px; font-size: 0.92rem; color: #4a4a48; margin-top: 48px; }
+.bp-warr-list--check li::before { content: "✓"; background: #fdf2f7; color: #a32661; }
+.bp-warr-list--x li::before { content: "✕"; background: #f5f5f5; color: #777777; }
+.bp-warr-fineprint { background: #fafafa; border: 1px solid #ececec; border-left: 3px solid #cb317a; padding: 28px 32px; border-radius: 2px; font-size: 0.92rem; color: #4a4a48; margin-top: 48px; }
 .bp-warr-fineprint strong { color: #111111; }
 {% endstylesheet %}
 
@@ -113,10 +113,11 @@
       "blocks": [
         { "type": "covered", "settings": { "text": "Structural defects in frame, posts, and beams" } },
         { "type": "covered", "settings": { "text": "Defective motors, drives, and control units" } },
-        { "type": "covered", "settings": { "text": "Wiring, lighting, and electrical components installed by BON Pergola" } },
-        { "type": "covered", "settings": { "text": "Premature corrosion or finish failure on aluminum components" } },
+        { "type": "covered", "settings": { "text": "Electrical components" } },
+        { "type": "covered", "settings": { "text": "Powder coating quality" } },
         { "type": "covered", "settings": { "text": "Defective fasteners, brackets, and hardware shipped with the kit" } },
-        { "type": "covered", "settings": { "text": "Manufacturing flaws in the retractable canopy mechanism" } },
+        { "type": "covered", "settings": { "text": "Manufacturing flaws in the motorized louver mechanism" } },
+        { "type": "covered", "settings": { "text": "Manufacturing flaws in the retractable louver mechanism" } },
         { "type": "excluded", "settings": { "text": "Normal wear and tear over time" } },
         { "type": "excluded", "settings": { "text": "Damage from misuse, abuse, or vandalism" } },
         { "type": "excluded", "settings": { "text": "Unauthorized modifications, including non-BON parts or accessories" } },
