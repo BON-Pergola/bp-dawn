@@ -56,7 +56,7 @@
       }
     },
     "configurator_gcQtcE": {
-      "type": "configurator",
+      "type": "configurator-new",
       "name": "Configurator",
       "settings": {
         "width": "1250",
