@@ -1,0 +1,51 @@
+<style>
+    @media (min-width:1199px) {
+     iframe {
+    width: {{ section.settings.width }};
+    height: {{ section.settings.height }};
+    margin: 0 auto;
+    display:block;
+}
+}
+ @media (max-width:1198px) {
+     iframe {
+    width: 100%;
+    height: 1200px;
+    margin: 0 auto;
+    display:block;
+}
+}
+</style>   
+<div>
+ <iframe id="configurator-iframe" name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0" style="border:0px none #ffffff;"  ></iframe>
+</div>
+{% schema %}
+    {
+        "name": "Configurator",
+        "settings": [
+            {
+                "type": "text",
+                "id": "width",
+                "label": "width",
+                "placeholder": "600px"
+            },
+            {
+                "type": "text",
+                "id": "height",
+                "label": "height",
+                "placeholder": "400px"
+            },            
+            {
+                "type": "text",
+                "id": "link",
+                "label": "link",
+                "default": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
+            }
+        ],
+        "presets": [
+            {
+                "name": "Configurator"
+            }
+        ]
+    }
+{% endschema %}
