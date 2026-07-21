@@ -21,19 +21,66 @@
 </div>
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    
-    window.addEventListener('message', function(event) {
-      const data = event.data;
+	document.addEventListener('DOMContentLoaded', function() {
 
-      if (data && Object.keys(data).length > 0) {
-        console.log('Data:', data); 
-      } else {
-        console.log('The message arrived, but it is empty or has no data.');
-      }
-    });
+		window.addEventListener('message', function(event) {
+			const data = event.data;
 
-  });
+			if (data && data.type === 'ADD_TO_CART' && Array.isArray(data.items) && data.items.length > 0) {
+				const cart = document.querySelector('cart-notification') || document.querySelector('cart-drawer');
+
+				const requestBody = { items: data.items };
+
+				if (cart) {
+					requestBody.sections = cart.getSectionsToRender().map((section) => section.id);
+					requestBody.sections_url = window.location.pathname;
+				}
+
+				fetch(window.Shopify.routes.root + 'cart/add.js', {
+					method: 'POST',
+					headers: {
+						'Content-Type': 'application/json'
+					},
+					body: JSON.stringify(requestBody)
+				})
+					.then(response => {
+						if (!response.ok) throw new Error('Server error');
+						return response.json();
+					})
+					.then(result => {
+						console.log('Successfully added to cart:', result);
+						if (!cart || !result.sections) return;
+
+						cart.querySelector('.drawer__inner')?.classList.remove('is-empty');
+
+						cart.getSectionsToRender().forEach(function(section) {
+							const sectionElement = section.selector
+								? document.querySelector(section.selector)
+								: document.getElementById(section.id);
+							if (!sectionElement || !result.sections[section.id]) return;
+							const parsed = new DOMParser().parseFromString(result.sections[section.id], 'text/html');
+							const source = section.selector
+								? parsed.querySelector(section.selector)
+								: parsed.querySelector('.shopify-section');
+							if (source) sectionElement.innerHTML = source.innerHTML;
+						});
+
+						if (cart.classList.contains('is-empty')) cart.classList.remove('is-empty');
+
+						cart.querySelector('#CartDrawer-Overlay')?.addEventListener('click', function() { cart.close(); });
+
+						void cart.querySelector('.drawer__inner')?.offsetHeight;
+
+						cart.open();
+					})
+					.catch(error => {
+						console.error('Error:', error);
+					});
+
+			}
+		});
+
+	});
 </script>
 
 {% schema %}
