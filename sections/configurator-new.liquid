@@ -19,6 +19,23 @@
 <div>
  <iframe id="configurator-iframe" name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0" style="border:0px none #ffffff;"  ></iframe>
 </div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    
+    window.addEventListener('message', function(event) {
+      const data = event.data;
+
+      if (data && Object.keys(data).length > 0) {
+        console.log('Data:', data); 
+      } else {
+        console.log('The message arrived, but it is empty or has no data.');
+      }
+    });
+
+  });
+</script>
+
 {% schema %}
     {
         "name": "Configurator",
