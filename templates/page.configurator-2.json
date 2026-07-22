@@ -1,0 +1,127 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_wU7KAC": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "img {max-width: 100%;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "ul {list-style-position: outside;}",
+        "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
+      ],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "1778280290ed110d24": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "1778270665c9f547f6": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "177827317395534af9": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_2de325d_EKj4GK": {
+          "type": "ai_gen_block_2de325d",
+          "settings": {
+            "question_1": "What is your return policy?",
+            "answer_1": "<p>We offer a 30-day return policy on all products. Items must be in original condition with tags attached.</p>",
+            "question_2": "How long does shipping take?",
+            "answer_2": "<p>Standard shipping takes 5-7 business days. Express shipping is available for 2-3 business days.</p>",
+            "question_3": "Do you ship internationally?",
+            "answer_3": "<p>Yes, we ship to most countries worldwide. Shipping costs and delivery times vary by location.</p>",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": "",
+            "desktop_width_percent": 70,
+            "item_padding": 20,
+            "question_font_size": 16,
+            "answer_font_size": 14,
+            "question_color": "#121212",
+            "question_hover_color": "#666666",
+            "answer_color": "#666666",
+            "icon_color": "#121212",
+            "divider_color": "#e0e0e0"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_2de325d_EKj4GK"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "1778276621a57b5a33": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "1778279429a990a112": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "custom_liquid_3L9Tb7": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_YjaxV6": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_wU7KAC",
+    "main",
+    "1778280290ed110d24",
+    "1778270665c9f547f6",
+    "177827317395534af9",
+    "1778276621a57b5a33",
+    "1778279429a990a112",
+    "custom_liquid_3L9Tb7",
+    "custom_liquid_YjaxV6"
+  ]
+}
