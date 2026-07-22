@@ -9,21 +9,9 @@
  */
 {
   "sections": {
-    "custom_liquid_wU7KAC": {
-      "type": "custom-liquid",
-      "disabled": true,
-      "custom_css": [
-        "img {max-width: 100%;}"
-      ],
-      "settings": {
-        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "main": {
       "type": "main-page",
+      "disabled": true,
       "custom_css": [
         "ul {list-style-position: outside;}",
         "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
@@ -33,95 +21,53 @@
         "padding_bottom": 28
       }
     },
-    "1778280290ed110d24": {
-      "type": "_blocks",
-      "settings": {}
-    },
-    "1778270665c9f547f6": {
-      "type": "_blocks",
-      "settings": {}
-    },
-    "177827317395534af9": {
-      "type": "_blocks",
+    "rich_text_PHVi8J": {
+      "type": "rich-text",
       "blocks": {
-        "ai_gen_block_2de325d_EKj4GK": {
-          "type": "ai_gen_block_2de325d",
+        "heading_NBxUHw": {
+          "type": "heading",
           "settings": {
-            "question_1": "What is your return policy?",
-            "answer_1": "<p>We offer a 30-day return policy on all products. Items must be in original condition with tags attached.</p>",
-            "question_2": "How long does shipping take?",
-            "answer_2": "<p>Standard shipping takes 5-7 business days. Express shipping is available for 2-3 business days.</p>",
-            "question_3": "Do you ship internationally?",
-            "answer_3": "<p>Yes, we ship to most countries worldwide. Shipping costs and delivery times vary by location.</p>",
-            "question_4": "",
-            "answer_4": "",
-            "question_5": "",
-            "answer_5": "",
-            "question_6": "",
-            "answer_6": "",
-            "question_7": "",
-            "answer_7": "",
-            "question_8": "",
-            "answer_8": "",
-            "question_9": "",
-            "answer_9": "",
-            "question_10": "",
-            "answer_10": "",
-            "desktop_width_percent": 70,
-            "item_padding": 20,
-            "question_font_size": 16,
-            "answer_font_size": 14,
-            "question_color": "#121212",
-            "question_hover_color": "#666666",
-            "answer_color": "#666666",
-            "icon_color": "#121212",
-            "divider_color": "#e0e0e0"
-          },
-          "blocks": {}
+            "heading": "Configure Your Custom Pergola",
+            "heading_size": "h1"
+          }
+        },
+        "text_UtefaN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (either Villa Pergola 2.0 or Weatherproof), as the options are different for each model.</li><li>Villa Pergola 2.0 has <strong>a maximum size of 13 feet x 19 feet per bay </strong>before additional support posts are added.</li><li>Weatherproof Pergola has <strong>a maximum size of 15 feet x 20 feet per bay </strong>before additional support posts are added. </li><li>The <strong>louver direction</strong> that is on the left top corner of the 3D Rendering will matter on where we will need extra center post.</li><li>Be sure to <strong>double-check all the options you select</strong> so we can give you the most accurate information in your quote.</li><li><strong>AR function </strong>will only work on the mobile device.</li></ol>"
+          }
         }
       },
       "block_order": [
-        "ai_gen_block_2de325d_EKj4GK"
+        "heading_NBxUHw",
+        "text_UtefaN"
       ],
-      "disabled": true,
-      "settings": {}
-    },
-    "1778276621a57b5a33": {
-      "type": "_blocks",
-      "settings": {}
-    },
-    "1778279429a990a112": {
-      "type": "_blocks",
-      "settings": {}
-    },
-    "custom_liquid_3L9Tb7": {
-      "type": "custom-liquid",
+      "custom_css": [
+        ".rich-text__blocks {max-width: 100%;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "desktop_content_position": "left",
+        "content_alignment": "left",
         "color_scheme": "",
+        "full_width": false,
         "padding_top": 40,
         "padding_bottom": 52
       }
     },
-    "custom_liquid_YjaxV6": {
-      "type": "custom-liquid",
+    "configurator_gcQtcE": {
+      "type": "configurator-new",
+      "name": "Configurator",
       "settings": {
-        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
+        "width": "1250",
+        "height": "800",
+        "link": "https://sfo3.digitaloceanspaces.com/marevo-vision-pt/Bon-Pergola/0-27/index.html"
       }
     }
   },
   "order": [
-    "custom_liquid_wU7KAC",
     "main",
-    "1778280290ed110d24",
-    "1778270665c9f547f6",
-    "177827317395534af9",
-    "1778276621a57b5a33",
-    "1778279429a990a112",
-    "custom_liquid_3L9Tb7",
-    "custom_liquid_YjaxV6"
+    "rich_text_PHVi8J",
+    "configurator_gcQtcE"
   ]
 }
