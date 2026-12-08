@@ -130,7 +130,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> nel carrello",
         "note": "Visualizza regole sulla quantità",
         "min_of": "Min {{ quantity }}",
-        "max_of": "Max {{ quantity }}"
+        "max_of": "Max {{ quantity }}",
+        "in_cart_aria_label": "Quantità ({{ quantity }} nel carrello)"
       },
       "price": {
         "from_price_html": "Da {{ price }}",
@@ -152,7 +153,11 @@
         "pick_up_available_at_html": "Ritiro disponibile presso la sede <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Ritiro attualmente non disponibile presso la sede <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Impossibile caricare la disponibilità di ritiro",
-        "refresh": "Aggiorna"
+        "refresh": "Aggiorna",
+        "in_stock_at_html": "Disponibile presso <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Disponibile in negozio",
+        "in_store_only": "Acquista di persona in questo negozio. Qui il ritiro non è disponibile.",
+        "also_sold_in_store": "In vendita anche in negozio: puoi acquistarlo qui di persona"
       },
       "media": {
         "open_media": "Apri contenuti multimediali {{ index }} in finestra modale",
@@ -164,6 +169,7 @@
         "load_video": "Riproduci video {{ index }} in visualizzazione galleria",
         "image_available": "L'immagine {{ index }} è ora disponibile in visualizzazione galleria"
       },
+      "nested_label": "{{ title }} per {{ parent_title }}",
       "view_full_details": "Visualizza dettagli completi",
       "shipping_policy_html": "<a href=\"{{ link }}\">Spese di spedizione</a> calcolate al check-out.",
       "choose_options": "Scegli opzioni",
@@ -181,8 +187,8 @@
         "title": "Prezzi basati sui volumi",
         "note": "Prezzi basati sui volumi disponibili",
         "minimum": "Più di {{ quantity }}",
-        "price_at_each": "a {{ price }}/ciascuno",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "a {{ price }}/ciascuno"
       },
       "product_variants": "Varianti di prodotto",
       "taxes_included": "Imposte incluse.",
@@ -299,6 +305,8 @@
       "note": "Istruzioni speciali per l'ordine",
       "checkout": "Check-out",
       "empty": "Il tuo carrello è vuoto",
+      "product_disclosure": "Informativa sul prodotto",
+      "product_disclosures": "Informative sul prodotto",
       "cart_error": "Si è verificato un errore durante l'aggiornamento del carrello. Riprova più tardi.",
       "cart_quantity_error_html": "Puoi aggiungere soltanto {{ quantity }} di questo articolo al tuo carrello.",
       "headings": {
@@ -372,7 +380,7 @@
       "each": "{{ money }}/ciascuno",
       "product": "Prodotto",
       "variant": "Variante",
-      "variant_total": "Totale varianti",
+      "variant_total": "Totale variante",
       "items_added": {
         "one": "{{ quantity }} articolo aggiunto",
         "other": "{{ quantity }} articoli aggiunti",
@@ -410,7 +418,6 @@
       "view_addresses": "Visualizza indirizzi",
       "return": "Ritorna ai dettagli dell'account"
     },
-    "account_fallback": "Account",
     "activate_account": {
       "title": "Attiva l'account",
       "subtext": "Crea una password per attivare il tuo account.",
@@ -478,7 +485,7 @@
       "track_shipment": "Monitora la spedizione",
       "tracking_url": "Link di monitoraggio",
       "tracking_company": "Corriere",
-      "tracking_number": "Numero di tracking",
+      "tracking_number": "Numero di tracciamento",
       "subtotal": "Subtotale",
       "total_duties": "Dazi",
       "total_refunded": "Rimborsato"

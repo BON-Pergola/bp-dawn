@@ -138,7 +138,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> în coș",
         "note": "Vezi regulile legate de cantitate",
         "min_of": "Minimum {{ quantity }}",
-        "max_of": "Maximum {{ quantity }}"
+        "max_of": "Maximum {{ quantity }}",
+        "in_cart_aria_label": "Cantitate ({{ quantity }} în coș)"
       },
       "price": {
         "from_price_html": "Începând cu {{ price }}",
@@ -153,7 +154,11 @@
         "pick_up_available_at_html": "Ridicare disponibilă la <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Ridicare indisponibilă momentan la <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Nu am putut încărca disponibilitatea pentru ridicare",
-        "refresh": "Reîmprospătați"
+        "refresh": "Reîmprospătați",
+        "in_stock_at_html": "În stoc la <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "În stoc în magazin",
+        "in_store_only": "Cumpărați direct în acest magazin. Ridicarea nu este disponibilă aici.",
+        "also_sold_in_store": "Disponibil și în magazin — puteți cumpăra acest produs la fața locului"
       },
       "media": {
         "open_media": "Deschide conținutul media {{ index }} într-o fereastră modală",
@@ -165,6 +170,7 @@
         "load_video": "Redă videoclipul {{ index }} în vizualizarea galeriei",
         "image_available": "Imaginea {{ index }} este disponibilă acum în vizualizarea galeriei"
       },
+      "nested_label": "{{ title }} pentru {{ parent_title }}",
       "view_full_details": "Vedeți detaliile complete",
       "shipping_policy_html": "<a href=\"{{ link }}\">Taxele de expediere</a> sunt calculate la finalizarea comenzii.",
       "choose_options": "Alege opțiunile",
@@ -182,8 +188,8 @@
         "title": "Stabilire preț per volum",
         "note": "Stabilirea prețului per volum este disponibilă",
         "minimum": "Peste {{ quantity }}",
-        "price_at_each": "la {{ price }}/buc.",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "la {{ price }}/buc."
       },
       "taxes_included": "Taxe incluse.",
       "duties_included": "Taxe vamale incluse.",
@@ -299,6 +305,8 @@
       "note": "Instrucțiuni speciale legate de comandă",
       "checkout": "Finalizați comanda",
       "empty": "Coșul dvs. este gol",
+      "product_disclosure": "Mențiune referitoare la produs",
+      "product_disclosures": "Mențiuni referitoare la produs",
       "cart_error": "A apărut o eroare în timpul actualizării coșului. Încercați din nou.",
       "cart_quantity_error_html": "Cantitatea maximă pe care o poți adăuga în coș din acest articol: {{ quantity }}.",
       "update": "Actualizați",
@@ -410,7 +418,6 @@
       "view_addresses": "Afișați adresele",
       "return": "Înapoi la detaliile contului"
     },
-    "account_fallback": "Cont",
     "log_in": "Conectați-vă",
     "log_out": "Deconectați-vă",
     "activate_account": {

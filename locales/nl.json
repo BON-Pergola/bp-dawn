@@ -129,7 +129,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> in winkelwagen",
         "note": "Hoeveelheidsregels bekijken",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Max. {{ quantity }}"
+        "max_of": "Max. {{ quantity }}",
+        "in_cart_aria_label": "Aantal ({{ quantity }} in winkelwagen)"
       },
       "price": {
         "from_price_html": "Vanaf {{ price }}",
@@ -151,7 +152,11 @@
         "pick_up_available_at_html": "Afhaling is beschikbaar bij <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Afhaling is momenteel niet beschikbaar bij <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Kan beschikbaarheid voor afhalen niet laden",
-        "refresh": "Vernieuwen"
+        "refresh": "Vernieuwen",
+        "in_stock_at_html": "Op voorraad bij <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Op voorraad in de winkel",
+        "in_store_only": "Je kunt dit in deze winkel kopen. Afhalen is hier niet mogelijk.",
+        "also_sold_in_store": "Ook verkrijgbaar in de winkel: je kunt dit hier ter plekke kopen"
       },
       "media": {
         "open_media": "Media {{ index }} openen in modaal",
@@ -163,6 +168,7 @@
         "load_video": "Video {{ index }} afspelen in gallery-weergave",
         "image_available": "Afbeelding {{ index }} is nu beschikbaar in gallery-weergave"
       },
+      "nested_label": "{{ title }} voor {{ parent_title }}",
       "view_full_details": "Alle details bekijken",
       "shipping_policy_html": "<a href=\"{{ link }}\">Verzendkosten</a> worden berekend bij de checkout.",
       "choose_options": "Opties kiezen",
@@ -180,8 +186,8 @@
         "title": "Volumeprijsstelling",
         "note": "Volumeprijsstelling beschikbaar",
         "minimum": "Meer dan {{ quantity }}",
-        "price_at_each": "{{ price }}/st.",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "{{ price }}/st."
       },
       "product_variants": "Productvarianten",
       "taxes_included": "Belastingen inbegrepen.",
@@ -289,6 +295,8 @@
       "note": "Speciale instructies voor bestelling",
       "checkout": "Afrekenen",
       "empty": "Je winkelwagen is leeg",
+      "product_disclosure": "Productvermelding",
+      "product_disclosures": "Productvermeldingen",
       "cart_error": "Er is een fout opgetreden bij het bijwerken van je winkelwagen. Probeer het opnieuw.",
       "cart_quantity_error_html": "Je kunt maar {{ quantity }} van dit artikel toevoegen aan je winkelwagen.",
       "headings": {
@@ -398,7 +406,6 @@
       "view_addresses": "Adressen bekijken",
       "return": "Terug naar Accountgegevens"
     },
-    "account_fallback": "Account",
     "activate_account": {
       "title": "Account activeren",
       "subtext": "Maak je wachtwoord aan om je account te activeren.",

@@ -138,7 +138,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> w koszyku",
         "note": "Wyświetl reguły ilości",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Maks. {{ quantity }}"
+        "max_of": "Maks. {{ quantity }}",
+        "in_cart_aria_label": "Ilość ({{ quantity }} w koszyku)"
       },
       "price": {
         "from_price_html": "Od {{ price }}",
@@ -153,7 +154,11 @@
         "pick_up_available_at_html": "Odbiór możliwy w <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Odbiór w <span class=\"color-foreground\">{{ location_name }}</span> jest obecnie niemożliwy",
         "unavailable": "Nie można załadować gotowości do odbioru",
-        "refresh": "Odśwież"
+        "refresh": "Odśwież",
+        "in_stock_at_html": "Na stanie w lokalizacji <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Dostępne w sklepie",
+        "in_store_only": "Kup na miejscu w tym sklepie. Odbiór nie jest tutaj dostępny.",
+        "also_sold_in_store": "Dostępne także w sklepie — możesz kupić na miejscu"
       },
       "media": {
         "open_media": "Otwórz multimedia {{ index }} w oknie modalnym",
@@ -165,6 +170,7 @@
         "load_video": "Odtwórz film {{ index }} w widoku galerii",
         "image_available": "Obraz {{ index }} jest teraz dostępny w widoku galerii"
       },
+      "nested_label": "{{ title }} za {{ parent_title }}",
       "view_full_details": "Pokaż kompletne dane",
       "shipping_policy_html": "<a href=\"{{ link }}\">Koszt wysyłki</a> obliczony przy realizacji zakupu.",
       "choose_options": "Wybierz opcje",
@@ -182,8 +188,8 @@
         "title": "Ceny zależne od wolumenu",
         "note": "Ceny zależne od wolumenu są dostępne",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "{{ price }}/szt.",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "{{ price }}/szt."
       },
       "product_variants": "Warianty produktów",
       "taxes_included": "Z wliczonymi podatkami.",
@@ -309,6 +315,8 @@
       "note": "Specjalne instrukcje do zamówienia",
       "checkout": "Realizuj zakup",
       "empty": "Twój koszyk jest pusty",
+      "product_disclosure": "Dodatkowa informacja o produkcie",
+      "product_disclosures": "Dodatkowe informacje o produkcie",
       "cart_error": "Wystąpił błąd podczas aktualizowania Twojego koszyka. Spróbuj ponownie.",
       "cart_quantity_error_html": "Możesz dodać do koszyka tylko {{ quantity }} sztuk(i) tej pozycji.",
       "update": "Aktualizuj",
@@ -422,7 +430,6 @@
       "view_addresses": "Wyświetl adresy",
       "return": "Wróć do szczegółów konta"
     },
-    "account_fallback": "Konto",
     "log_in": "Zaloguj się",
     "log_out": "Wyloguj",
     "activate_account": {

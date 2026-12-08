@@ -129,13 +129,14 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> im Warenkorb",
         "note": "Mengenregeln anzeigen",
         "min_of": "Mindestens {{ quantity }}",
-        "max_of": "Höchstens {{ quantity }}"
+        "max_of": "Höchstens {{ quantity }}",
+        "in_cart_aria_label": "Menge ({{ quantity }} im Warenkorb)"
       },
       "price": {
         "from_price_html": "Von {{ price }}",
         "regular_price": "Normaler Preis",
         "sale_price": "Verkaufspreis",
-        "unit_price": "Stückpreis"
+        "unit_price": "Grundpreis"
       },
       "share": "Dieses Produkt teilen",
       "sold_out": "Ausverkauft",
@@ -151,7 +152,11 @@
         "pick_up_available_at_html": "Abholung bei <span class=\"color-foreground\">{{ location_name }}</span> verfügbar",
         "pick_up_unavailable_at_html": "Abholung bei <span class=\"color-foreground\">{{ location_name }}</span> derzeit nicht verfügbar",
         "unavailable": "Verfügbarkeit für Abholungen konnte nicht geladen werden",
-        "refresh": "Aktualisieren"
+        "refresh": "Aktualisieren",
+        "in_stock_at_html": "Vorrätig in <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Im Shop auf Lager",
+        "in_store_only": "In diesem Shop vor Ort erhältlich. Eine Abholung wird hier nicht angeboten.",
+        "also_sold_in_store": "Auch im Shop erhältlich – du kannst den Artikel hier vor Ort kaufen"
       },
       "media": {
         "open_media": "Medien {{ index }} in Modal öffnen",
@@ -163,6 +168,7 @@
         "load_video": "Video {{ index }} in Galerieansicht abspielen",
         "image_available": "Bild {{ index }} ist nun in der Galerieansicht verfügbar"
       },
+      "nested_label": "{{ title }} für {{ parent_title }}",
       "view_full_details": "Vollständige Details anzeigen",
       "shipping_policy_html": "<a href=\"{{ link }}\">Versand</a> wird beim Checkout berechnet",
       "choose_options": "Optionen auswählen",
@@ -180,8 +186,8 @@
         "title": "Volumenabhängige Preisgestaltung",
         "note": "Volumenabhängige Preisgestaltung verfügbar",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "bei {{ price }}/Stück",
-        "price_range": "{{ minimum }}–{{ maximum }}"
+        "price_range": "{{ minimum }}–{{ maximum }}",
+        "price_at_each_html": "bei {{ price }}/Stück"
       },
       "product_variants": "Produktvarianten",
       "taxes_included": "Inkl. Steuern.",
@@ -289,6 +295,8 @@
       "note": "Spezielle Bestellanweisungen",
       "checkout": "Auschecken",
       "empty": "Dein Warenkorb ist leer",
+      "product_disclosure": "Produktoffenlegung",
+      "product_disclosures": "Produktoffenlegungen",
       "cart_error": "Beim Aktualisieren deines Warenkorbs ist ein Fehler aufgetreten. Bitte versuche es erneut.",
       "cart_quantity_error_html": "Du kannst deinem Warenkorb nur {{ quantity }} Stück dieses Artikels hinzufügen.",
       "headings": {
@@ -398,7 +406,6 @@
       "view_addresses": "Adressen anzeigen",
       "return": "Zurück zu Kontodetails"
     },
-    "account_fallback": "Konto",
     "activate_account": {
       "title": "Konto aktivieren",
       "subtext": "Erstelle ein Passwort, um dein Konto zu aktiveren.",
@@ -504,12 +511,12 @@
   },
   "gift_cards": {
     "issued": {
-      "title": "Hier ist dein {{ value }}-Geschenkgutschein für {{ shop }}!",
-      "subtext": "Dein Geschenkgutschein",
+      "title": "Hier ist dein {{ value }}-Gutschein für {{ shop }}!",
+      "subtext": "Dein Gutschein",
       "gift_card_code": "Gutscheincode",
       "shop_link": "Onlineshop besuchen",
       "add_to_apple_wallet": "Zu Apple Wallet hinzufügen",
-      "qr_image_alt": "QR-Code – Scannen, um Geschenkgutschein einzulösen",
+      "qr_image_alt": "QR-Code – Scannen, um Gutschein einzulösen",
       "copy_code": "Geschenkgutscheincode kopieren",
       "expired": "Abgelaufen",
       "copy_code_success": "Code erfolgreich kopiert",
@@ -530,8 +537,8 @@
       "email_label_optional_for_no_js_behavior": "E-Mail-Adresse des Empfängers (optional)",
       "send_on": "JJJJ-MM-TT",
       "send_on_label": "Senden am (optional)",
-      "expanded": "Formular für den Empfänger des Geschenkgutscheins erweitert",
-      "collapsed": "Formular für den Empfänger des Geschenkgutscheins minimiert"
+      "expanded": "Formular für den Empfänger des Gutscheins erweitert",
+      "collapsed": "Formular für den Empfänger des Gutscheins minimiert"
     }
   },
   "pagefly": {

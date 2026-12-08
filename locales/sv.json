@@ -129,7 +129,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> i varukorg",
         "note": "Visa kvantitetsregler",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Max. {{ quantity }}"
+        "max_of": "Max. {{ quantity }}",
+        "in_cart_aria_label": "Kvantitet ({{ quantity }} i varukorg)"
       },
       "price": {
         "from_price_html": "Från {{ price }}",
@@ -151,7 +152,11 @@
         "pick_up_available_at_html": "Hämtning tillgänglig på <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Det går för närvarande inte att få hämtning på <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Det gick inte att ladda hämtningstillgänglighet",
-        "refresh": "Uppdatera"
+        "refresh": "Uppdatera",
+        "in_stock_at_html": "I lager på <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Finns i lager i butiken",
+        "in_store_only": "Köp på plats i den här butiken. Hämtning erbjuds inte här.",
+        "also_sold_in_store": "Säljs även i butik – du kan köpa varan här på plats"
       },
       "media": {
         "open_media": "Öppna mediet {{ index }} i modalfönster",
@@ -163,6 +168,7 @@
         "load_video": "Spela videon {{ index }} i gallerivisning",
         "image_available": "Bilden {{ index }} är nu tillgänglig i gallerivisning"
       },
+      "nested_label": "{{ title }} för {{ parent_title }}",
       "view_full_details": "Visa alla uppgifter",
       "shipping_policy_html": "<a href=\"{{ link }}\">Frakt</a> beräknas i kassan.",
       "choose_options": "Välj alternativ",
@@ -180,8 +186,8 @@
         "title": "Volymprissättning",
         "note": "Volymprissättning är tillgängligt",
         "minimum": "Fler än {{ quantity }}",
-        "price_at_each": "för {{ price }}/styck",
-        "price_range": "{{ minimum }}–{{ maximum }}"
+        "price_range": "{{ minimum }}–{{ maximum }}",
+        "price_at_each_html": "för {{ price }}/st"
       },
       "product_variants": "Produktvarianter",
       "taxes_included": "Skatter ingår.",
@@ -289,6 +295,8 @@
       "note": "Beställ särskilda instruktioner",
       "checkout": "Gå till kassan",
       "empty": "Din varukorg är tom",
+      "product_disclosure": "Produktupplysning",
+      "product_disclosures": "Produktupplysningar",
       "cart_error": "Ett fel uppstod när du uppdaterade din varukorg. Försök igen.",
       "cart_quantity_error_html": "Du kan endast lägga till {{ quantity }} av denna artikel i din varukorg.",
       "headings": {
@@ -398,7 +406,6 @@
       "view_addresses": "Visa adresser",
       "return": "Återgå till kontouppgifter"
     },
-    "account_fallback": "Konto",
     "activate_account": {
       "title": "Aktivera konto",
       "subtext": "Skapa ditt lösenord för att aktivera ditt konto.",

@@ -130,7 +130,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> στο καλάθι",
         "note": "Προβολή κανόνων ποσότητας",
         "min_of": "Ελάχ. {{ quantity }}",
-        "max_of": "Μέγ. {{ quantity }}"
+        "max_of": "Μέγ. {{ quantity }}",
+        "in_cart_aria_label": "Ποσότητα ({{ quantity }} στο καλάθι)"
       },
       "price": {
         "from_price_html": "Από {{ price }}",
@@ -152,7 +153,11 @@
         "pick_up_available_at_html": "Υπάρχει δυνατότητα παραλαβής από <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Δεν υπάρχει δυνατότητα παραλαβής από <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Δεν ήταν δυνατή η φόρτωση της διαθεσιμότητας παραλαβής",
-        "refresh": "Ανανέωση"
+        "refresh": "Ανανέωση",
+        "in_stock_at_html": "Σε απόθεμα στο <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Σε απόθεμα στο κατάστημα",
+        "in_store_only": "Αγοράστε το επιτόπου σε αυτό το κατάστημα. Δεν προσφέρεται παραλαβή από εδώ.",
+        "also_sold_in_store": "Πωλείται και στο κατάστημα, όπου μπορείτε να το αγοράσετε επιτόπου"
       },
       "media": {
         "open_media": "Άνοιγμα μέσου {{ index }} στο βοηθητικό παράθυρο",
@@ -164,6 +169,7 @@
         "load_video": "Αναπαραγωγή βίντεο {{ index }} στην προβολή συλλογής",
         "image_available": "Η εικόνα {{ index }} είναι τώρα διαθέσιμη στην προβολή συλλογής"
       },
+      "nested_label": "{{ title }} για {{ parent_title }}",
       "view_full_details": "Προβολή όλων των λεπτομερειών",
       "shipping_policy_html": "Τα <a href=\"{{ link }}\">έξοδα αποστολής</a> υπολογίζονται κατά την ολοκλήρωση της αγοράς.",
       "choose_options": "Ορίστε επιλογές",
@@ -181,8 +187,8 @@
         "title": "Τιμολόγηση βάσει ποσότητας",
         "note": "Διατίθεται τιμολόγηση βάσει ποσότητας",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "στα {{ price }}/τμχ",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "στα {{ price }}/τμχ"
       },
       "taxes_included": "Οι φόροι συμπεριλαμβάνονται.",
       "duties_included": "Οι δασμοί συμπεριλαμβάνονται.",
@@ -289,6 +295,8 @@
       "note": "Ειδικές οδηγίες παραγγελίας",
       "checkout": "Ολοκλήρωση αγοράς",
       "empty": "Το καλάθι σας είναι κενό",
+      "product_disclosure": "Γνωστοποίηση προϊόντος",
+      "product_disclosures": "Γνωστοποιήσεις προϊόντος",
       "cart_error": "Παρουσιάστηκε σφάλμα κατά την ενημέρωση του καλαθιού. Δοκιμάστε ξανά.",
       "cart_quantity_error_html": "Μπορείτε να προσθέσετε μόνο {{ quantity }} από αυτό το προϊόν στο καλάθι σας.",
       "headings": {
@@ -398,7 +406,6 @@
       "view_addresses": "Προβολή διευθύνσεων",
       "return": "Επιστροφή στα στοιχεία λογαριασμού"
     },
-    "account_fallback": "Λογαριασμός",
     "activate_account": {
       "title": "Ενεργοποίηση λογαριασμού",
       "subtext": "Δημιουργήστε τον κωδικό πρόσβασης για να ενεργοποιήσετε τον λογαριασμό σας.",

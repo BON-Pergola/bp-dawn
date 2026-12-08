@@ -138,7 +138,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> v košíku",
         "note": "Zobrazit pravidla množství",
         "min_of": "Minimum {{ quantity }}",
-        "max_of": "Maximum {{ quantity }}"
+        "max_of": "Maximum {{ quantity }}",
+        "in_cart_aria_label": "Množství ({{ quantity }} v košíku)"
       },
       "price": {
         "from_price_html": "Od {{ price }}",
@@ -153,7 +154,11 @@
         "pick_up_available_at_html": "Vyzvednutí je k dispozici v lokalitě <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Vyzvednutí není momentálně v lokalitě <span class=\"color-foreground\">{{ location_name }}</span> k dispozici",
         "unavailable": "Dostupnost vyzvednutí nebylo možné načíst",
-        "refresh": "Aktualizovat"
+        "refresh": "Aktualizovat",
+        "in_stock_at_html": "Skladem v místě <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Skladem v obchodě",
+        "in_store_only": "Nakoupit můžete osobně v tomto obchodě. Vyzvednutí zde není k dispozici.",
+        "also_sold_in_store": "K dostání také v obchodě – můžete si ho zde koupit osobně"
       },
       "media": {
         "open_media": "Otevřít multimédia {{ index }} v modálním okně",
@@ -165,6 +170,7 @@
         "load_video": "Přehrát video {{ index }} v zobrazení galerie",
         "image_available": "Obrázek {{ index }} je nyní k dispozici v zobrazení galerie"
       },
+      "nested_label": "{{ title }} pro {{ parent_title }}",
       "view_full_details": "Zobrazit veškeré podrobnosti",
       "shipping_policy_html": "<a href=\"{{ link }}\">Poštovné</a> se vypočítá na pokladně.",
       "choose_options": "Výběr možností",
@@ -182,8 +188,8 @@
         "title": "Ceny s objemovou slevou",
         "note": "Ceny s objemovou slevou k dispozici",
         "minimum": "{{ quantity }} a více",
-        "price_at_each": "{{ price }} / ks",
-        "price_range": "{{ minimum }}–{{ maximum }}"
+        "price_range": "{{ minimum }}–{{ maximum }}",
+        "price_at_each_html": "{{ price }} / ks"
       },
       "product_variants": "Varianty produktu",
       "taxes_included": "Včetně daní.",
@@ -309,6 +315,8 @@
       "note": "Zvláštní pokyny k objednávce",
       "checkout": "Pokladna",
       "empty": "Košík je prázdný",
+      "product_disclosure": "Povinná informace o produktu",
+      "product_disclosures": "Povinné informace o produktu",
       "cart_error": "Při aktualizaci vašeho košíku došlo k chybě. Zkuste to prosím znovu.",
       "cart_quantity_error_html": "Do košíku můžete přidat jen následující množství dané položky: {{ quantity }}.",
       "update": "Aktualizovat",
@@ -422,7 +430,6 @@
       "view_addresses": "Zobrazit adresy",
       "return": "Vrátit se k podrobnostem účtu"
     },
-    "account_fallback": "Účet",
     "log_in": "Přihlásit se",
     "log_out": "Odhlásit se",
     "activate_account": {

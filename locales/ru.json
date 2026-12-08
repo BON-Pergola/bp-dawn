@@ -138,7 +138,8 @@
         "in_cart_html": "В корзине: <span class=\"quantity-cart\">{{ quantity }}</span>",
         "note": "Просмотреть правила количества позиций",
         "min_of": "Мин. {{ quantity }}",
-        "max_of": "Макс. {{ quantity }}"
+        "max_of": "Макс. {{ quantity }}",
+        "in_cart_aria_label": "Количество ({{ quantity }} в корзине)"
       },
       "price": {
         "from_price_html": "От {{ price }}",
@@ -153,7 +154,11 @@
         "pick_up_available_at_html": "Самовывоз доступен: <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Самовывоз сейчас недоступен: <span class=\"color-foreground\">{{ location_name }}</span>",
         "unavailable": "Не удалось загрузить сведения о доступности самовывоза",
-        "refresh": "Обновить"
+        "refresh": "Обновить",
+        "in_stock_at_html": "В наличии в <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "В наличии в магазине",
+        "in_store_only": "Купите товар лично в этом магазине. Самовывоз здесь недоступен.",
+        "also_sold_in_store": "Также продаётся в магазине — можно купить на месте"
       },
       "media": {
         "open_media": "Открыть медиа-файлы {{ index }} в модальном окне",
@@ -165,6 +170,7 @@
         "load_video": "Загрузить видео {{ index }} в средство просмотра галереи",
         "image_available": "Изображение {{ index }} доступно в средстве просмотра галереи"
       },
+      "nested_label": "{{ title }} для товара \"{{ parent_title }}\"",
       "view_full_details": "Просмотреть всю информацию",
       "shipping_policy_html": "<a href=\"{{ link }}\">Стоимость доставки</a> рассчитывается при оформлении заказа.",
       "choose_options": "Выберите варианты",
@@ -182,8 +188,8 @@
         "title": "Оптовая цена",
         "note": "Доступны оптовые цены",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "{{ price }}/кажд.",
-        "price_range": "{{ minimum }} — {{ maximum }}"
+        "price_range": "{{ minimum }} — {{ maximum }}",
+        "price_at_each_html": "по цене {{ price }} за штуку"
       },
       "product_variants": "Варианты товара",
       "taxes_included": "Налоги включены.",
@@ -309,6 +315,8 @@
       "note": "Получить специальные инструкции",
       "checkout": "Оформить заказ",
       "empty": "Корзина пуста.",
+      "product_disclosure": "Дополнительная информация о товаре",
+      "product_disclosures": "Дополнительная информация о товаре",
       "cart_error": "Не удалось обновить корзину. Повторите попытку.",
       "cart_quantity_error_html": "Максимально допустимое количество единиц этого товара в корзине: {{ quantity }}.",
       "update": "Обновить",
@@ -422,7 +430,6 @@
       "view_addresses": "Посмотреть адреса",
       "return": "Вернуться к сведениям учетной записи"
     },
-    "account_fallback": "Учетная запись",
     "log_in": "Войти",
     "log_out": "Выйти",
     "activate_account": {

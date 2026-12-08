@@ -130,7 +130,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> no carrinho",
         "note": "Ver regras de quantidade",
         "min_of": "Mínimo de {{ quantity }}",
-        "max_of": "Máximo de {{ quantity }}"
+        "max_of": "Máximo de {{ quantity }}",
+        "in_cart_aria_label": "Quantidade ({{ quantity }} no carrinho)"
       },
       "price": {
         "from_price_html": "De {{ price }}",
@@ -152,7 +153,11 @@
         "pick_up_available_at_html": "Retirada disponível em <span class=\"color-foreground\">{{ location_name }}</span>",
         "pick_up_unavailable_at_html": "Retirada em <span class=\"color-foreground\">{{ location_name }}</span> indisponível no momento",
         "unavailable": "Não foi possível carregar a disponibilidade de retirada.",
-        "refresh": "Atualizar"
+        "refresh": "Atualizar",
+        "in_stock_at_html": "Em estoque em <span class=\"color-foreground\">{{ location_name }}</span>",
+        "in_stock_in_store": "Em estoque na loja",
+        "in_store_only": "Compre pessoalmente nesta loja. A retirada não está disponível aqui.",
+        "also_sold_in_store": "Também à venda na loja: é possível comprar pessoalmente aqui"
       },
       "media": {
         "open_media": "Abrir mídia {{ index }} na janela modal",
@@ -164,6 +169,7 @@
         "load_video": "Reproduzir vídeo {{ index }} no visualizador da galeria",
         "image_available": "A imagem {{ index }} está disponível no visualizador da galeria"
       },
+      "nested_label": "{{ title }} para {{ parent_title }}",
       "view_full_details": "Ver informações completas",
       "shipping_policy_html": "<a href=\"{{ link }}\">Frete</a> calculado no checkout.",
       "choose_options": "Escolher opções",
@@ -181,8 +187,8 @@
         "title": "Preços por volume",
         "note": "Os preços por volume estão disponíveis",
         "minimum": "Mais de {{ quantity }}",
-        "price_at_each": "{{ price }}/cada",
-        "price_range": "{{ minimum }} – {{ maximum }}"
+        "price_range": "{{ minimum }} – {{ maximum }}",
+        "price_at_each_html": "{{ price }}/cada"
       },
       "product_variants": "Variantes do produto",
       "taxes_included": "Tributos incluídos.",
@@ -299,6 +305,8 @@
       "note": "Instruções especiais do pedido",
       "checkout": "Finalizar a compra",
       "empty": "O carrinho está vazio",
+      "product_disclosure": "Informação de divulgação do produto",
+      "product_disclosures": "Informações de divulgação do produto",
       "cart_error": "Ocorreu um erro ao atualizar o carrinho. Tente de novo.",
       "cart_quantity_error_html": "É possível adicionar apenas {{ quantity }} unidade(s) desse item ao carrinho.",
       "headings": {
@@ -410,7 +418,6 @@
       "view_addresses": "Ver endereços",
       "return": "Retornar às Informações da conta"
     },
-    "account_fallback": "Conta",
     "activate_account": {
       "title": "﻿Ativar conta",
       "subtext": "Crie uma senha para ativar sua conta.",

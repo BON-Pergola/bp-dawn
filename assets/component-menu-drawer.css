@@ -125,7 +125,8 @@ details[open].menu-opening > .menu-drawer__submenu {
   display: none;
 }
 
-.menu-drawer__menu-item > .icon-arrow {
+.menu-drawer__menu-item > .svg-wrapper {
+  width: 15px;
   position: absolute;
   right: 3rem;
   top: 50%;
@@ -162,9 +163,10 @@ details[open].menu-opening > .menu-drawer__submenu {
   text-align: left;
 }
 
-.menu-drawer__close-button .icon-arrow {
+.menu-drawer__close-button .svg-wrapper {
   transform: rotate(180deg);
   margin-right: 1rem;
+  width: 15px;
 }
 
 .menu-drawer__utility-links {
@@ -173,50 +175,9 @@ details[open].menu-opening > .menu-drawer__submenu {
   position: relative;
 }
 
+.header--has-localizations .menu-drawer__utility-links,
 .header--has-social .menu-drawer__utility-links {
   padding: 2rem 3rem;
-}
-
-@media screen and (max-width: 749px) {
-  .header--has-account:where(:not(.header--has-social):not(.header--has-localizations)) .menu-drawer__utility-links {
-    padding: 2rem 3rem;
-  }
-}
-
-@media screen and (max-width: 989px) {
-  .header--has-localizations:where(:not(.header--has-social)) .menu-drawer__utility-links {
-    padding: 2rem 3rem;
-  }
-}
-
-.menu-drawer__account {
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  padding: 1rem 0;
-  font-size: 1.4rem;
-  color: rgb(var(--color-foreground));
-  margin-bottom: 0;
-}
-
-.menu-drawer__utility-links:has(.menu-drawer__localization) .menu-drawer__account {
-  margin: 0;
-}
-
-.menu-drawer__account .icon-account {
-  height: 2rem;
-  width: 2rem;
-  margin-right: 1rem;
-}
-
-.menu-drawer__account shop-user-avatar {
-  --shop-avatar-size: 2.4rem;
-  margin-right: 0.55rem;
-  margin-left: -0.45rem;
-}
-
-.menu-drawer__account:hover .icon-account {
-  transform: scale(1.07);
 }
 
 .menu-drawer .list-social {
