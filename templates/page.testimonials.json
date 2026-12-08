@@ -29,6 +29,46 @@
         "padding_bottom": 0
       }
     },
+    "1789344099e56ea5a9": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_5522dc6_C7rYi6": {
+          "type": "ai_gen_block_5522dc6",
+          "settings": {
+            "instagram_embed_url": "",
+            "background_video_url": "https://cdn.shopify.com/videos/c/o/v/3e93771acb3b4c4ea082a664d4031b22.mp4",
+            "background_video_label": "Background video",
+            "overlay_image": "shopify://shop_images/Screenshot_2026-09-13_at_5.11.11_PM.png",
+            "overlay_video_url": "",
+            "overlay_video_label": "Overlay video",
+            "caption_text": "",
+            "influencer_handle": "",
+            "customer_link": "",
+            "desktop_width_percent": 50,
+            "margin_left": 16,
+            "margin_right": 16,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0,
+            "overlay_width": 45,
+            "overlay_left": 50,
+            "overlay_top": 90,
+            "scrim_color": "#000000",
+            "scrim_opacity": 20,
+            "border_radius": 8,
+            "overlay_radius": 8,
+            "body_font": "system_ui_n4"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_5522dc6_C7rYi6"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
     "custom_liquid_3Y4tdb": {
       "type": "custom-liquid",
       "settings": {
@@ -42,6 +82,7 @@
   "order": [
     "main",
     "custom_liquid_A6HPzt",
+    "1789344099e56ea5a9",
     "custom_liquid_3Y4tdb"
   ]
 }

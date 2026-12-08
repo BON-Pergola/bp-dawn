@@ -1,0 +1,321 @@
+{% doc %}
+  @prompt
+    Create a Custom Liquid section for a spec-sheets page that renders an accordion/dropdown menu. Requirements:
+    - A section setting for a heading/header text at the top (e.g. "Spec Sheets")
+    - A section setting for a metaobject list reference pointing to the "spec-sheet" metaobject definition
+    - Each spec-sheet metaobject entry should appear as an accordion/dropdown item with:
+      - A styled clickable row with a title field from the metaobject and a chevron/arrow icon that rotates on open
+      - A proper divider line between each row
+      - On click, the row expands to reveal a clickable link (using a "file" or "url" field from the metaobject) that the user can click to open/download the spec sheet
+    - Smooth open/close animation using CSS transitions
+    - Clean, minimal styling that fits a premium outdoor brand
+    - Pure vanilla JS for the accordion toggle (no dependencies)
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-spec-sheets-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    margin: 0 auto;
+    color: {{ block.settings.text_color }};
+  }
+
+  .ai-spec-sheets__heading-{{ ai_gen_id }} {
+    margin: 0 0 28px;
+    color: {{ block.settings.heading_color }};
+    font-family: {{ block.settings.heading_font.family }};
+    font-size: {{ block.settings.heading_size }}px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+
+  .ai-spec-sheets__list-{{ ai_gen_id }} {
+    border-top: 1px solid {{ block.settings.divider_color }};
+  }
+
+  .ai-spec-sheets__item-{{ ai_gen_id }} {
+    border-bottom: 1px solid {{ block.settings.divider_color }};
+  }
+
+  .ai-spec-sheets__trigger-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 22px 4px;
+    border: 0;
+    background: transparent;
+    color: {{ block.settings.text_color }};
+    font: inherit;
+    font-size: {{ block.settings.title_size }}px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .ai-spec-sheets__trigger-{{ ai_gen_id }}:focus-visible {
+    outline: 2px solid {{ block.settings.accent_color }};
+    outline-offset: 4px;
+  }
+
+  .ai-spec-sheets__chevron-{{ ai_gen_id }} {
+    width: 12px;
+    height: 12px;
+    flex: 0 0 12px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-3px);
+    transition: transform 240ms ease;
+  }
+
+  .ai-spec-sheets__trigger-{{ ai_gen_id }}[aria-expanded="true"] .ai-spec-sheets__chevron-{{ ai_gen_id }} {
+    transform: rotate(225deg) translate(-2px, -2px);
+  }
+
+  .ai-spec-sheets__panel-{{ ai_gen_id }} {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: height 260ms ease, opacity 220ms ease;
+  }
+
+  .ai-spec-sheets__panel-inner-{{ ai_gen_id }} {
+    padding: 0 40px 22px 4px;
+  }
+
+  .ai-spec-sheets__link-{{ ai_gen_id }} {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: {{ block.settings.link_color }};
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .ai-spec-sheets__link-{{ ai_gen_id }}:hover {
+    color: {{ block.settings.accent_color }};
+  }
+
+  .ai-spec-sheets__empty-{{ ai_gen_id }} {
+    padding: 18px 0;
+    color: {{ block.settings.muted_color }};
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-spec-sheets__heading-{{ ai_gen_id }} {
+      font-size: {{ block.settings.heading_size | times: 0.85 }}px;
+    }
+
+    .ai-spec-sheets__trigger-{{ ai_gen_id }} {
+      padding: 18px 2px;
+      font-size: {{ block.settings.title_size | times: 0.9 }}px;
+    }
+
+    .ai-spec-sheets__panel-inner-{{ ai_gen_id }} {
+      padding-left: 2px;
+    }
+  }
+{% endstyle %}
+
+<spec-sheets-{{ ai_gen_id }} class="ai-spec-sheets-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  {% if block.settings.heading != blank %}
+    <h2 class="ai-spec-sheets__heading-{{ ai_gen_id }}">{{ block.settings.heading | escape }}</h2>
+  {% endif %}
+
+  {% if block.settings.spec_sheets != blank %}
+    <div class="ai-spec-sheets__list-{{ ai_gen_id }}">
+      {% for spec_sheet in block.settings.spec_sheets %}
+        {% assign item_id = ai_gen_id | append: '-' | append: forloop.index %}
+        {% assign sheet_title = spec_sheet.title | default: spec_sheet.name | default: 'Spec sheet' %}
+        {% assign sheet_file = spec_sheet.file %}
+        {% assign sheet_url = spec_sheet.url %}
+        {% if sheet_file != blank %}
+          {% assign sheet_url = sheet_file.url | default: sheet_file %}
+        {% endif %}
+        <div class="ai-spec-sheets__item-{{ ai_gen_id }}">
+          <button
+            class="ai-spec-sheets__trigger-{{ ai_gen_id }}"
+            type="button"
+            aria-expanded="false"
+            aria-controls="{{ item_id }}"
+          >
+            <span>{{ sheet_title | escape }}</span>
+            <span class="ai-spec-sheets__chevron-{{ ai_gen_id }}" aria-hidden="true"></span>
+          </button>
+          <div id="{{ item_id }}" class="ai-spec-sheets__panel-{{ ai_gen_id }}" hidden>
+            <div class="ai-spec-sheets__panel-inner-{{ ai_gen_id }}">
+              {% if sheet_url != blank %}
+                <a class="ai-spec-sheets__link-{{ ai_gen_id }}" href="{{ sheet_url }}" target="_blank" rel="noopener">
+                  View or download spec sheet
+                  <span aria-hidden="true">↗</span>
+                </a>
+              {% else %}
+                <span class="ai-spec-sheets__empty-{{ ai_gen_id }}">Spec sheet link unavailable.</span>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="ai-spec-sheets__empty-{{ ai_gen_id }}">Select your spec-sheet entries to display them here.</p>
+  {% endif %}
+</spec-sheets-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class SpecSheets{{ ai_gen_id }} extends HTMLElement {
+      connectedCallback() {
+        this.triggers = this.querySelectorAll('.ai-spec-sheets__trigger-{{ ai_gen_id }}');
+        this.triggers.forEach((trigger) => {
+          trigger.addEventListener('click', () => this.toggle(trigger));
+        });
+      }
+
+      toggle(trigger) {
+        const panel = this.querySelector('#' + trigger.getAttribute('aria-controls'));
+        const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+        trigger.setAttribute('aria-expanded', String(!isOpen));
+
+        if (isOpen) {
+          panel.style.height = panel.scrollHeight + 'px';
+          requestAnimationFrame(() => {
+            panel.style.height = '0px';
+            panel.style.opacity = '0';
+          });
+          panel.addEventListener('transitionend', () => {
+            if (trigger.getAttribute('aria-expanded') === 'false') panel.hidden = true;
+          }, { once: true });
+        } else {
+          panel.hidden = false;
+          panel.style.height = '0px';
+          panel.style.opacity = '0';
+          requestAnimationFrame(() => {
+            panel.style.height = panel.scrollHeight + 'px';
+            panel.style.opacity = '1';
+          });
+          panel.addEventListener('transitionend', () => {
+            if (trigger.getAttribute('aria-expanded') === 'true') panel.style.height = 'auto';
+          }, { once: true });
+        }
+      }
+    }
+
+    if (!customElements.get('spec-sheets-{{ ai_gen_id }}')) {
+      customElements.define('spec-sheets-{{ ai_gen_id }}', SpecSheets{{ ai_gen_id }});
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Spec sheets accordion",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Spec Sheets"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "spec_sheets",
+      "label": "Spec sheets",
+      "metaobject_type": "spec-sheet",
+      "limit": 50
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "font_picker",
+      "id": "heading_font",
+      "label": "Heading font",
+      "default": "poppins_n6"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Row title size",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading",
+      "default": "#2B3028"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#2B3028"
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "label": "Link",
+      "default": "#355C4A"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent",
+      "default": "#355C4A"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Divider",
+      "default": "#D7D9D3"
+    },
+    {
+      "type": "color",
+      "id": "muted_color",
+      "label": "Muted text",
+      "default": "#60665D"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Spec sheets accordion"
+    }
+  ],
+  "tag": null,
+  "class": "spec-sheets-block"
+}
+{% endschema %}

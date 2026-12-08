@@ -80,13 +80,13 @@
         },
         "custom_liquid_MxKPgj": {
           "type": "custom_liquid",
-          "disabled": true,
           "settings": {
-            "custom_liquid": "{%- assign awards = product.metafields.pergola.awards.value -%}\n{%- if awards != blank -%}\n\n<ul\nclass=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{%- for award in awards -%}\n\n<li class=\"icon-with-text__item\">\n{% render 'icon-accordion', icon: 'star' -%}\n<span class=\"h4 inline-richtext\">\n{{ award }}\n</span>\n</li>\n\n{%- endfor -%}\n</ul>\n{%- endif -%}"
+            "custom_liquid": "{% assign feature_bullets = product.metafields.pdp.feature_bullets %}\n{% assign awards = product.metafields.pergola.awards %}\n\n<ul class=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{% for item in feature_bullets.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n{% for item in awards.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n\n</ul>"
           }
         },
         "icon_with_text_NXnTtf": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "heart",
@@ -99,6 +99,7 @@
         },
         "icon_with_text_FhXyB7": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "star",
@@ -111,6 +112,7 @@
         },
         "icon_with_text_rdXL3J": {
           "type": "icon-with-text",
+          "disabled": true,
           "settings": {
             "layout": "vertical",
             "icon_1": "check_mark",

@@ -1,0 +1,131 @@
+{%- comment -%}
+  ============================================================
+  BON PERGOLA — Smart Hero Video
+  ============================================================
+  Replaces the home-page autoplay <video> with a poster-first
+  experience. Behavior:
+
+    • Always shows poster image immediately (fast LCP)
+    • On Wi-Fi / fast connection: autoplays muted, looped
+    • On cellular / data-saver / slow connection: shows a
+      play button — user opts in (saves their data)
+    • Respects prefers-reduced-motion (no autoplay)
+
+  USAGE
+  -----
+  {% render 'bon-hero-video',
+      src: 'https://cdn.shopify.com/videos/c/o/v/17754fe6227f461d9e61ba3d4ec76921.mp4',
+      poster_image: section.settings.hero_poster,
+      mobile_src: 'https://.../hero-mobile-720p.mp4' %}
+
+  PARAMS
+  ------
+    src           — Desktop MP4 URL
+    mobile_src    — Optional smaller MP4 for narrow screens
+    poster_image  — Shopify image object for the poster (preferred)
+    poster_src    — OR raw poster URL fallback
+    alt           — Description of the video
+  ============================================================
+{%- endcomment -%}
+
+<div class="bon-hero-video" data-bon-hero-video>
+  {%- if poster_image and poster_image != blank -%}
+    <img
+      class="bon-hero-video__poster"
+      src="{{ poster_image | image_url: width: 1200 }}"
+      srcset="
+        {{ poster_image | image_url: width: 480 }} 480w,
+        {{ poster_image | image_url: width: 800 }} 800w,
+        {{ poster_image | image_url: width: 1200 }} 1200w,
+        {{ poster_image | image_url: width: 1800 }} 1800w"
+      sizes="100vw"
+      width="{{ poster_image.width }}"
+      height="{{ poster_image.height }}"
+      alt="{{ alt | default: poster_image.alt | escape }}"
+      loading="eager"
+      fetchpriority="high"
+      decoding="sync">
+  {%- elsif poster_src -%}
+    <img class="bon-hero-video__poster"
+         src="{{ poster_src }}" alt="{{ alt | escape }}"
+         loading="eager" fetchpriority="high">
+  {%- endif -%}
+
+  <video
+    class="bon-hero-video__video"
+    muted
+    loop
+    playsinline
+    preload="none"
+    data-src-desktop="{{ src }}"
+    {% if mobile_src %}data-src-mobile="{{ mobile_src }}"{% endif %}
+    aria-label="{{ alt | escape }}"></video>
+
+  <button class="bon-hero-video__play" type="button"
+          aria-label="Play hero video"
+          data-bon-hero-play>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M8 5v14l11-7z"/>
+    </svg>
+  </button>
+</div>
+
+<script>
+(function () {
+  var wrap = document.querySelector('[data-bon-hero-video]');
+  if (!wrap) return;
+
+  var video = wrap.querySelector('video');
+  var playBtn = wrap.querySelector('[data-bon-hero-play]');
+
+  function pickSrc() {
+    var mobile = window.matchMedia('(max-width: 749px)').matches;
+    return (mobile && video.dataset.srcMobile) || video.dataset.srcDesktop;
+  }
+
+  function isCellularOrSlow() {
+    var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (!c) return false;
+    if (c.saveData) return true;                          // user opted into data saver
+    if (c.effectiveType && /2g|slow/.test(c.effectiveType)) return true;
+    if (c.type === 'cellular') return true;
+    return false;
+  }
+
+  function prefersReducedMotion() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  function loadAndPlay() {
+    if (video.src) return;
+    video.src = pickSrc();
+    video.load();
+    var p = video.play();
+    if (p && p.catch) p.catch(function () { /* autoplay blocked — leave poster */ });
+    wrap.classList.add('is-playing');
+  }
+
+  // Lazy-load when the hero scrolls into view, but only if conditions allow autoplay
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      if (prefersReducedMotion() || isCellularOrSlow()) {
+        // Keep poster, show play button
+        if (playBtn) playBtn.hidden = false;
+      } else {
+        loadAndPlay();
+      }
+    });
+  }, {rootMargin: '100px'});
+
+  io.observe(wrap);
+
+  if (playBtn) {
+    playBtn.addEventListener('click', function () {
+      playBtn.hidden = true;
+      loadAndPlay();
+    });
+  }
+})();
+</script>

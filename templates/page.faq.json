@@ -204,13 +204,33 @@
             "row_content": "{{ block.repeater.answer | metafield_tag }}",
             "page": ""
           }
+        },
+        "collapsible_row_Lf9FkU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_LDKhhw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
         }
       },
       "block_order": [
-        "collapsible_row_nqVtUT"
+        "collapsible_row_nqVtUT",
+        "collapsible_row_Lf9FkU",
+        "collapsible_row_LDKhhw"
       ],
       "settings": {
-        "caption": "",
+        "caption": "How do I fulfill the city or HOA requirement?",
         "heading": "{{ metaobjects.faq_group[\"assembly-installation\"].name.value }}",
         "heading_size": "h1",
         "heading_alignment": "center",
@@ -255,6 +275,16 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "custom_liquid_8bwf39": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{%- assign faqs = product.metafields.custom.faq_group.value.faqs.value -%}\n{%- if faqs.size > 0 -%}\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{%- for f in faqs -%}{\"@type\":\"Question\",\"name\":{{ f.question.value | json }},\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":{{ f.answer | metafield_text | json }}}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}\n</script>\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -266,6 +296,7 @@
     "collapsible_content_m334Lb",
     "collapsible_content_wkgHf7",
     "collapsible_content_FJJJGB",
-    "collapsible_content_g3PgdY"
+    "collapsible_content_g3PgdY",
+    "custom_liquid_8bwf39"
   ]
 }

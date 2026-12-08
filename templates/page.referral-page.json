@@ -1,0 +1,207 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "multicolumn_liquid_yGJBBk": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_9YYJBY": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h1>REFER A FRIEND!</h1><p>Give $200. Earn 5% cash on every sale.</p><p>Love your Bon Pergola? Tell a friend. When they buy a pergola, they get <strong>$200 off</strong> — and you earn <strong>5% cash commission</strong> on the full order value.</p><p>One friend or ten. No cap. Every pergola sale pays you.</p><p></p><h1>How it works</h1><p><strong>1. Share your link</strong><br/>Log in above to grab your unique referral link. Send it by email, text, or social. No limit on how many friends you refer.</p><p><strong>2. Your friend gets $200 off their pergola</strong><br/>They land on a welcome page with the discount applied automatically at checkout. Valid on any order that includes a pergola.</p><p><strong>3. You earn 5% cash on the full order</strong><br/>Once their order ships and the 60-day return window closes, 5% of the total order value is paid to you in cash. A $5,000 pergola order = $250. A $10,000 order with accessories = $500. No cap on how much you can earn.</p><p><strong>Why your friends will thank you:</strong></p><h1>Why your friends will thank you</h1><p>Bon Pergola isn't a generic kit. Here's what they'll get:</p><ul><li><strong>Award-winning design</strong> — Silver Award of Global Innovation, 2022 Nationals</li><li><strong>10-15-year warranty</strong> — built to outlast cheaper alternatives</li><li><strong>Single-weekend install</strong> — set it up Saturday, enjoy it Sunday</li><li><strong>Marine-grade aluminum</strong> — weatherproof through sun, snow, and storms</li><li><strong>Factory-direct pricing</strong> — no middleman markup</li><li><strong>California-designed</strong> — Florida engineered for real backyards</li></ul><h1><strong>FAQ:</strong></h1><h3>Common questions</h3><p><strong>How much do I earn per referral?</strong><br/>5% of your friend's full order value, paid in cash. A $5,000 pergola order = $250. A $10,000 order with accessories = $500. No cap, no matter how many friends you refer.</p><p><strong>How am I paid?</strong><br/>Cash payout — sent directly to you after the 60-day return window closes. Your Impact dashboard tracks every referral, every order, and every payout in one place.</p><p><strong>Does the $200 off work on accessories or just pergolas?</strong><br/>The $200 discount applies to any order that includes a pergola. Accessory-only orders don't qualify — but once a friend adds a pergola to their cart, they can stack accessories on the same order.</p><p><strong>Does my 5% commission include accessories?</strong><br/>Yes. 5% applies to the full order value — pergola, firepit, cabana, accessories, everything. Larger orders earn you more.</p><p><strong>When do I get paid?</strong><br/>After your friend's order ships and the 60-day return window closes, your payout is processed automatically. We'll email you the moment it's ready.</p><p><strong>Is there a limit to how many friends I can refer?</strong><br/>No limit. Refer as many friends as you want — every qualifying pergola order pays you 5%.</p><p><strong>What if my friend returns their order?</strong><br/>If the order is returned within the 60-day window, the referral doesn't qualify and no commission is issued. After 60 days, your earnings are locked in.</p><p><strong>Does my friend need to enter a discount code?</strong><br/>No. They click your link and the $200 discount applies automatically at checkout — as long as their cart includes a pergola.</p><p></p><h1>Ready to share?</h1><p>Log in above to get your link. Your friends save $200. You earn 5% cash on every pergola order. Everyone wins.</p>",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "link",
+            "custom_liquid": "<div class=\"rte\">\n{{ page.content }}\n</div>"
+          }
+        }
+      },
+      "block_order": [
+        "column_9YYJBY"
+      ],
+      "custom_css": [
+        ".multicolumn-list p {margin: revert;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "177995194462e22f82": {
+      "type": "apps",
+      "blocks": {
+        "impact_com_advocate_referrer_widget_7WJx4E": {
+          "type": "shopify://apps/impact-com/blocks/advocate_referrer_widget/adac1a7f-d17f-4936-8a12-45628cdd8add",
+          "settings": {
+            "header_text": "Refer a friend",
+            "text_align": "center",
+            "refer_a_friend_text": "Log in to start earning rewards for referring your friends.",
+            "login_url": "/account/login",
+            "class": "button",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#007bff",
+            "button_padding": "10px 20px",
+            "button_margin": "10px 0",
+            "button_text": "Log in",
+            "image_url": "",
+            "image_height": "100px",
+            "image_width": "100px"
+          }
+        },
+        "impact_com_advocate_referral_widget_LHf9eh": {
+          "type": "shopify://apps/impact-com/blocks/advocate_referral_widget/adac1a7f-d17f-4936-8a12-45628cdd8add",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "impact_com_advocate_referrer_widget_7WJx4E",
+        "impact_com_advocate_referral_widget_LHf9eh"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_liquid_3L9Tb7": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_a9JxYm": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MbjiMA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_b6502fb7-8bf1-40d3-8d89-77aee5200e4e.png",
+            "title": "Silver Global Innovation Award",
+            "text": "<p>Villa Pergola by BON PERGOLA has been awarded the Silver Award for Global Innovation Award from THE NATIONALS (IBS/NAHB)</p>",
+            "link_label": "Villa Pergola",
+            "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
+          }
+        },
+        "column_CzQNHK": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_3737d609-70f5-4ca0-99ea-9800fa10a957.png",
+            "title": "Silver Award for Most Valuable",
+            "text": "<p>Silver Award for Most Valuable Products for your backyard / landscape renovation project to create a modern and comfortable area in your yard.</p>",
+            "link_label": "Weatherproof Pergola",
+            "link": "shopify://products/weatherproof-pergola-motorized-with-lighting"
+          }
+        }
+      },
+      "block_order": [
+        "column_MbjiMA",
+        "column_CzQNHK"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_liquid_npYewB": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_ijmaaz": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h3>BON PERGOLA - <strong>SHOWROOM</strong></h3><p>2781 Dow Ave.,<br/>Tustin, CA 92780<br/>(949) 716 3678</p><p>Mon - Fri, 10:00am - 5pm</p><h3>BON PERGOLA - <strong>WAREHOUSE</strong></h3><p>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670</p><p>Mon - Fri, 10:00am - 4pm</p>",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "link",
+            "custom_liquid": ""
+          }
+        },
+        "column_9AJenD": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{% assign api_key = \"AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k\"\n%}\n<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key={{ api_key }}&q={{ shop.address | format_address | strip_html }}&zoom=15\"\n  allowfullscreen>\n</iframe>"
+          }
+        }
+      },
+      "block_order": [
+        "column_ijmaaz",
+        "column_9AJenD"
+      ],
+      "custom_css": [
+        "iframe {width: 100%; height: 100%;}",
+        ".multicolumn-list p {margin: revert;}"
+      ],
+      "settings": {
+        "title": "Locations",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "multicolumn_liquid_yGJBBk",
+    "177995194462e22f82",
+    "custom_liquid_3L9Tb7",
+    "multicolumn_a9JxYm",
+    "multicolumn_liquid_npYewB"
+  ]
+}

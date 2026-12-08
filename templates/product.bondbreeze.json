@@ -29,6 +29,13 @@
             "text_style": "subtitle"
           }
         },
+        "text_HAXkKH": {
+          "type": "text",
+          "settings": {
+            "text": "Investing in a Bond Breeze Pro smart sensor makes your pergola more responsive, convenient, and effortless to enjoy. Instead of constantly adjusting outdoor features yourself, a pergola rain sensor helps your space react intelligently as surrounding conditions change. The Bond Breeze Pro smart sensor brings greater automation to your outdoor lifestyle and helps protect your investment through smarter control. Its advanced technology connects key pergola features through one system, giving you dependable oversight and setting the stage for these powerful capabilities:&nbsp;",
+            "text_style": "body"
+          }
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -107,6 +114,7 @@
         "okendo_star_rating_mE9zmy",
         "title",
         "caption",
+        "text_HAXkKH",
         "price",
         "variant_picker",
         "quantity_selector",

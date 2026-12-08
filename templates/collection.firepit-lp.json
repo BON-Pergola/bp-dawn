@@ -480,6 +480,29 @@
         "stack_images_on_mobile": true,
         "show_text_below": false
       }
+    },
+    "rich_text_UNQnHW": {
+      "type": "rich-text",
+      "blocks": {
+        "text_HCQ9nk": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Fire Pits & Outdoor Furniture</h2><p>The BON Pergola fire pit and furniture collection is designed to elevate outdoor environments with a perfect balance of comfort, style, and functionality. Our premium fire pits bring warmth and ambiance to patios, gardens, and lounge areas, making outdoor gatherings more enjoyable throughout the year. Paired with modern outdoor furniture, this collection transforms simple spaces into luxurious extensions of the home.</p><p>Each piece is crafted with durable materials built to withstand outdoor conditions while maintaining a refined and contemporary appearance. From sleek seating arrangements to stylish fire pit designs, every product is made to complement modern outdoor architecture. This collection is ideal for homeowners and commercial spaces seeking to create welcoming, visually appealing outdoor settings.</p><h3>Designed for Comfort, Built for Lasting Outdoor Performance</h3><p>Outdoor furniture and fire pits from BON Pergola are engineered to deliver long-lasting performance without compromising on design. Weather-resistant materials, stable construction, and modern aesthetics ensure each product remains reliable and attractive in all seasons. Whether you are hosting guests or enjoying a quiet evening outdoors, this collection enhances every moment.</p><p>With a focus on both practicality and luxury, our fire pit and furniture range blends seamlessly with pergola structures and outdoor living systems. The result is a cohesive outdoor space that feels warm, functional, and visually stunning.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_HCQ9nk"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -495,6 +518,7 @@
     "multicolumn_CMkX76",
     "multicolumn_yBrTWn",
     "multicolumn_aWYaBQ",
-    "image_banner_c6Xj9E"
+    "image_banner_c6Xj9E",
+    "rich_text_UNQnHW"
   ]
 }

@@ -32,7 +32,7 @@
           "type": "text",
           "settings": {
             "heading": "Locations",
-            "subtext": "<p><strong>Showroom/Warehouse:<br/></strong>Monday-Friday 10am - 5pm<br/>2781 Dow Ave.<br/>Tustin, CA 92780<br/>(949) 716-3678</p><p><strong>Warehouse:</strong><br/>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670<br/><br/>225 Long Avenue, Building 15<br/>Hillside, NJ 07205</p>"
+            "subtext": "<p><strong>Showroom/Warehouse:<br/></strong>Monday-Friday 10am - 5pm<br/>Weekend Appointment Only<br/>2781 Dow Ave.<br/>Tustin, CA 92780<br/>(949) 716-3678</p><p><strong>Warehouse:</strong><br/>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670</p>"
           }
         },
         "image_6UeKQx": {
@@ -73,8 +73,8 @@
         "payment_enable": true,
         "show_policy": true,
         "margin_top": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 16,
+        "padding_bottom": 0
       }
     }
   },

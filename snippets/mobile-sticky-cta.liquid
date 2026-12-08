@@ -1,0 +1,136 @@
+{%- comment -%}
+  ============================================================
+  BON PERGOLA — Mobile Sticky CTA Bar
+  ============================================================
+  A bottom-of-screen action bar that appears on mobile only.
+  Shown on product pages — gives shoppers a thumb-reach
+  "Add to Cart" + "Call us" / "Get a Quote" without scrolling
+  back up. Hidden on desktop, hidden on the home page.
+
+  USAGE
+  -----
+  Include once near the end of theme.liquid (just before </body>),
+  inside a {% if template contains 'product' %} block, OR include
+  it in main-product.liquid section after the form.
+
+      {% render 'mobile-sticky-cta' %}
+
+  The bar reads the product form via the form's name attribute,
+  so it works with any Shopify product template that uses the
+  default product form id (form[id^="product-form"] or
+  form[action="/cart/add"]).
+  ============================================================
+{%- endcomment -%}
+
+{%- if template contains 'product' and product -%}
+<div class="bon-mobile-cta" id="bonMobileCta" aria-hidden="true">
+  <a class="bon-mobile-cta__call"
+     href="tel:+19497163678"
+     aria-label="Call BON Pergola at 949-716-3678">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    <span>Call</span>
+  </a>
+
+  <button class="bon-mobile-cta__add"
+          type="button"
+          id="bonMobileCtaAdd"
+          aria-label="Add this pergola to cart">
+    <span class="bon-mobile-cta__add-label">Add to Cart</span>
+    <span class="bon-mobile-cta__add-price" id="bonMobileCtaPrice"></span>
+  </button>
+
+  <a class="bon-mobile-cta__quote"
+     href="/pages/request-for-quote"
+     aria-label="Request a custom quote">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <polyline points="14 2 14 8 20 8"/>
+      <line x1="9" y1="13" x2="15" y2="13"/>
+      <line x1="9" y1="17" x2="13" y2="17"/>
+    </svg>
+    <span>Quote</span>
+  </a>
+</div>
+
+<script>
+(function () {
+  var bar = document.getElementById('bonMobileCta');
+  if (!bar) return;
+
+  // Show the bar once we've scrolled past the main product form,
+  // so we don't sit on top of the real Add-to-Cart button.
+  function findProductForm() {
+    return document.querySelector('form[action="/cart/add"]')
+        || document.querySelector('form[id^="product-form"]')
+        || document.querySelector('product-form form');
+  }
+
+  function findAddToCartButton(form) {
+    if (!form) return null;
+    return form.querySelector('[name="add"]')
+        || form.querySelector('button[type="submit"]');
+  }
+
+  function findPrice() {
+    var el = document.querySelector('.price__sale .price-item--sale')
+          || document.querySelector('.price-item--sale')
+          || document.querySelector('.price-item--regular')
+          || document.querySelector('[data-product-price]');
+    return el ? el.textContent.trim().split(/\s+/)[0] : '';
+  }
+
+  var form = findProductForm();
+  var realBtn = findAddToCartButton(form);
+  var priceEl = document.getElementById('bonMobileCtaPrice');
+  var addBtn = document.getElementById('bonMobileCtaAdd');
+
+  if (priceEl) priceEl.textContent = findPrice();
+
+  // Forward taps on the sticky button to the real Add-to-Cart
+  // button so all variant/quantity state flows through normally.
+  if (addBtn) {
+    addBtn.addEventListener('click', function () {
+      var btn = findAddToCartButton(findProductForm());
+      if (btn && !btn.disabled) {
+        btn.click();
+      } else {
+        // Fallback: scroll up to the product form
+        if (form) form.scrollIntoView({behavior: 'smooth', block: 'center'});
+      }
+    });
+  }
+
+  // Visibility logic — show after user scrolls 480px (past hero/gallery)
+  function update() {
+    var show = window.scrollY > 480;
+    bar.classList.toggle('is-visible', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+
+    // Refresh price (it may change with variant selection)
+    if (priceEl) {
+      var p = findPrice();
+      if (p && p !== priceEl.textContent) priceEl.textContent = p;
+    }
+
+    // Disable when variant is sold out
+    var btn = findAddToCartButton(findProductForm());
+    if (btn && addBtn) {
+      var soldOut = btn.disabled || /sold out|unavailable/i.test(btn.textContent || '');
+      addBtn.disabled = soldOut;
+      addBtn.classList.toggle('is-soldout', soldOut);
+      var label = addBtn.querySelector('.bon-mobile-cta__add-label');
+      if (label) label.textContent = soldOut ? 'Sold Out' : 'Add to Cart';
+    }
+  }
+
+  window.addEventListener('scroll', update, {passive: true});
+  document.addEventListener('change', update);
+  window.addEventListener('load', update);
+  update();
+})();
+</script>
+{%- endif -%}

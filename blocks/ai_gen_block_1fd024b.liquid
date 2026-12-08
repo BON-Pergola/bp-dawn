@@ -1,0 +1,744 @@
+{% doc %}
+  @prompt
+    time line tree, #1 Manfacturing window blinds compoentns 1978
+    
+    #2 BON DOPO fashion brand 2012
+    
+    #3 BON Pergola 2018
+    
+    #4 Weatherproof Pergola & Awning Pergola V1 2018
+    
+    #5 Villa Pergola 2020
+    
+    #6 Weatherproof Pergola V2 2021
+    
+    #7 Grand Retractable pergola 2023
+    
+    #8 YODOOK Sheds & BON Livings Furniture 2024
+    
+    #9 Villa Pergola 2.0 2025
+    
+    Keep going!, put a small tree like with line, and allow adding each of them with year on it, I dont see visible line, allow photo per row, and the line is blocking the years, can you put the line behind years?
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-timeline-tree-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    padding: 40px 20px;
+    background-color: {{ block.settings.background_color }};
+  }
+
+  .ai-timeline-tree-container-{{ ai_gen_id }} {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .ai-timeline-tree-header-{{ ai_gen_id }} {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .ai-timeline-tree-title-{{ ai_gen_id }} {
+    font-size: {{ block.settings.title_size }}px;
+    color: {{ block.settings.title_color }};
+    margin: 0 0 16px;
+    font-weight: 600;
+  }
+
+  .ai-timeline-tree-subtitle-{{ ai_gen_id }} {
+    font-size: {{ block.settings.subtitle_size }}px;
+    color: {{ block.settings.subtitle_color }};
+    margin: 0;
+  }
+
+  .ai-timeline-tree-items-{{ ai_gen_id }} {
+    position: relative;
+    padding-left: 0;
+    list-style: none;
+    margin: 0;
+  }
+
+  .ai-timeline-tree-items-{{ ai_gen_id }}::before {
+    content: '';
+    position: absolute;
+    left: {{ block.settings.line_position }}px;
+    top: 30px;
+    bottom: 0;
+    width: {{ block.settings.line_width }}px;
+    background-color: {{ block.settings.line_color }};
+    z-index: 1;
+  }
+
+  .ai-timeline-tree-item-{{ ai_gen_id }} {
+    position: relative;
+    padding-left: calc({{ block.settings.line_position }}px + 60px);
+    padding-bottom: 50px;
+  }
+
+  .ai-timeline-tree-item-{{ ai_gen_id }}:last-child {
+    padding-bottom: 0;
+  }
+
+  .ai-timeline-tree-marker-{{ ai_gen_id }} {
+    position: absolute;
+    left: calc({{ block.settings.line_position }}px - {{ block.settings.marker_size | divided_by: 2 }}px);
+    top: 0;
+    width: {{ block.settings.marker_size }}px;
+    height: {{ block.settings.marker_size }}px;
+    border-radius: 50%;
+    background-color: {{ block.settings.marker_color }};
+    border: {{ block.settings.marker_border_width }}px solid {{ block.settings.marker_border_color }};
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ai-timeline-tree-marker-year-{{ ai_gen_id }} {
+    font-size: {{ block.settings.year_size }}px;
+    color: {{ block.settings.year_color }};
+    font-weight: 700;
+  }
+
+  .ai-timeline-tree-branch-{{ ai_gen_id }} {
+    position: absolute;
+    left: {{ block.settings.line_position }}px;
+    top: calc({{ block.settings.marker_size | divided_by: 2 }}px);
+    width: 40px;
+    height: {{ block.settings.line_width }}px;
+    background-color: {{ block.settings.line_color }};
+    z-index: 2;
+  }
+
+  .ai-timeline-tree-content-{{ ai_gen_id }} {
+    background-color: {{ block.settings.card_background }};
+    padding: 20px 24px;
+    border-radius: {{ block.settings.card_radius }}px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid {{ block.settings.marker_color }};
+    position: relative;
+    z-index: 3;
+  }
+
+  .ai-timeline-tree-event-image-{{ ai_gen_id }} {
+    width: 100%;
+    margin-bottom: 16px;
+    border-radius: {{ block.settings.image_radius }}px;
+    overflow: hidden;
+  }
+
+  .ai-timeline-tree-event-image-{{ ai_gen_id }} img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ai-timeline-tree-event-title-{{ ai_gen_id }} {
+    font-size: {{ block.settings.event_title_size }}px;
+    color: {{ block.settings.event_title_color }};
+    margin: 0 0 8px;
+    font-weight: 600;
+  }
+
+  .ai-timeline-tree-description-{{ ai_gen_id }} {
+    font-size: {{ block.settings.description_size }}px;
+    color: {{ block.settings.description_color }};
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-timeline-tree-items-{{ ai_gen_id }}::before {
+      left: 30px;
+    }
+
+    .ai-timeline-tree-marker-{{ ai_gen_id }} {
+      left: calc(30px - {{ block.settings.marker_size | divided_by: 2 }}px);
+    }
+
+    .ai-timeline-tree-branch-{{ ai_gen_id }} {
+      left: 30px;
+      width: 30px;
+    }
+
+    .ai-timeline-tree-item-{{ ai_gen_id }} {
+      padding-left: 80px;
+    }
+
+    .ai-timeline-tree-title-{{ ai_gen_id }} {
+      font-size: calc({{ block.settings.title_size }}px * 0.8);
+    }
+
+    .ai-timeline-tree-subtitle-{{ ai_gen_id }} {
+      font-size: calc({{ block.settings.subtitle_size }}px * 0.9);
+    }
+
+    .ai-timeline-tree-marker-year-{{ ai_gen_id }} {
+      font-size: calc({{ block.settings.year_size }}px * 0.8);
+    }
+  }
+{% endstyle %}
+
+<timeline-tree-{{ ai_gen_id }} class="ai-timeline-tree-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-timeline-tree-container-{{ ai_gen_id }}">
+    {% if block.settings.title != blank or block.settings.subtitle != blank %}
+      <div class="ai-timeline-tree-header-{{ ai_gen_id }}">
+        {% if block.settings.title != blank %}
+          <h2 class="ai-timeline-tree-title-{{ ai_gen_id }}">{{ block.settings.title }}</h2>
+        {% endif %}
+        {% if block.settings.subtitle != blank %}
+          <div class="ai-timeline-tree-subtitle-{{ ai_gen_id }}">{{ block.settings.subtitle }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <ul class="ai-timeline-tree-items-{{ ai_gen_id }}">
+      {% for i in (1..9) %}
+        {% liquid
+          assign year_key = 'event_' | append: i | append: '_year'
+          assign title_key = 'event_' | append: i | append: '_title'
+          assign description_key = 'event_' | append: i | append: '_description'
+          assign image_key = 'event_' | append: i | append: '_image'
+          
+          assign event_year = block.settings[year_key]
+          assign event_title = block.settings[title_key]
+          assign event_description = block.settings[description_key]
+          assign event_image = block.settings[image_key]
+        %}
+
+        {% if event_year != blank or event_title != blank or event_description != blank or event_image != blank %}
+          <li class="ai-timeline-tree-item-{{ ai_gen_id }}">
+            <div class="ai-timeline-tree-marker-{{ ai_gen_id }}">
+              {% if event_year != blank %}
+                <div class="ai-timeline-tree-marker-year-{{ ai_gen_id }}">{{ event_year }}</div>
+              {% endif %}
+            </div>
+            <div class="ai-timeline-tree-branch-{{ ai_gen_id }}"></div>
+            <div class="ai-timeline-tree-content-{{ ai_gen_id }}">
+              {% if event_image != blank %}
+                <div class="ai-timeline-tree-event-image-{{ ai_gen_id }}">
+                  <img
+                    src="{{ event_image | image_url: width: 800 }}"
+                    alt="{{ event_title | escape }}"
+                    loading="lazy"
+                    width="{{ event_image.width }}"
+                    height="{{ event_image.height }}"
+                  >
+                </div>
+              {% endif %}
+              {% if event_title != blank %}
+                <h3 class="ai-timeline-tree-event-title-{{ ai_gen_id }}">{{ event_title }}</h3>
+              {% endif %}
+              {% if event_description != blank %}
+                <div class="ai-timeline-tree-description-{{ ai_gen_id }}">{{ event_description }}</div>
+              {% endif %}
+            </div>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</timeline-tree-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class TimelineTree{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        this.setupObserver();
+      }
+
+      setupObserver() {
+        const items = this.querySelectorAll('.ai-timeline-tree-item-{{ ai_gen_id }}');
+        
+        const observerOptions = {
+          threshold: 0.2,
+          rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateX(0)';
+            }
+          });
+        }, observerOptions);
+
+        items.forEach((item, index) => {
+          item.style.opacity = '0';
+          item.style.transform = 'translateX(-20px)';
+          item.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+          observer.observe(item);
+        });
+      }
+    }
+
+    customElements.define('timeline-tree-{{ ai_gen_id }}', TimelineTree{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Timeline tree",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Header"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Our Journey"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Key milestones in our story"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Title size",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "label": "Subtitle size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Timeline line"
+    },
+    {
+      "type": "range",
+      "id": "line_position",
+      "label": "Line position from left",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "line_width",
+      "label": "Line width",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "color",
+      "id": "line_color",
+      "label": "Line color",
+      "default": "#121212"
+    },
+    {
+      "type": "header",
+      "content": "Year markers"
+    },
+    {
+      "type": "range",
+      "id": "marker_size",
+      "label": "Marker size",
+      "min": 40,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "color",
+      "id": "marker_color",
+      "label": "Marker background",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "marker_border_color",
+      "label": "Marker border",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "marker_border_width",
+      "label": "Marker border width",
+      "min": 0,
+      "max": 6,
+      "step": 1,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "year_size",
+      "label": "Year size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "year_color",
+      "label": "Year color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Event cards"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Card background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "label": "Card border radius",
+      "min": 0,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "image_radius",
+      "label": "Image border radius",
+      "min": 0,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "event_title_size",
+      "label": "Event title size",
+      "min": 16,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "color",
+      "id": "event_title_color",
+      "label": "Event title color",
+      "default": "#121212"
+    },
+    {
+      "type": "range",
+      "id": "description_size",
+      "label": "Description size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "description_color",
+      "label": "Description color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Event 1"
+    },
+    {
+      "type": "text",
+      "id": "event_1_year",
+      "label": "Year",
+      "default": "1978"
+    },
+    {
+      "type": "text",
+      "id": "event_1_title",
+      "label": "Title",
+      "default": "Manufacturing window blinds components"
+    },
+    {
+      "type": "textarea",
+      "id": "event_1_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_1_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 2"
+    },
+    {
+      "type": "text",
+      "id": "event_2_year",
+      "label": "Year",
+      "default": "2012"
+    },
+    {
+      "type": "text",
+      "id": "event_2_title",
+      "label": "Title",
+      "default": "BON DOPO fashion brand"
+    },
+    {
+      "type": "textarea",
+      "id": "event_2_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_2_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 3"
+    },
+    {
+      "type": "text",
+      "id": "event_3_year",
+      "label": "Year",
+      "default": "2018"
+    },
+    {
+      "type": "text",
+      "id": "event_3_title",
+      "label": "Title",
+      "default": "BON Pergola"
+    },
+    {
+      "type": "textarea",
+      "id": "event_3_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_3_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 4"
+    },
+    {
+      "type": "text",
+      "id": "event_4_year",
+      "label": "Year",
+      "default": "2018"
+    },
+    {
+      "type": "text",
+      "id": "event_4_title",
+      "label": "Title",
+      "default": "Weatherproof Pergola & Awning Pergola V1"
+    },
+    {
+      "type": "textarea",
+      "id": "event_4_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_4_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 5"
+    },
+    {
+      "type": "text",
+      "id": "event_5_year",
+      "label": "Year",
+      "default": "2020"
+    },
+    {
+      "type": "text",
+      "id": "event_5_title",
+      "label": "Title",
+      "default": "Villa Pergola"
+    },
+    {
+      "type": "textarea",
+      "id": "event_5_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_5_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 6"
+    },
+    {
+      "type": "text",
+      "id": "event_6_year",
+      "label": "Year",
+      "default": "2021"
+    },
+    {
+      "type": "text",
+      "id": "event_6_title",
+      "label": "Title",
+      "default": "Weatherproof Pergola V2"
+    },
+    {
+      "type": "textarea",
+      "id": "event_6_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_6_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 7"
+    },
+    {
+      "type": "text",
+      "id": "event_7_year",
+      "label": "Year",
+      "default": "2023"
+    },
+    {
+      "type": "text",
+      "id": "event_7_title",
+      "label": "Title",
+      "default": "Grand Retractable pergola"
+    },
+    {
+      "type": "textarea",
+      "id": "event_7_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_7_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 8"
+    },
+    {
+      "type": "text",
+      "id": "event_8_year",
+      "label": "Year",
+      "default": "2024"
+    },
+    {
+      "type": "text",
+      "id": "event_8_title",
+      "label": "Title",
+      "default": "YODOOK Sheds & BON Livings Furniture"
+    },
+    {
+      "type": "textarea",
+      "id": "event_8_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_8_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Event 9"
+    },
+    {
+      "type": "text",
+      "id": "event_9_year",
+      "label": "Year",
+      "default": "2025"
+    },
+    {
+      "type": "text",
+      "id": "event_9_title",
+      "label": "Title",
+      "default": "Villa Pergola 2.0"
+    },
+    {
+      "type": "textarea",
+      "id": "event_9_description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "event_9_image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#f9f9f9"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Timeline tree"
+    }
+  ]
+}
+{% endschema %}

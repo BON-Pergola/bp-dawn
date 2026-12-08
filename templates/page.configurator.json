@@ -9,9 +9,53 @@
  */
 {
   "sections": {
+    "rich_text_YwPzAW": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ebhDYG": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Custom Pergola 3D Configurator: Design Your Own Louvered Pergola</h2><p>Design a custom pergola in 3D and see it before we build it. Try sizes, layouts, louvers, colors and lighting, then send us your design. We build every custom louvered pergola to your exact size, down to the millimeter, in motorized aluminum. Custom pergolas can be any size you need. It can be U shape, slope shape, roof mount, and many custom shapes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_ebhDYG"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_wU7KAC": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "img {max-width: 100%;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "configurator_NAcM6p": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "1250",
+        "height": "800",
+        "link": "https://sfo3.digitaloceanspaces.com/marevo-vision-pt/BonPergolaCustom/0-1/index.html"
+      }
+    },
     "main": {
       "type": "main-page",
-      "disabled": true,
       "custom_css": [
         "ul {list-style-position: outside;}",
         "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
@@ -21,53 +65,31 @@
         "padding_bottom": 28
       }
     },
-    "rich_text_PHVi8J": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_NBxUHw": {
-          "type": "heading",
-          "settings": {
-            "heading": "Configure Your Custom Pergola",
-            "heading_size": "h1"
-          }
-        },
-        "text_UtefaN": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Use our helpful configuration tool to tell us exactly what you are looking for. We'll follow up with a quote!</p><p>Keep these things in mind:</p><ol><li><strong>Choose your model carefully</strong> (either Villa Pergola 2.0 or Weatherproof), as the options are different for each model.</li><li>Villa Pergola 2.0 has <strong>a maximum size of 13 feet x 19 feet per bay </strong>before additional support posts are added.</li><li>Weatherproof Pergola has <strong>a maximum size of 15 feet x 20 feet per bay </strong>before additional support posts are added. </li><li>The <strong>louver direction</strong> that is on the left top corner of the 3D Rendering will matter on where we will need extra center post.</li><li>Be sure to <strong>double-check all the options you select</strong> so we can give you the most accurate information in your quote.</li><li><strong>AR function </strong>will only work on the mobile device.</li></ol>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_NBxUHw",
-        "text_UtefaN"
-      ],
-      "custom_css": [
-        ".rich-text__blocks {max-width: 100%;}"
-      ],
-      "name": "t:sections.rich-text.presets.name",
+    "custom_liquid_3L9Tb7": {
+      "type": "custom-liquid",
       "settings": {
-        "desktop_content_position": "left",
-        "content_alignment": "left",
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
         "color_scheme": "",
-        "full_width": false,
         "padding_top": 40,
         "padding_bottom": 52
       }
     },
-    "configurator_gcQtcE": {
-      "type": "configurator-new",
-      "name": "Configurator",
+    "custom_liquid_YjaxV6": {
+      "type": "custom-liquid",
       "settings": {
-        "width": "1250",
-        "height": "800",
-        "link": "https://sfo3.digitaloceanspaces.com/marevo-vision-pt/Bon-Pergola/0-27/index.html"
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
       }
     }
   },
   "order": [
+    "rich_text_YwPzAW",
+    "custom_liquid_wU7KAC",
+    "configurator_NAcM6p",
     "main",
-    "rich_text_PHVi8J",
-    "configurator_gcQtcE"
+    "custom_liquid_3L9Tb7",
+    "custom_liquid_YjaxV6"
   ]
 }

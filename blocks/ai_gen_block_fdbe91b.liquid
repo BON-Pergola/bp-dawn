@@ -1,0 +1,483 @@
+{% doc %}
+  @prompt
+    I need a navigation header with two logos. One will be the logo for Bon Pergola (this site) and it will be in full color. The other will the logo for Yodoko Sheds and it will be shown in greyscale. The yodoko sheds logo needs to link to yodokosheds.com, Perfect. But I want the ability to have the logos next to each other on the left side and I need a space to put our contact phone number on the right side. So two logos on the top left and one phone number on the top right with white space in between
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-dual-logo-nav-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    background-color: {{ block.settings.background_color }};
+    padding: {{ block.settings.vertical_padding }}px {{ block.settings.horizontal_padding }}px;
+  }
+
+  .ai-dual-logo-nav__container-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: {{ block.settings.max_width }}px;
+    margin: 0 auto;
+  }
+
+  .ai-dual-logo-nav__logos-group-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: {{ block.settings.logo_gap }}px;
+  }
+
+  .ai-dual-logo-nav__logo-wrapper-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+  }
+
+  .ai-dual-logo-nav__logo-{{ ai_gen_id }} {
+    display: block;
+    max-width: {{ block.settings.bon_logo_width }}px;
+    height: auto;
+  }
+
+  .ai-dual-logo-nav__logo-{{ ai_gen_id }} img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ai-dual-logo-nav__logo-placeholder-{{ ai_gen_id }} {
+    width: {{ block.settings.bon_logo_width }}px;
+    height: 60px;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    position: relative;
+  }
+
+  .ai-dual-logo-nav__logo-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .ai-dual-logo-nav__empty-state-{{ ai_gen_id }} {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .ai-dual-logo-nav__yodoko-link-{{ ai_gen_id }} {
+    display: block;
+    max-width: {{ block.settings.yodoko_logo_width }}px;
+    height: auto;
+  }
+
+  .ai-dual-logo-nav__yodoko-logo-{{ ai_gen_id }} {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: grayscale(100%);
+    opacity: {{ block.settings.yodoko_logo_opacity }};
+    transition: opacity 0.3s ease, filter 0.3s ease;
+  }
+
+  .ai-dual-logo-nav__yodoko-link-{{ ai_gen_id }}:hover .ai-dual-logo-nav__yodoko-logo-{{ ai_gen_id }} {
+    opacity: 1;
+    filter: grayscale({{ block.settings.yodoko_hover_grayscale }}%);
+  }
+
+  .ai-dual-logo-nav__yodoko-placeholder-{{ ai_gen_id }} {
+    width: {{ block.settings.yodoko_logo_width }}px;
+    height: 60px;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    position: relative;
+    filter: grayscale(100%);
+    opacity: {{ block.settings.yodoko_logo_opacity }};
+  }
+
+  .ai-dual-logo-nav__yodoko-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .ai-dual-logo-nav__contact-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ai-dual-logo-nav__phone-link-{{ ai_gen_id }} {
+    color: {{ block.settings.phone_color }};
+    font-size: {{ block.settings.phone_font_size }}px;
+    font-weight: {{ block.settings.phone_font_weight }};
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+  }
+
+  .ai-dual-logo-nav__phone-link-{{ ai_gen_id }}:hover {
+    color: {{ block.settings.phone_hover_color }};
+  }
+
+  .ai-dual-logo-nav__phone-icon-{{ ai_gen_id }} {
+    width: {{ block.settings.phone_icon_size }}px;
+    height: {{ block.settings.phone_icon_size }}px;
+    flex-shrink: 0;
+  }
+
+  .ai-dual-logo-nav__phone-icon-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-dual-logo-nav__container-{{ ai_gen_id }} {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .ai-dual-logo-nav__logos-group-{{ ai_gen_id }} {
+      gap: {{ block.settings.logo_gap | times: 0.7 }}px;
+    }
+
+    .ai-dual-logo-nav__logo-{{ ai_gen_id }} {
+      max-width: {{ block.settings.bon_logo_width | times: 0.7 }}px;
+    }
+
+    .ai-dual-logo-nav__logo-placeholder-{{ ai_gen_id }} {
+      width: {{ block.settings.bon_logo_width | times: 0.7 }}px;
+      height: 48px;
+    }
+
+    .ai-dual-logo-nav__yodoko-link-{{ ai_gen_id }} {
+      max-width: {{ block.settings.yodoko_logo_width | times: 0.7 }}px;
+    }
+
+    .ai-dual-logo-nav__yodoko-placeholder-{{ ai_gen_id }} {
+      width: {{ block.settings.yodoko_logo_width | times: 0.7 }}px;
+      height: 48px;
+    }
+
+    .ai-dual-logo-nav__phone-link-{{ ai_gen_id }} {
+      font-size: {{ block.settings.phone_font_size | times: 0.9 }}px;
+    }
+  }
+{% endstyle %}
+
+<dual-logo-nav-{{ ai_gen_id }} class="ai-dual-logo-nav-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-dual-logo-nav__container-{{ ai_gen_id }}">
+    <div class="ai-dual-logo-nav__logos-group-{{ ai_gen_id }}">
+      <div class="ai-dual-logo-nav__logo-wrapper-{{ ai_gen_id }}">
+        {% if block.settings.bon_logo %}
+          <a href="/" class="ai-dual-logo-nav__logo-{{ ai_gen_id }}">
+            <img
+              src="{{ block.settings.bon_logo | image_url: width: 600 }}"
+              alt="Bon Pergola"
+              loading="lazy"
+              width="{{ block.settings.bon_logo.width }}"
+              height="{{ block.settings.bon_logo.height }}"
+            >
+          </a>
+        {% else %}
+          <div class="ai-dual-logo-nav__logo-placeholder-{{ ai_gen_id }}">
+            {{ 'image' | placeholder_svg_tag }}
+            <div class="ai-dual-logo-nav__empty-state-{{ ai_gen_id }}">
+              Add Bon Pergola logo
+            </div>
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="ai-dual-logo-nav__logo-wrapper-{{ ai_gen_id }}">
+        {% if block.settings.yodoko_logo %}
+          <a
+            href="https://yodokosheds.com"
+            class="ai-dual-logo-nav__yodoko-link-{{ ai_gen_id }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="{{ block.settings.yodoko_logo | image_url: width: 600 }}"
+              alt="Yodoko Sheds"
+              loading="lazy"
+              width="{{ block.settings.yodoko_logo.width }}"
+              height="{{ block.settings.yodoko_logo.height }}"
+              class="ai-dual-logo-nav__yodoko-logo-{{ ai_gen_id }}"
+            >
+          </a>
+        {% else %}
+          <a
+            href="https://yodokosheds.com"
+            class="ai-dual-logo-nav__yodoko-link-{{ ai_gen_id }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="ai-dual-logo-nav__yodoko-placeholder-{{ ai_gen_id }}">
+              {{ 'image' | placeholder_svg_tag }}
+              <div class="ai-dual-logo-nav__empty-state-{{ ai_gen_id }}">
+                Add Yodoko Sheds logo
+              </div>
+            </div>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if block.settings.phone_number != blank %}
+      <div class="ai-dual-logo-nav__contact-{{ ai_gen_id }}">
+        <a href="tel:{{ block.settings.phone_number | replace: ' ', '' | replace: '-', '' | replace: '(', '' | replace: ')', '' }}" class="ai-dual-logo-nav__phone-link-{{ ai_gen_id }}">
+          {% if block.settings.show_phone_icon %}
+            <span class="ai-dual-logo-nav__phone-icon-{{ ai_gen_id }}">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+              </svg>
+            </span>
+          {% endif %}
+          <span>{{ block.settings.phone_number }}</span>
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</dual-logo-nav-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class DualLogoNav{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+      }
+    }
+
+    customElements.define('dual-logo-nav-{{ ai_gen_id }}', DualLogoNav{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Dual logo navigation",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Bon Pergola logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "bon_logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "range",
+      "id": "bon_logo_width",
+      "min": 50,
+      "max": 300,
+      "step": 10,
+      "unit": "px",
+      "label": "Logo width",
+      "default": 150
+    },
+    {
+      "type": "header",
+      "content": "Yodoko Sheds logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "yodoko_logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "range",
+      "id": "yodoko_logo_width",
+      "min": 50,
+      "max": 300,
+      "step": 10,
+      "unit": "px",
+      "label": "Logo width",
+      "default": 150
+    },
+    {
+      "type": "range",
+      "id": "yodoko_logo_opacity",
+      "min": 0,
+      "max": 1,
+      "step": 0.1,
+      "label": "Grayscale opacity",
+      "default": 0.7
+    },
+    {
+      "type": "range",
+      "id": "yodoko_hover_grayscale",
+      "min": 0,
+      "max": 100,
+      "step": 10,
+      "unit": "%",
+      "label": "Hover grayscale",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "logo_gap",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Space between logos",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Contact phone"
+    },
+    {
+      "type": "text",
+      "id": "phone_number",
+      "label": "Phone number",
+      "default": "(555) 123-4567"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_phone_icon",
+      "label": "Show phone icon",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "phone_font_size",
+      "min": 12,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "Font size",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "phone_font_weight",
+      "label": "Font weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "500"
+    },
+    {
+      "type": "range",
+      "id": "phone_icon_size",
+      "min": 16,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Icon size",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "phone_color",
+      "label": "Phone color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "phone_hover_color",
+      "label": "Phone hover color",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "min": 800,
+      "max": 1600,
+      "step": 100,
+      "unit": "px",
+      "label": "Max container width",
+      "default": 1200
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "vertical_padding",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Vertical padding",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "horizontal_padding",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Horizontal padding",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Dual logo navigation"
+    }
+  ]
+}
+{% endschema %}

@@ -8,15 +8,7 @@
     <link rel="canonical" href="{{ canonical_url }}">
 
     <script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"97039302", enableAutoSpaTracking: true};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");</script>
-    <!-- Google Ads gtag START -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-681206722"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-681206722', {'send_page_view': false});
-    </script>
-    <!-- Google Ads gtag END -->
+
 
     <!-- Logical Position Search Console tag -->
     <meta name="google-site-verification" content="_E14s8qJs9VOmtph8aGilBRYXV-1mO7KDs1QkToplhg" />
@@ -29,7 +21,16 @@
       <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
     {%- endunless -%}
 
-    {%- comment smartseo_integration_begin_meta_data -%}<title>
+
+{% if metaobject.seo_title.value != blank %}
+  <title>{{ metaobject.seo_title.value }}</title>
+{% endif %}
+
+{% if metaobject.seo_meta_description.value != blank %}
+  <meta name="description" content="{{ metaobject.seo_meta_description.value | escape }}">
+{% endif %}
+    {%- comment smartseo_integration_begin_meta_data -%}
+    <title>
       {{ page_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
@@ -37,10 +38,67 @@
     </title>{%- endcomment smartseo_integration_end_meta_data -%}
 
     {% if page_description %}
-      {%- comment smartseo_integration_begin_meta_data -%}<meta name="description" content="{{ page_description | escape }}">{%- endcomment smartseo_integration_end_meta_data -%}
+    {%- comment smartseo_integration_begin_meta_data -%}<meta name="description" content="{{ page_description | escape }}">{%- endcomment smartseo_integration_end_meta_data -%}
     {% endif %}
 
-    {% render 'meta-tags' %}
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "BON Pergola",
+  "image": "https://www.bonpergola.com/cdn/shop/files/BON_PERGOLA_logo_2022_298a31d5-1e35-4d2a-bfb8-0f662e6d2ccd.png",
+  "url": "https://www.bonpergola.com/",
+  "description": "BON Pergola is a leading manufacturer of modern motorized louver pergola kits, delivering premium outdoor living solutions directly from our factory to customers across the United States. Designed in California and built with precision, our luxury aluminum pergolas combine contemporary style, exceptional durability, and advanced technology to transform patios, backyards, pool areas, and outdoor entertainment spaces into elegant villa-inspired retreats. We specialize in custom size pergolas tailored to meet the unique requirements of each project, ensuring a perfect fit for residential and commercial applications. Featuring motorized louver roof systems, integrated LED lighting, and smart home compatibility, our pergolas provide year round comfort and protection in all weather conditions. As a truly factory direct company, BON Pergola manages its own manufacturing, production, warehousing, and customer support teams, allowing us to maintain strict quality standards while offering competitive pricing and fast nationwide shipping from California. Our experienced team also provides real time troubleshooting and professional support, ensuring a seamless experience from purchase to installation.",
+  "telephone": "+1-949-716-3678",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2781 Dow Ave.",
+    "addressLocality": "Tustin",
+    "addressRegion": "CA",
+    "postalCode": "92780",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.711621,
+    "longitude": -117.8077643
+  },
+  "sameAs": [
+    "https://www.facebook.com/BonPergolas",
+    "https://www.instagram.com/bonpergola",
+    "https://www.youtube.com/@BONgroup",
+    "https://www.linkedin.com/company/bonpergola/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineStore",
+  "name": "BON Pergola",
+  "alternateName": "BON Pergola",
+  "url": "https://www.bonpergola.com/",
+  "logo": "https://www.bonpergola.com/cdn/shop/files/BON_PERGOLA_logo_2022_298a31d5-1e35-4d2a-bfb8-0f662e6d2ccd.png",
+  "description": "BON Pergola is a California based Pergola manufacturing company specializing in premium motorized louver pergola kits and custom aluminum pergolas for residential and commercial outdoor spaces. As a true factory direct manufacturer, BON Pergola oversees every stage of production, from engineering and manufacturing to warehousing and customer support, ensuring exceptional quality and competitive pricing. Our modern pergola systems feature motorized adjustable louvers, integrated LED lighting, smart home compatibility, and custom sizing options, allowing homeowners to create luxurious outdoor living environments with year round weather protection. With fast shipping from California and dedicated real time technical assistance, BON Pergola delivers innovative outdoor solutions across the United States.",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-949-716-3678",
+    "contactType": "customer service",
+    "areaServed": "US",
+    "availableLanguage": "en"
+  },
+  "sameAs": [
+    "https://www.facebook.com/BonPergolas",
+    "https://www.instagram.com/bonpergola",
+    "https://www.youtube.com/@BONgroup",
+    "https://www.linkedin.com/company/bonpergola/"
+  ]
+}
+</script>
+
+  {% render 'meta-tags' %}
+
 
     <script src="{{ 'constants.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'pubsub.js' | asset_url }}" defer="defer"></script>
@@ -311,8 +369,11 @@
       }
     </script>
 
-
-    
+    {{ 'bon-mobile.css' | asset_url | stylesheet_tag }}
+    <script type="text/javascript">
+(function(a,b,c,d,e,f,g){e['ire_o']=c;e[c]=e[c]||function(){(e[c].a=e[c].a||[]).push(arguments)};f=d.createElement(b);g=d.getElementsByTagName(b)[0];f.async=1;f.src=a;g.parentNode.insertBefore(f,g);})('https://utt.impactcdn.com/A7252738-b007-4351-8016-832372df883e1.js','script','ire',document,window);
+ire('identify', {customerid: '', customeremail: ''});
+</script>
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
@@ -390,27 +451,13 @@
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
 
-    <script type="text/javascript" src="//cdn.callrail.com/companies/598775761/5ce655f32d17adf8b96b/12/swap.js"></script> 
-    <!-- LP Event Tracking START -->
-    <script>
-      setTimeout(function () {
-        if (window.location.pathname.indexOf('/request-for-quote') != -1) {
-        window.addEventListener('message', function customQuoteTrk(e) {
-          if (customQuoteTrk && e.data && e.data == '{\"SubmittedFormId\":17655}') {
-            gtag('event', 'custom_quote_submit');
-            fbq('track', 'Lead');
-            window.uetq = window.uetq || [];
-            window.uetq.push('event', 'custom_quote_submit');
-            this.removeEventListener('message', customQuoteTrk);
-          }
-        })
-      }
-      }, 1500);
-    </script>
-    <!-- LP Event Tracking END -->
 
-     <script src="https://s3.eu-central-1.amazonaws.com/marevo.vision/RelevantProjects/webAR/Marevo-OM/bon-pergola-v2/script-for-cart/shopify-add-cart-bon-pergola.js" ></script>
-    
+    {% comment %}{% render 'search-modal' %}{% endcomment %}
+        {{ 'bon-mobile-gallery.js' | asset_url | script_tag }}
+    {% render 'mobile-sticky-cta' %}
+
+    <script type="text/javascript" src="//cdn.callrail.com/companies/598775761/5ce655f32d17adf8b96b/12/swap.js" defer></script>
 
   </body>
 </html>
+
