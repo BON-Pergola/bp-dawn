@@ -1,0 +1,204 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_RcAb8U": {
+      "type": "rich-text",
+      "blocks": {
+        "text_NFhQBQ": {
+          "type": "text",
+          "source": "{{ metaobject }}",
+          "settings": {
+            "text": "<h1>Installation Guides:<br/>{{ metaobject.name.value }} </h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_NFhQBQ"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_AQjDFf": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xhj6UJ": {
+          "type": "column",
+          "repeater": "{{ metaobject.items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "<p>{{ block.repeater.video_main.value.video_embed.value }}</p>",
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_xhj6UJ"
+      ],
+      "custom_css": [
+        ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
+        ".rte iframe {aspect-ratio: 16 / 9; width: 100%;}",
+        ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
+        "@media screen and (min-width: 750px) {h3 {font-size: 2.25rem; margin-bottom: 2rem; }}",
+        ".rte {margin-top: auto;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_liquid_7pWc7L": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_UET98h": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{% if metaobject.content == blank %}\n{% style %}\n  #shopify-section-{{ section.id }} {\ndisplay: none;\n  }\n{% endstyle %}\n{% endif %}"
+          }
+        }
+      },
+      "block_order": [
+        "column_UET98h"
+      ],
+      "custom_css": [
+        ".title-wrapper-with-link {justify-content: center;}"
+      ],
+      "settings": {
+        "title": "Minor Modifications",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "multirow_TgyApM": {
+      "type": "multirow",
+      "blocks": {
+        "row_aUwhkT": {
+          "type": "row",
+          "repeater": "{{ metaobject.content.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "caption": "",
+            "heading": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_aUwhkT"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "scheme-4",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_BFyCRy": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless metaobject.accessory_variants.value == blank %}\n<div class=\"page-width center\">\n<h2>Accessories</h2>\n</div>\n{% endunless %}",
+        "color_scheme": "scheme-4",
+        "padding_top": 20,
+        "padding_bottom": 4
+      }
+    },
+    "multicolumn_tN7XEC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_PWHGxe": {
+          "type": "column",
+          "repeater": "{{ metaobject.accessory_variants.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_PWHGxe"
+      ],
+      "custom_css": [
+        ".multicolumn-list__item--empty > * {background: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 4,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "rich_text_RcAb8U",
+    "multicolumn_AQjDFf",
+    "multicolumn_liquid_7pWc7L",
+    "multirow_TgyApM",
+    "custom_liquid_BFyCRy",
+    "multicolumn_tN7XEC"
+  ]
+}

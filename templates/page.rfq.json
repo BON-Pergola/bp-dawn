@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_qqTXRk": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_iyXxfb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Design your perfect pergola",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iyXxfb"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/bp-rfq-page-banner.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "rich_text_DhBFkM": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Y7KePB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your outdoor haven should meet your exact specifications. Work with the experienced Bon Pergola team to bring your plans to life. </p><p>Questions? Give us a call.</p>"
+          }
+        },
+        "button_yTMUXM": {
+          "type": "button",
+          "settings": {
+            "button_label": "(949) 716-3678",
+            "button_link": "tel:+19497163678",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        },
+        "text_z7aRNd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you know what you're looking for get started with our request a quote form. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Y7KePB",
+        "button_yTMUXM",
+        "text_z7aRNd"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_FNhdGm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_cwwMr4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Request for Quote - Custom Pergola",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_cwwMr4"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "172728365813d3aec4": {
+      "type": "apps",
+      "blocks": {
+        "pify_form_builder_contact_form_app_form_ytYEqc": {
+          "type": "shopify://apps/pify-form-builder-contact-form/blocks/app-form/0b1d894b-0f30-4027-8d73-7171ce29b1be",
+          "settings": {
+            "form_code": "<!--pifyform-start-->\n<style>.pifyform.formloading iframe{visibility: hidden !important;} .pifyform.formloading{background-image: url(https://form-builder.pifyapp.com/assets/images/loading.gif?v=4.6);background-position: center 30px;background-size: 30px 30px;background-repeat: no-repeat;}</style>\n<div id=\"pifyform-17655\" class=\"pifyform\" style=\"margin:10px 0;\">\n<script charset=\"UTF-8\" defer>document.getElementById(\"pifyform-17655\").classList.add(\"formloading\");(function(h){function n(a){return null===a?null:a.scrollHeight>a.clientHeight?a:n(a.parentNode)}function t(b){if(b.data && typeof(b.data)==\"string\"){var f =null;try{f=JSON.parse(b.data);}catch(e){}if(f!=null&&f.height!=undefined){if(f.formId==undefined){d.style.height=f.height+\"px\"}else if(\"pifyform-\"+f.formId==d.id){d.style.height=f.height+\"px\"} }if(f!=null&&f.redirect!=undefined&&f.redirect!=\"\"){window.location.href=f.redirect;}if(f!=null&&f.retsetHeight!=undefined&&f.retsetHeight){d.style.height=\"520px\";window.location.href=\"#pifyform-17655\";}if(document.getElementsByClassName('lazyframe').length>0){var lazyframe=document.getElementsByClassName('lazyframe')[0];lazyframe.style.height=\"100%\";lazyframe.removeAttribute(\"data-ratio\");lazyframe.parentNode.style.overflow='hidden'} if(f!=null&&f.getter){b={};var f=[].concat(f.getter),k,h=f.length,m,c,g,e;for(k=0;k<h;k++){m=k;c=f[k]||{};c.n&&(m=c.n);g=null;try{switch(c.t){case \"window\":e=window;break;case \"scrollParent\":e=n(a)||window;break;default:e=a}if(c.e)if(\"rect\"===c.v){g={};var l=e.getBoundingClientRect();g={top:l.top,left:l.left,width:l.width,height:l.height} }else g=e[c.v].apply(e,[].concat(c.e))||!0;else c.s?(e[c.v]=c.s,g=!0):g=e[c.v]||!1}catch(u){}b[m]=g}b.innerState=!p&&!q;a.contentWindow.postMessage(JSON.stringify({queryRes:b}),\"*\")} } }var d = document.getElementById(\"pifyform-17655\");var a = document.createElement(\"iframe\");d.style.overflowY=\"auto\";d.style.overflowX=\"hidden\";var p=d.style.height&&\"auto\"!==d.style.height,q=\"absolute\"===d.style.position||window.getComputedStyle&&\"absolute\"===window.getComputedStyle(d,null).getPropertyValue(\"position\")||d.currentStyle&&\"absolute\"===d.currentStyle.position;h.addEventListener&&h.addEventListener(\"message\",t,!1);a.src=\"https://form-builder-dn.pifyapp.com/form/s/17655\";a.id=\"form-iframe-17655\";a.onload=function(){document.getElementById(\"pifyform-17655\").classList.remove(\"formloading\");a.contentWindow.postMessage(JSON.stringify({parentUrl: window.location.href}), \"*\");};a.frameBorder=0;a.scrolling=\"no\";a.style.display=\"block\";a.style.minWidth=\"100%\";a.style.width=\"100px\";a.style.height=\"100%\";a.style.border=\"none\";a.style.overflow=\"auto\";setTimeout(function(){if(!document.getElementById(\"form-iframe-17655\")){d.appendChild(a);} },50);})(window);</script>\n</div>\n<!--pifyform-end-->"
+          }
+        }
+      },
+      "block_order": [
+        "pify_form_builder_contact_form_app_form_ytYEqc"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_eNkMCj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gDJ7Mp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find Inspiration",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gDJ7Mp"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_Jpt8AB": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> <div class=\"wdt_gallery\" gallery_id=\"931\"></div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_qqTXRk",
+    "rich_text_DhBFkM",
+    "rich_text_FNhdGm",
+    "172728365813d3aec4",
+    "rich_text_eNkMCj",
+    "custom_liquid_Jpt8AB"
+  ]
+}

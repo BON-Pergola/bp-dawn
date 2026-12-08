@@ -1,25 +1,115 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "main-page",
+      "custom_css": [
+        "h1 {margin-bottom: 0;}"
+      ],
       "settings": {
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 0
       }
     },
-    "form": {
-      "type": "contact-form",
+    "multicolumn_liquid_M4LNqx": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_YxgtqU": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width--narrow\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}"
+          }
+        }
+      },
+      "block_order": [
+        "column_YxgtqU"
+      ],
       "settings": {
-        "heading": "",
+        "title": "",
         "heading_size": "h1",
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn_liquid_xXUXFJ": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_aLYBch": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_b6502fb7-8bf1-40d3-8d89-77aee5200e4e.png",
+            "title": "",
+            "text": "<p>Speak to a real pergola expert today! Questions are never too small or too big. We are ready to help!</p><p><strong>Question for pergola:<br/></strong>Connect@bonpergola.com</p><p><strong>Customer Service:<br/></strong>Hello@bonpergola.com</p><p><strong>Phone: <br/></strong>949-716-3678</p>",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": ""
+          }
+        },
+        "column_YBRCKt": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{% assign api_key = \"AIzaSyDpmLltPZjeh5BMbcJHfxyvPSxH9oZEt_k\"\n%}\n<iframe\n  width=\"450\"\n  height=\"250\"\n  frameborder=\"0\" style=\"border:0\"\n  referrerpolicy=\"no-referrer-when-downgrade\"\n  src=\"https://www.google.com/maps/embed/v1/place?key={{ api_key }}&q={{ shop.address | format_address | strip_html }}&zoom=15\"\n  allowfullscreen>\n</iframe>"
+          }
+        }
+      },
+      "block_order": [
+        "column_aLYBch",
+        "column_YBRCKt"
+      ],
+      "custom_css": [
+        "iframe {width: 100%; height: 100%;}",
+        ".multicolumn-list p {margin: revert;}"
+      ],
+      "settings": {
+        "title": "Talk to us",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 20,
         "padding_bottom": 36
       }
     }
   },
   "order": [
     "main",
-    "form"
+    "multicolumn_liquid_M4LNqx",
+    "multicolumn_liquid_xXUXFJ"
   ]
 }

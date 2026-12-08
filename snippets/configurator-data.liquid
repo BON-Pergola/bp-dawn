@@ -1,0 +1,120 @@
+{%- comment -%}
+  Outputs <script type="application/json" id="ConfiguratorData-{{ product.id }}"> with
+  the color/size data the external BonPergola 3D configurator reads.
+
+  Reads variant metafields (namespace "configurator"):
+    frame, louver  - metaobject_reference -> pergola_color
+    length_ft, width_ft, length_in, width_in, mount - single line text
+
+  Also reads variant metafield custom.delivery_status - single line text.
+
+  and resolves frame/louver into the referenced pergola_color metaobject's
+  name / hex / texture / textureicon fields, deduplicated across the
+  product's variants. Field values are read directly off the metaobject
+  (ref.name, ref.hex, ref.texture.value, ref.textureicon.value) rather than
+  via ref.fields.*.value - this metaobject's fields render inline, not under
+  a .fields collection. The handle lives under ref.system.handle (ref.handle
+  is not set on this object).
+
+  Accepts: product
+{%- endcomment -%}
+
+{%- liquid
+  assign color_handles = '' | split: ','
+  assign color_json_entries = '' | split: ','
+  assign variant_json_entries = '' | split: ','
+
+  for variant in product.variants
+    assign frame_ref = variant.metafields.configurator.frame.value
+    assign louver_ref = variant.metafields.configurator.louver.value
+    assign length_ft = variant.metafields.configurator.length_ft.value
+    assign width_ft = variant.metafields.configurator.width_ft.value
+    assign length_in = variant.metafields.configurator.length_in.value
+    assign width_in = variant.metafields.configurator.width_in.value
+    assign mount = variant.metafields.configurator.mount.value
+    assign delivery_status = variant.metafields.custom.delivery_status.value
+
+    if frame_ref == blank and louver_ref == blank and length_ft == blank and width_ft == blank and length_in == blank and width_in == blank and mount == blank and delivery_status == blank
+      continue
+    endif
+
+    assign id_json = variant.id | json
+    assign frame_key_json = frame_ref.system.handle | json
+    assign louver_key_json = louver_ref.system.handle | json
+    assign length_ft_json = length_ft | json
+    assign width_ft_json = width_ft | json
+    assign length_in_json = length_in | json
+    assign width_in_json = width_in | json
+    assign mount_json = mount | json
+    assign delivery_status_json = delivery_status | json
+
+    assign variant_json = '{"id":' | append: id_json
+    assign variant_json = variant_json | append: ',"frame":' | append: frame_key_json
+    assign variant_json = variant_json | append: ',"louver":' | append: louver_key_json
+    assign variant_json = variant_json | append: ',"length_ft":' | append: length_ft_json
+    assign variant_json = variant_json | append: ',"width_ft":' | append: width_ft_json
+    assign variant_json = variant_json | append: ',"length_in":' | append: length_in_json
+    assign variant_json = variant_json | append: ',"width_in":' | append: width_in_json
+    assign variant_json = variant_json | append: ',"mount":' | append: mount_json
+    assign variant_json = variant_json | append: ',"delivery_status":' | append: delivery_status_json
+    assign variant_json = variant_json | append: '}'
+
+    assign variant_json_array = variant_json | split: '||'
+    assign variant_json_entries = variant_json_entries | concat: variant_json_array
+
+    unless frame_ref == blank or color_handles contains frame_ref.system.handle
+      assign key_json = frame_ref.system.handle | json
+      assign name_json = frame_ref.name | json
+      assign hex_json = frame_ref.hex | append: '' | json
+      assign texture_json = frame_ref.texture.value | file_url | json
+      assign texture_icon_json = frame_ref.textureicon.value | file_url | json
+
+      assign color_json = '{"key":' | append: key_json
+      assign color_json = color_json | append: ',"name":' | append: name_json
+      assign color_json = color_json | append: ',"hex":' | append: hex_json
+      assign color_json = color_json | append: ',"texture":' | append: texture_json
+      assign color_json = color_json | append: ',"textureIcon":' | append: texture_icon_json
+      assign color_json = color_json | append: '}'
+
+      assign color_json_array = color_json | split: '||'
+      assign color_json_entries = color_json_entries | concat: color_json_array
+
+      assign new_handle = frame_ref.system.handle | split: ','
+      assign color_handles = color_handles | concat: new_handle
+    endunless
+
+    unless louver_ref == blank or color_handles contains louver_ref.system.handle
+      assign key_json = louver_ref.system.handle | json
+      assign name_json = louver_ref.name | json
+      assign hex_json = louver_ref.hex | append: '' | json
+      assign texture_json = louver_ref.texture.value | file_url | json
+      assign texture_icon_json = louver_ref.textureicon.value | file_url | json
+
+      assign color_json = '{"key":' | append: key_json
+      assign color_json = color_json | append: ',"name":' | append: name_json
+      assign color_json = color_json | append: ',"hex":' | append: hex_json
+      assign color_json = color_json | append: ',"texture":' | append: texture_json
+      assign color_json = color_json | append: ',"textureIcon":' | append: texture_icon_json
+      assign color_json = color_json | append: '}'
+
+      assign color_json_array = color_json | split: '||'
+      assign color_json_entries = color_json_entries | concat: color_json_array
+
+      assign new_handle = louver_ref.system.handle | split: ','
+      assign color_handles = color_handles | concat: new_handle
+    endunless
+  endfor
+
+  assign colors_json = color_json_entries | join: ','
+  assign colors_json = '[' | append: colors_json | append: ']'
+
+  assign variants_json = variant_json_entries | join: ','
+  assign variants_json = '[' | append: variants_json | append: ']'
+
+  assign configurator_json = '{"colors":' | append: colors_json | append: ',"variants":' | append: variants_json | append: '}'
+  assign configurator_json = configurator_json | replace: '</', '<\/'
+-%}
+
+{%- if variant_json_entries.size > 0 -%}
+  <script type="application/json" id="ConfiguratorData-{{ product.id }}">{{ configurator_json }}</script>
+{%- endif -%}

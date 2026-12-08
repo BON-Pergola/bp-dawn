@@ -1,11 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "banner": {
       "type": "main-collection-banner",
+      "disabled": true,
       "settings": {
-        "show_collection_description": true,
-        "show_collection_image": false,
+        "show_collection_description": false,
+        "show_collection_image": true,
         "color_scheme": "scheme-1"
+      }
+    },
+    "custom_liquid_FwjbAm": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% if collection.image == blank %}\n{% assign class = \"page-width\" %}\n{% else %}\n{% assign class= \"visually-hidden\" %}\n{% endif %}\n<h1 class=\"{{ class }}\">\n{{ collection.title }} </h1>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_c6Xj9E": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_NBhTwt": {
+          "type": "heading",
+          "settings": {
+            "heading": "{{ collection.title }}",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NBhTwt"
+      ],
+      "custom_css": [
+        ".banner:has(.placeholder) {display: none;}"
+      ],
+      "settings": {
+        "image": "{{ collection.image }}",
+        "image_overlay_opacity": 30,
+        "image_height": "small",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
       }
     },
     "product-grid": {
@@ -13,20 +63,48 @@
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
+        "color_scheme": "",
         "image_ratio": "adapt",
+        "image_shape": "default",
         "show_secondary_image": false,
         "show_vendor": false,
         "show_rating": false,
+        "quick_add": "none",
         "enable_filtering": true,
+        "filter_type": "horizontal",
         "enable_sorting": true,
         "columns_mobile": "2",
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "custom_liquid_VrbBen": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"page-width rte\">\n{{ collection.description }}</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_JdMFMn": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% for product in collection.products %}\n{% for variant in product.variants %}\n{{ product.title }} | {{ variant.title }}\n<br>\n{% endfor %}\n{% endfor %}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "banner",
-    "product-grid"
+    "custom_liquid_FwjbAm",
+    "image_banner_c6Xj9E",
+    "product-grid",
+    "custom_liquid_VrbBen",
+    "custom_liquid_JdMFMn"
   ]
 }

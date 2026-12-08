@@ -1,0 +1,225 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_N9NxXJ": {
+      "type": "rich-text",
+      "blocks": {
+        "text_zbt9LJ": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>{{ metaobject.title.value }}</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_zbt9LJ"
+      ],
+      "custom_css": [
+        ".rich-text__blocks {max-width: unset;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "slideshow_Vy4PqB": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_KP3WBp": {
+          "type": "slide",
+          "repeater": "{{ metaobject.slideshow_images.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_KP3WBp"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "rich_text_xgNjRW": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_rxYHQb": {
+          "type": "heading",
+          "settings": {
+            "heading": "{{ metaobject.title.value }}",
+            "heading_size": "h2"
+          }
+        },
+        "text_mVy3Ry": {
+          "type": "text",
+          "settings": {
+            "text": "{{ metaobject.description | metafield_tag }}"
+          }
+        },
+        "button_Xk6eUp": {
+          "type": "button",
+          "settings": {
+            "button_label": "Customize now",
+            "button_link": "shopify://pages/request-for-quote",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rxYHQb",
+        "text_mVy3Ry",
+        "button_Xk6eUp"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multirow_BX6wGj": {
+      "type": "multirow",
+      "blocks": {
+        "row_tqfqf8": {
+          "type": "row",
+          "repeater": "{{ metaobject.features.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "caption": "",
+            "heading": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "button_label": "Customize now",
+            "button_link": "shopify://pages/request-for-quote"
+          }
+        }
+      },
+      "block_order": [
+        "row_tqfqf8"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.grid:not([class*=\"reverse\"]) .content-container {padding: 2rem 0 2rem 4rem; } .grid[class*=\"reverse\"] .content-container {padding: 2rem 4rem 2rem 0; } img {object-fit: contain; border-radius: inherit; } .multirow__inner {row-gap: 8rem; }}",
+        ".rte ul {list-style-position: outside;}"
+      ],
+      "settings": {
+        "image_height": "small",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_UnQC3z": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{{ 'video-section.css' | asset_url | stylesheet_tag }}\n{{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}\n\n{% assign video_id = metaobject.video.value.video_url | split: \"?v=\" | last %}\n\n{% unless video_id == null %}\n<div class=\"video-section isolate\">\n    <deferred-media\n      class=\"video-section__media deferred-media gradient global-media-settings global-media-settings--full-width\"\n      data-media-id=\"{{ video_id }}\">\n<iframe src=\"https://www.youtube.com/embed/{{ video_id }}?autoplay=1&mute=1&controls=0&loop=1&playlist={{ video_id }}&fs=0&iv_load_policy=3&rel=0\"\nclass=\"js-youtube\"       allow=\"autoplay; encrypted-media\"\nallowfullscreen\ntitle=\"{{ metaobject.title }}\"\n></iframe>\n</deferred-media>\n</div>\n{% endunless %}",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_6ar6jc": {
+      "type": "rich-text",
+      "blocks": {
+        "text_z9zdUR": {
+          "type": "text",
+          "settings": {
+            "text": "{{ metaobject.lead_time_alert | metafield_tag }}"
+          }
+        },
+        "button_wDT7tw": {
+          "type": "button",
+          "settings": {
+            "button_label": "Go custom",
+            "button_link": "shopify://pages/request-for-quote",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_z9zdUR",
+        "button_wDT7tw"
+      ],
+      "custom_css": [
+        ".metafield-rich_text_field {font-size: 3rem; text-wrap: balance;}",
+        ".rich-text__blocks {max-width: unset;}",
+        ".isolate:not(:has(.metafield-rich_text_field)) {display: none;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-13571ba9-2397-4f48-b908-508c2066649c",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_Gg8Rg4": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ metaobject.gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "rich_text_N9NxXJ",
+    "slideshow_Vy4PqB",
+    "rich_text_xgNjRW",
+    "multirow_BX6wGj",
+    "custom_liquid_UnQC3z",
+    "rich_text_6ar6jc",
+    "custom_liquid_Gg8Rg4"
+  ]
+}

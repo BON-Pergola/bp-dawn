@@ -1,0 +1,430 @@
+{% doc %}
+  @prompt
+    I need a navigation header with two logos. One will be the logo for Bon Pergola (this site) and it will be in full color. The other will the logo for Yodoko Sheds and it will be shown in greyscale. The yodoko sheds logo needs to link to yodokosheds.com, Perfect. But I want the ability to have the logos next to each other on the left side and I need a space to put our contact phone number on the right side. So two logos on the top left and one phone number on the top right with white space in between
+    
+    But make it looks like a bookmark
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-bookmark-header-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    position: relative;
+    padding-bottom: {{ block.settings.bookmark_depth }}px;
+  }
+
+  .ai-bookmark-header__container-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: {{ block.settings.background_color }};
+    padding: {{ block.settings.vertical_padding }}px {{ block.settings.horizontal_padding }}px;
+    position: relative;
+    border-radius: {{ block.settings.border_radius }}px {{ block.settings.border_radius }}px 0 0;
+  }
+
+  .ai-bookmark-header__container-{{ ai_gen_id }}::after {
+    content: '';
+    position: absolute;
+    bottom: -{{ block.settings.bookmark_depth }}px;
+    left: 0;
+    right: 0;
+    height: {{ block.settings.bookmark_depth }}px;
+    background: linear-gradient(
+      to bottom right,
+      {{ block.settings.background_color }} 0%,
+      {{ block.settings.background_color }} calc(50% - {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px),
+      transparent calc(50% - {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px),
+      transparent calc(50% + {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px),
+      {{ block.settings.background_color }} calc(50% + {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px),
+      {{ block.settings.background_color }} 100%
+    );
+    clip-path: polygon(
+      0 0,
+      calc(50% - {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px) 0,
+      50% 100%,
+      calc(50% + {{ block.settings.bookmark_notch_width | divided_by: 2.0 }}px) 0,
+      100% 0,
+      100% 100%,
+      0 100%
+    );
+  }
+
+  .ai-bookmark-header__logos-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: {{ block.settings.logo_spacing }}px;
+  }
+
+  .ai-bookmark-header__logo-wrapper-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+  }
+
+  .ai-bookmark-header__logo-{{ ai_gen_id }} {
+    max-height: {{ block.settings.logo_height }}px;
+    width: auto;
+    display: block;
+  }
+
+  .ai-bookmark-header__logo-{{ ai_gen_id }}--grayscale {
+    filter: grayscale(100%);
+    opacity: {{ block.settings.grayscale_opacity }};
+    transition: filter 0.3s ease, opacity 0.3s ease;
+  }
+
+  .ai-bookmark-header__logo-{{ ai_gen_id }}--grayscale:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+  }
+
+  .ai-bookmark-header__logo-placeholder-{{ ai_gen_id }} {
+    width: {{ block.settings.logo_height | times: 2 }}px;
+    height: {{ block.settings.logo_height }}px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+  }
+
+  .ai-bookmark-header__logo-placeholder-{{ ai_gen_id }} svg {
+    width: 50%;
+    height: 50%;
+    opacity: 0.3;
+  }
+
+  .ai-bookmark-header__contact-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: {{ block.settings.phone_color }};
+    font-size: {{ block.settings.phone_size }}px;
+    font-weight: {{ block.settings.phone_weight }};
+    text-decoration: none;
+  }
+
+  .ai-bookmark-header__phone-icon-{{ ai_gen_id }} {
+    width: {{ block.settings.phone_size | times: 1.2 }}px;
+    height: {{ block.settings.phone_size | times: 1.2 }}px;
+    flex-shrink: 0;
+  }
+
+  .ai-bookmark-header__phone-icon-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-bookmark-header__container-{{ ai_gen_id }} {
+      flex-direction: column;
+      gap: {{ block.settings.mobile_gap }}px;
+      align-items: flex-start;
+    }
+
+    .ai-bookmark-header__logos-{{ ai_gen_id }} {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    .ai-bookmark-header__contact-{{ ai_gen_id }} {
+      width: 100%;
+    }
+
+    .ai-bookmark-header__logo-{{ ai_gen_id }} {
+      max-height: {{ block.settings.logo_height | times: 0.8 }}px;
+    }
+
+    .ai-bookmark-header__phone-icon-{{ ai_gen_id }} {
+      width: {{ block.settings.phone_size | times: 1.0 }}px;
+      height: {{ block.settings.phone_size | times: 1.0 }}px;
+    }
+
+    .ai-bookmark-header__contact-{{ ai_gen_id }} {
+      font-size: {{ block.settings.phone_size | times: 0.9 }}px;
+    }
+  }
+{% endstyle %}
+
+<bookmark-header-{{ ai_gen_id }} class="ai-bookmark-header-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-bookmark-header__container-{{ ai_gen_id }}">
+    <div class="ai-bookmark-header__logos-{{ ai_gen_id }}">
+      <div class="ai-bookmark-header__logo-wrapper-{{ ai_gen_id }}">
+        {% if block.settings.bon_pergola_logo %}
+          <img
+            src="{{ block.settings.bon_pergola_logo | image_url: width: 600 }}"
+            alt="Bon Pergola"
+            class="ai-bookmark-header__logo-{{ ai_gen_id }}"
+            width="{{ block.settings.bon_pergola_logo.width }}"
+            height="{{ block.settings.bon_pergola_logo.height }}"
+            loading="lazy"
+          >
+        {% else %}
+          <div class="ai-bookmark-header__logo-placeholder-{{ ai_gen_id }}">
+            {{ 'image' | placeholder_svg_tag }}
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="ai-bookmark-header__logo-wrapper-{{ ai_gen_id }}">
+        {% if block.settings.yodoko_logo %}
+          <a href="{{ block.settings.yodoko_link }}" target="_blank" rel="noopener noreferrer">
+            <img
+              src="{{ block.settings.yodoko_logo | image_url: width: 600 }}"
+              alt="Yodoko Sheds"
+              class="ai-bookmark-header__logo-{{ ai_gen_id }} ai-bookmark-header__logo-{{ ai_gen_id }}--grayscale"
+              width="{{ block.settings.yodoko_logo.width }}"
+              height="{{ block.settings.yodoko_logo.height }}"
+              loading="lazy"
+            >
+          </a>
+        {% else %}
+          <div class="ai-bookmark-header__logo-placeholder-{{ ai_gen_id }}">
+            {{ 'image' | placeholder_svg_tag }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if block.settings.phone_number != blank %}
+      <a href="tel:{{ block.settings.phone_number | replace: ' ', '' | replace: '-', '' | replace: '(', '' | replace: ')', '' }}" class="ai-bookmark-header__contact-{{ ai_gen_id }}">
+        {% if block.settings.show_phone_icon %}
+          <span class="ai-bookmark-header__phone-icon-{{ ai_gen_id }}">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+          </span>
+        {% endif %}
+        <span>{{ block.settings.phone_number }}</span>
+      </a>
+    {% endif %}
+  </div>
+</bookmark-header-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class BookmarkHeader{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+      }
+    }
+
+    customElements.define('bookmark-header-{{ ai_gen_id }}', BookmarkHeader{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Bookmark header",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Bon Pergola logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "bon_pergola_logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "header",
+      "content": "Yodoko Sheds logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "yodoko_logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "text",
+      "id": "yodoko_link",
+      "label": "Link URL",
+      "default": "https://yodokosheds.com"
+    },
+    {
+      "type": "range",
+      "id": "grayscale_opacity",
+      "label": "Grayscale opacity",
+      "min": 0.5,
+      "max": 1,
+      "step": 0.1,
+      "default": 0.7
+    },
+    {
+      "type": "header",
+      "content": "Logo style"
+    },
+    {
+      "type": "range",
+      "id": "logo_height",
+      "label": "Logo height",
+      "min": 30,
+      "max": 120,
+      "step": 5,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "logo_spacing",
+      "label": "Space between logos",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Contact phone"
+    },
+    {
+      "type": "text",
+      "id": "phone_number",
+      "label": "Phone number",
+      "default": "(555) 123-4567"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_phone_icon",
+      "label": "Show phone icon",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "phone_color",
+      "label": "Phone color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "phone_size",
+      "label": "Phone text size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "phone_weight",
+      "label": "Phone text weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi-bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "500"
+    },
+    {
+      "type": "header",
+      "content": "Bookmark style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "bookmark_depth",
+      "label": "Bookmark depth",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "bookmark_notch_width",
+      "label": "Notch width",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "label": "Top corner radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "vertical_padding",
+      "label": "Vertical padding",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "horizontal_padding",
+      "label": "Horizontal padding",
+      "min": 10,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "mobile_gap",
+      "label": "Mobile gap",
+      "min": 10,
+      "max": 30,
+      "step": 5,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bookmark header"
+    }
+  ]
+}
+{% endschema %}

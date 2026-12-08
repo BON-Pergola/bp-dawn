@@ -1,0 +1,62 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "ul {list-style-position: outside;}",
+        "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
+      ],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_dUNdyH": {
+      "type": "custom-liquid",
+      "name": "Vertex",
+      "settings": {
+        "custom_liquid": "{%- comment -%}Bon Pergola{%- endcomment -%}\n{% style %}\ndiv#vertex-wizard-modal {\n    z-index: 99;\n}\n{% endstyle %}\n    <div class=\"page-width\">\n        <script src=\"https://ecwportal.vertexsmb.com/wizard/button.js\"></script>\n        <script src=\"https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js\"></script> <!-- Create a button to launch the wizard --> \n        <button id=\"wizard-btn\" type=\"button\" class=\"button\">Upload Exemption Certificate</button> \n        <script type=\"text/javascript\">\n        // Call the ECW authentication service to obtain an access token\n        $(document).ready(function() {\n            $.ajax({\n            url: \"https://tokenguard.vertexcloud.com/cached/oauth/token\",\n            method: \"POST\",\n            data: {\n                \"client_id\": \"8xhU4JgGDoxYUrF1FihEGLghIwYVBp7h\",\n                \"audience\": \"verx://migration-api\",\n                \"client_secret\": \"1Dp6kqkaPe05rlfblFl9kqFvhe-_g3T5MD_aSomGg8IPZ6eT374Vh7mBgm6g4OO-\",\n                \"grant_type\": \"client_credentials\",\n                \"scope\": \"vtms-internal-api ecw-wizard-api\"\n            \n            },\n            }).then(function(response) {\n            // Configure the wizard\n            const btn = new vertex.Wizard({\n                domNode: document.getElementById('wizard-btn'),\n                wizardPath: 'https://ecwportal.vertexsmb.com/wizard',\n                accessToken: response.access_token,\n                action: \"CREATE\",\n                clientCode: \"Qk77748RQJ\",\n                partitionUuid: \"\",\n                sellerCodes: [\"BPO\"],\n                buyerCode: \"{{- customer.email -}}\", //Enter Shopizer email address of the buyer, or username\n                overrides: [\n                {qId:2, value: '{{- customer.name -}}'},                   // Shopizer Name\n                {qId:3, value: '{{ customer.default_address.address1 }} {{ customer.default_address.address2 }}'},    // Shopizer buyerStreetAddress\n                {qId:4, value: '{{- customer.default_address.city -}}'},          // Shopizer buyerCity\n                {qId:5, value: '{{- customer.default_address.province -}}'},                       // Shopizer buyerState\n                {qId:6, value: '{{- customer.default_address.zip -}}'},                    // Shopizer buyerPostalCode\n                {qId:19, value: '{{- customer.email -}}'},  // Shopizer buyerEmail\n                {qId:22, value: '{{- customer.phone -}}'}             // Shopizer buyerPhone\n                ]            \n            });\n                \n            // Add an event listener to get notifications when a certificate is created\n            window.addEventListener(\"message\", function(event) {\n            if (event.data && event.data.type == 'createdCertificates') {\n                for (var i = 0; i < event.data.data.length; i++) {\n                console.log(\"certificateId=\" + event.data.data[i].id);\n                console.log(\"buyerCode=\" + event.data.data[i].buyerCode);\n                }\n            }\n            })               \n        });\n        });\n        </script>\n    </div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_MzBtLY": {
+      "type": "rich-text",
+      "blocks": {
+        "text_gVGjKN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>After submitting a certificate, please allow up to 48 hours for approval.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gVGjKN"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_dUNdyH",
+    "rich_text_MzBtLY"
+  ]
+}

@@ -1,0 +1,607 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "okendo_star_rating_Kcfxp4": {
+          "type": "shopify://apps/okendo/blocks/star-rating/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "text_nJGkKb": {
+          "type": "text",
+          "settings": {
+            "text": "<a href=\"tel:+19497163678\" title=\"tel:+19497163678\">Need a different size? Give us a call!</a>",
+            "text_style": "uppercase"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "custom_liquid_4iVVqJ": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Easy installation\n    </h2>\n  </div>\n  {% render 'icon-caret' %}\n</summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.</p>\n<p>Please note, we recommend having people on site for the unloading process.</p>\n<a class=\"link\" href=\"{{ product.metafields.custom.installation_guide.value.system.url }}\">See instructions</a>\n</div>\n</details>\n</div>"
+          }
+        },
+        "icon_with_text_G8HiNt": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "ruler",
+            "heading_1": "{{ product.metafields.pergola.bottom_clearance | metafield_tag }} Bottom Clearance",
+            "icon_2": "ruler",
+            "heading_2": "{{ product.metafields.pergola.overall_size | metafield_tag }} overall",
+            "icon_3": "ruler",
+            "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
+          }
+        },
+        "custom_liquid_MxKPgj": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% assign feature_bullets = product.metafields.pdp.feature_bullets %}\n{% assign awards = product.metafields.pergola.awards %}\n\n<ul class=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{% for item in feature_bullets.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n{% for item in awards.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n\n</ul>"
+          }
+        },
+        "icon_with_text_NXnTtf": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "heading_1": "Known As Best Shed In The Industry",
+            "icon_2": "heart",
+            "heading_2": "20 Years Structure Warranty",
+            "icon_3": "heart",
+            "heading_3": "Made in Japan. Yodogawa Steel for 100+ Years in History"
+          }
+        },
+        "icon_with_text_FhXyB7": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "star",
+            "heading_1": "Heat Reduction Technology For Storage",
+            "icon_2": "star",
+            "heading_2": "Made With Material Used For Airport/Stadium",
+            "icon_3": "check_mark",
+            "heading_3": "Impact Tested on Sides: 165LB/10ft"
+          }
+        },
+        "icon_with_text_rdXL3J": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "check_mark",
+            "heading_1": "Wind Resistant Rate: 76 MPH",
+            "icon_2": "check_mark",
+            "heading_2": "Snow Resistant Test: 61 PSF",
+            "icon_3": "check_mark",
+            "heading_3": "Salt Water Spray Test: 500 hours"
+          }
+        },
+        "icon_with_text_F9hepQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "lock",
+            "heading_1": "Quality Lock For Safety",
+            "icon_2": "truck",
+            "heading_2": "Free US Shipping",
+            "icon_3": "none",
+            "heading_3": ""
+          }
+        }
+      },
+      "block_order": [
+        "okendo_star_rating_Kcfxp4",
+        "title",
+        "caption",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "text_nJGkKb",
+        "buy_buttons",
+        "custom_liquid_4iVVqJ",
+        "icon_with_text_G8HiNt",
+        "custom_liquid_MxKPgj",
+        "icon_with_text_NXnTtf",
+        "icon_with_text_FhXyB7",
+        "icon_with_text_rdXL3J",
+        "icon_with_text_F9hepQ"
+      ],
+      "custom_css": [
+        ".product__tax.caption.rte {display: none;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 16
+      }
+    },
+    "custom_liquid_8GXLDg": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_MDe4MN": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_g9hnzW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and smooth assembly",
+            "heading_size": "h1"
+          }
+        },
+        "button_Qd6fUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.guide.product.value.system.url }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_g9hnzW",
+        "button_Qd6fUn"
+      ],
+      "custom_css": [
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+      ],
+      "settings": {
+        "image": "{{ product.metafields.guide.product.value.image.value }}",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_gUmG43": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_WQYiAA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ product.metafields.guide.variant.value.video_main.value.video_embed.value }}</p>",
+            "text_style": "body"
+          }
+        },
+        "heading_FNE8mb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and smooth assembly",
+            "heading_size": "h1"
+          }
+        },
+        "button_aGAxrk": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.guide.variant.value.system.url }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "text_WQYiAA",
+        "heading_FNE8mb",
+        "button_aGAxrk"
+      ],
+      "custom_css": [
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}",
+        ".rte p iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100% !important;}",
+        ".rte:has(iframe) {width: 100%;}"
+      ],
+      "settings": {
+        "image": "{{ product.metafields.guide.variant.value.parent.value.image.value }}",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_8AkMc6": {
+      "type": "video",
+      "settings": {
+        "heading": "Show Site Installation!",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://youtu.be/aj5UjpxVyIw",
+        "cover_image": "shopify://shop_images/YODOKO.png",
+        "description": "Yodoko premium shed set up in exhibition",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_VMHjVy": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AqjeYD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews",
+            "heading_size": "h1"
+          }
+        },
+        "text_xrrLyX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See all <a href=\"/pages/reviews\" title=\"Reviews\">reviews</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AqjeYD",
+        "text_xrrLyX"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "172322797970b0fe80": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_widget_ypGhPe": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_widget_ypGhPe"
+      ],
+      "custom_css": [],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_zf6rnQ": {
+          "type": "column",
+          "repeater": "{{ product.metafields.custom.features.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_zf6rnQ"
+      ],
+      "custom_css": [
+        ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
+        ".multicolumn-card__info {padding: 1rem;}"
+      ],
+      "settings": {
+        "title": "{{ product.title }}: Features",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collage_mbw6GY": {
+      "type": "collage",
+      "blocks": {
+        "image_3prMmb": {
+          "type": "image",
+          "repeater": "{{ product.metafields.pdp.brand.value.brand_photos.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "image_3prMmb"
+      ],
+      "settings": {
+        "heading": "{{ product.metafields.pdp.brand.value.name.value }} {{ product.metafields.pdp.brand.value.tagline.value }}",
+        "heading_size": "h1",
+        "desktop_layout": "right",
+        "mobile_layout": "column",
+        "card_styles": "product-card-wrapper",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_d4VyyU": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_imB6Dt": {
+          "type": "column",
+          "repeater": "{{ product.metafields.pdp.brand.value.main_items.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "",
+            "text": "<p>{{ block.repeater.name.value }}</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_imB6Dt"
+      ],
+      "custom_css": [
+        ".multicolumn-card__image-wrapper {margin: 0;}",
+        ".multicolumn-card__info {padding-left: 0; padding-right: 0;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "circle",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_WQGqyB": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_i79pML": {
+          "type": "column",
+          "repeater": "{{ product.metafields.pdp.brand.value.product_quality.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_i79pML"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_6cfyik": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MfYF8f": {
+          "type": "heading",
+          "settings": {
+            "heading": "Don't compromise on material quality",
+            "heading_size": "h1"
+          }
+        },
+        "text_TmyLah": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Quality aluminum-louvered pergolas are designed to last a long time and resist rust while protecting your family, appliances, and furniture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MfYF8f",
+        "text_TmyLah"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_qbHWkB": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
+        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}"
+      ],
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collapsible_content_BUhxgE": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_jQmcJ7": {
+          "type": "collapsible_row",
+          "repeater": "{{ product.metafields.custom.faq_group.value.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_jQmcJ7"
+      ],
+      "disabled": true,
+      "settings": {
+        "caption": "",
+        "heading": "{{ product.metafields.custom.faq_group.value.name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_4nW9dY": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_8GXLDg",
+    "image_with_text_MDe4MN",
+    "image_with_text_gUmG43",
+    "video_8AkMc6",
+    "rich_text_VMHjVy",
+    "172322797970b0fe80",
+    "multicolumn",
+    "collage_mbw6GY",
+    "multicolumn_d4VyyU",
+    "multicolumn_WQGqyB",
+    "rich_text_6cfyik",
+    "related-products",
+    "custom_liquid_qbHWkB",
+    "collapsible_content_BUhxgE",
+    "custom_liquid_4nW9dY"
+  ]
+}

@@ -1,0 +1,380 @@
+<style>
+    @media (min-width:1199px) {
+     iframe {
+    width: {{ section.settings.width }};
+    height: {{ section.settings.height }};
+    margin: 0 auto;
+    display:block;
+  }
+}
+ @media (max-width:1198px) {
+     iframe {
+    width: 100%;
+    height: 1200px;
+    margin: 0 auto;
+    display:block;
+  }
+}
+
+@media (max-width: 1024px) {
+  #configurator-iframe {
+    height: 100vh;
+    height: 100svh;
+  }
+  html:has(#configurator-iframe) {
+    scroll-behavior: auto;
+  }
+}
+</style>
+<div>
+ <iframe id="configurator-iframe" allow="clipboard-write" name="Configurator" width="{{ section.settings.width }}" height="{{ section.settings.height }}" src="{{ section.settings.link }}" scrolling="no" marginwidth="0" marginheight="0" style="border:0px none #ffffff;"  ></iframe>
+</div>
+<script>
+// Bon Pergola — configurator scroll bridge (host side).
+//
+// Makes no decisions of its own: it tells the configurator where its iframe is
+// on screen and whether a finger is down, and scrolls the page when the
+// configurator asks. All scroll behaviour lives in the configurator app, so it
+// can change without touching this page again.
+//
+// Independent of the cart bridge script: paste once per configurator page,
+// after the iframe. Needs the theme CSS that sizes #configurator-iframe to 100svh.
+(function () {
+  "use strict";
+
+  var IFRAME_ID = "configurator-iframe";
+  var REPORT_PREFIX = "HOST_VIEWPORT|";
+  var COMMAND_PREFIX = "IFRAME_SCROLL|";
+  var BEHAVIORS = { smooth: true, instant: true, auto: true };
+
+  function init() {
+    var iframe = document.getElementById(IFRAME_ID);
+    if (!iframe) return;
+
+    var origin;
+    try {
+      origin = new URL(iframe.src, window.location.href).origin;
+    } catch (error) {
+      return;
+    }
+
+    var touching = false;
+    var queuedEvent = null;
+
+    function send(event) {
+      if (!iframe.contentWindow) return;
+      var report = {
+        event: event,
+        top: iframe.getBoundingClientRect().top,
+        scrollY: window.scrollY,
+        viewportHeight: window.innerHeight,
+        touching: touching,
+      };
+      iframe.contentWindow.postMessage(REPORT_PREFIX + JSON.stringify(report), origin);
+    }
+
+    // Scroll fires far more often than frames are drawn; one report per frame.
+    function sendScroll() {
+      if (queuedEvent) return;
+      queuedEvent = "scroll";
+      window.requestAnimationFrame(function () {
+        var event = queuedEvent;
+        queuedEvent = null;
+        send(event);
+      });
+    }
+
+    // Touches inside the iframe never reach this page; the configurator tracks
+    // those itself. This covers swipes that start on the rest of the page.
+    function onTouch(event) {
+      touching = event.touches.length > 0;
+      send(event.type === "touchstart" ? "touchstart" : "touchend");
+    }
+
+    function onCommand(event) {
+      if (event.origin !== origin || event.source !== iframe.contentWindow) return;
+      if (typeof event.data !== "string" || event.data.indexOf(COMMAND_PREFIX) !== 0) return;
+
+      var command;
+      try {
+        command = JSON.parse(event.data.slice(COMMAND_PREFIX.length));
+      } catch (error) {
+        return;
+      }
+      if (!command || typeof command !== "object") return;
+
+      var behavior = BEHAVIORS[command.behavior] ? command.behavior : "auto";
+      if (typeof command.to === "number" && isFinite(command.to)) {
+        window.scrollTo({ top: command.to, behavior: behavior });
+      } else if (typeof command.by === "number" && isFinite(command.by)) {
+        window.scrollBy({ top: command.by, behavior: behavior });
+      }
+    }
+
+    // A reloaded frame has lost its state, so it must hear the position again.
+    iframe.addEventListener("load", function () {
+      send("load");
+    });
+    window.addEventListener("message", onCommand);
+    window.addEventListener("scroll", sendScroll, { passive: true });
+    window.addEventListener("scrollend", function () {
+      send("scrollend");
+    });
+    window.addEventListener("resize", function () {
+      send("resize");
+    });
+    window.addEventListener("touchstart", onTouch, { passive: true });
+    window.addEventListener("touchend", onTouch, { passive: true });
+    window.addEventListener("touchcancel", onTouch, { passive: true });
+    send("init");
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+<script>
+	document.addEventListener('DOMContentLoaded', function() {
+
+		window.addEventListener('message', function(event) {
+			const data = event.data;
+
+			if (data && data.type === 'ADD_TO_CART' && Array.isArray(data.items) && data.items.length > 0) {
+				const cart = document.querySelector('cart-notification') || document.querySelector('cart-drawer');
+
+				const requestBody = { items: data.items };
+
+				if (cart) {
+					requestBody.sections = cart.getSectionsToRender().map((section) => section.id);
+					requestBody.sections_url = window.location.pathname;
+				}
+
+				fetch(window.Shopify.routes.root + 'cart/add.js', {
+					method: 'POST',
+					headers: {
+						'Content-Type': 'application/json'
+					},
+					body: JSON.stringify(requestBody)
+				})
+					.then(response => {
+						if (!response.ok) throw new Error('Server error');
+						return response.json();
+					})
+					.then(result => {
+						console.log('Successfully added to cart:', result);
+						if (!cart || !result.sections) return;
+
+						cart.querySelector('.drawer__inner')?.classList.remove('is-empty');
+
+						cart.getSectionsToRender().forEach(function(section) {
+							const sectionElement = section.selector
+								? document.querySelector(section.selector)
+								: document.getElementById(section.id);
+							if (!sectionElement || !result.sections[section.id]) return;
+							const parsed = new DOMParser().parseFromString(result.sections[section.id], 'text/html');
+							const source = section.selector
+								? parsed.querySelector(section.selector)
+								: parsed.querySelector('.shopify-section');
+							if (source) sectionElement.innerHTML = source.innerHTML;
+						});
+
+						if (cart.classList.contains('is-empty')) cart.classList.remove('is-empty');
+
+						cart.querySelector('#CartDrawer-Overlay')?.addEventListener('click', function() { cart.close(); });
+
+						void cart.querySelector('.drawer__inner')?.offsetHeight;
+
+						cart.open();
+					})
+					.catch(error => {
+						console.error('Error:', error);
+					});
+
+			}
+		});
+
+	});
+
+    var DEFAULTS = {
+    iframeId: "configurator-iframe",
+    stateParam: "state",
+    // Every origin the configurator may be served from. A message from anywhere
+    // else is ignored.
+    allowedOrigins: [
+      "https://sfo3.digitaloceanspaces.com",
+      "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com",
+    ],
+    debug: false,
+  };
+
+  var CONFIG;
+  var PREFIX = "BRIDGE_DEBUG";
+
+  function log() {
+    if (!CONFIG.debug) return;
+    var args = Array.prototype.slice.call(arguments);
+    console.log.apply(console, [PREFIX].concat(args));
+  }
+
+  var iframe;
+  var iframeOrigin;
+
+  function send(message) {
+    if (!iframe.contentWindow || !iframeOrigin) return;
+    iframe.contentWindow.postMessage(message, iframeOrigin);
+  }
+
+  function currentState() {
+    return new URLSearchParams(window.location.search).get(CONFIG.stateParam);
+  }
+
+  /** Full context burst. Order matters: IS_LOADED marks the end. */
+  function sendContext() {
+    var state = currentState();
+
+    send("WIX_CURRENT_URL|" + window.location.href);
+    if (state) send("WIX_URL_LOAD_Params|" + state);
+    send("WIX_URL_BASE|" + window.location.origin + window.location.pathname);
+    send("WIX_IS_LOADED|");
+
+    log("context sent", { state: state ? state.slice(0, 24) + "…" : null });
+  }
+
+  function writeState(query) {
+    var incoming = new URLSearchParams(
+      query.charAt(0) === "?" ? query.slice(1) : query
+    ).get(CONFIG.stateParam);
+
+    if (!incoming) return;
+
+    var params = new URLSearchParams(window.location.search);
+    params.set(CONFIG.stateParam, incoming);
+
+    // replaceState: the configurator emits on every change, and pushState would
+    // bury the back button under hundreds of entries.
+    window.history.replaceState(
+      {},
+      "",
+      window.location.pathname + "?" + params.toString() + window.location.hash
+    );
+  }
+
+  function copyCurrentUrl() {
+    var url = window.location.href;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(
+        function () {
+          send("WIX_CLIPBOARD_SUCCESS|");
+        },
+        function (error) {
+          log("clipboard write rejected", error);
+          send("WIX_CLIPBOARD_ERROR|");
+        }
+      );
+      return;
+    }
+
+    send("WIX_CLIPBOARD_ERROR|");
+  }
+
+  function onMessage(event) {
+    // Both checks matter: origin alone would trust any frame on an allowed
+    // host, and source alone would trust a hijacked frame.
+    if (CONFIG.allowedOrigins.indexOf(event.origin) === -1) return;
+    if (event.source !== iframe.contentWindow) return;
+
+    var data = event.data;
+
+    // ADD_TO_CART arrives as an object and is deliberately ignored here — the
+    // theme's own listener owns it. See the header comment.
+    if (typeof data !== "string") return;
+
+    if (data === "IFRAME_LOADED") {
+      sendContext();
+      return;
+    }
+
+    if (data.indexOf("URL_Params|") === 0) {
+      writeState(data.replace("URL_Params|", ""));
+      return;
+    }
+
+    if (data.indexOf("WIX_URL_CopyToClipboard|") === 0) {
+      copyCurrentUrl();
+      return;
+    }
+  }
+
+  function init() {
+    // Read config here, not at parse time, so MAREVO_BRIDGE_CONFIG can be set
+    // by any script that runs before DOMContentLoaded.
+    CONFIG = Object.assign({}, DEFAULTS, window.MAREVO_BRIDGE_CONFIG || {});
+
+    iframe = document.getElementById(CONFIG.iframeId);
+    if (!iframe) {
+      console.warn(PREFIX, 'no iframe with id "' + CONFIG.iframeId + '"');
+      return;
+    }
+
+    try {
+      iframeOrigin = new URL(iframe.src, window.location.href).origin;
+    } catch (error) {
+      console.warn(PREFIX, "unparseable iframe src", iframe.src, error);
+      return;
+    }
+
+    window.addEventListener("message", onMessage);
+
+    // The configurator asks for context itself on boot; these cover the case
+    // where it loaded before this script ran.
+    iframe.addEventListener("load", sendContext);
+    if (iframe.contentWindow) sendContext();
+
+    window.addEventListener("popstate", sendContext);
+  }
+
+
+  // Tolerates being loaded in <head>, before the iframe exists.
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+
+</script>
+
+{% schema %}
+    {
+        "name": "Configurator",
+        "settings": [
+            {
+                "type": "text",
+                "id": "width",
+                "label": "width",
+                "placeholder": "600px"
+            },
+            {
+                "type": "text",
+                "id": "height",
+                "label": "height",
+                "placeholder": "400px"
+            },            
+            {
+                "type": "text",
+                "id": "link",
+                "label": "link",
+                "default": "https://bonpergolaconfig.s3.eu-north-1.amazonaws.com/configurator/dist/index.html"
+            }
+        ],
+        "presets": [
+            {
+                "name": "Configurator"
+            }
+        ]
+    }
+{% endschema %}

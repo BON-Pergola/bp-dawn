@@ -1,0 +1,491 @@
+/* ============================================================
+   BON PERGOLA — Mobile Friendliness Stylesheet
+   Drop into assets/ and include in theme.liquid <head>:
+     {{ 'bon-mobile.css' | asset_url | stylesheet_tag }}
+   Scoped under @media (max-width: 749px) where possible so it
+   never affects the desktop experience.
+   ============================================================ */
+
+:root {
+  --bon-accent: #DB1B7B;
+  --bon-accent-dark: #B01362;
+  --bon-ink: #1a1a1a;
+  --bon-bg: #ffffff;
+  --bon-line: #e6e6e6;
+  --bon-cta-h: 68px; /* height of sticky mobile bar */
+}
+
+/* ---------- 1. SMOOTH BASE ---------------------------------- */
+
+html { scroll-behavior: smooth; }
+
+/* Prevent any element from pushing the page sideways on phones —
+   the #1 cause of "site is broken" complaints on mobile. */
+@media (max-width: 749px) {
+  html, body { overflow-x: hidden; max-width: 100vw; }
+  img, video, iframe, table { max-width: 100%; height: auto; }
+}
+
+/* ---------- 2. TAP TARGETS (Apple/Google minimum: 44x44) ---- */
+
+@media (max-width: 749px) {
+  a, button, [role="button"],
+  input[type="submit"], input[type="button"],
+  .button, summary {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Nav links shouldn't be cramped */
+  .header__menu-item,
+  .mobile-nav__link,
+  .menu-drawer__menu-item,
+  .list-menu__item {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+    font-size: 16px !important;
+  }
+
+  /* Footer link rows */
+  .footer a {
+    display: inline-block;
+    padding: 8px 0;
+  }
+}
+
+/* ---------- 3. READABLE TEXT --------------------------------- */
+
+@media (max-width: 749px) {
+  body { font-size: 16px; line-height: 1.55; }
+  h1 { font-size: clamp(28px, 7vw, 40px); line-height: 1.15; }
+  h2 { font-size: clamp(22px, 5.5vw, 30px); line-height: 1.2; }
+  h3 { font-size: clamp(18px, 4.5vw, 22px); }
+
+  /* Block out any rogue tiny text (e.g. legal copy) */
+  small, .caption, .price--small { font-size: 13px !important; }
+}
+
+/* iOS Safari: prevent zoom-on-focus for form inputs by ensuring
+   the input is at least 16px font-size */
+@media (max-width: 749px) {
+  input, select, textarea { font-size: 16px !important; }
+}
+
+/* ---------- 4. ANNOUNCEMENT BAR ------------------------------ */
+/* The current bar crams "120,000+ customers / price match /
+   return rate / phone number" into one line. On mobile, rotate. */
+
+@media (max-width: 749px) {
+  .announcement-bar,
+  .utility-bar { padding: 6px 12px; }
+
+  .announcement-bar__message,
+  .utility-bar__message {
+    font-size: 13px;
+    line-height: 1.3;
+    white-space: normal;
+  }
+
+  /* If the theme uses a slick/swiper announcement carousel,
+     ensure each slide displays one at a time on mobile */
+  .announcement-bar .slick-slide,
+  .announcement-bar .swiper-slide { width: 100% !important; }
+}
+
+/* ---------- 5. NAVIGATION DRAWER ----------------------------- */
+/* Make the mobile menu less overwhelming: bigger CTAs at top,
+   collapsed accordion below. Most themes use <details>/<summary>
+   for the accordion already; we just style it. */
+
+@media (max-width: 749px) {
+  .menu-drawer details summary,
+  .mobile-nav details summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 20px !important;
+    font-weight: 600;
+    font-size: 16px;
+    border-bottom: 1px solid var(--bon-line);
+    position: relative;
+  }
+  .menu-drawer details summary::after,
+  .mobile-nav details summary::after {
+    content: '+';
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: var(--bon-accent);
+    transition: transform .2s ease;
+  }
+  .menu-drawer details[open] summary::after,
+  .mobile-nav details[open] summary::after {
+    content: '−';
+  }
+
+  /* Prominent "phone" and "quote" CTAs at top of drawer.
+     Wrap your phone link in <div class="bon-nav-quick"> ... </div>
+     at the top of the drawer (see INSTALL.md). */
+  .bon-nav-quick {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 16px;
+    border-bottom: 1px solid var(--bon-line);
+  }
+  .bon-nav-quick a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    min-height: 48px;
+  }
+  .bon-nav-quick a.is-primary {
+    background: var(--bon-accent);
+    color: #fff;
+  }
+  .bon-nav-quick a.is-secondary {
+    background: #f3f3f3;
+    color: var(--bon-ink);
+    border: 1px solid var(--bon-line);
+  }
+}
+
+/* ---------- 6. TRUST-LOGO ROWS ------------------------------- */
+/* The IBS/BBB/Houzz/Yardzen/Wayfair/Trustpilot logos are being
+   loaded at 3200px wide and laid out in too many columns on
+   phones. Constrain and lazy-load. */
+
+@media (max-width: 749px) {
+  .trust-logos,
+  .logo-list,
+  .multicolumn-list--logo {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 14px !important;
+    padding: 16px !important;
+  }
+  .trust-logos img,
+  .logo-list img,
+  .multicolumn-list--logo img {
+    max-width: 100% !important;
+    max-height: 40px !important;
+    object-fit: contain;
+    filter: grayscale(.2);
+  }
+}
+
+/* ---------- 7. PRODUCT GALLERY ------------------------------- */
+/* Trim the 38-image gallery on mobile — show 8, then "Show all" */
+
+@media (max-width: 749px) {
+  .product__media-list > li:nth-child(n+9):not(.bon-show-all),
+  .product-media-gallery__item:nth-child(n+9):not(.bon-show-all) {
+    display: none;
+  }
+  .product__media-list.bon-show-all-active > li,
+  .product-media-gallery__item.bon-show-all-active {
+    display: block !important;
+  }
+  .bon-show-all-btn {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 14px;
+    border: 1px solid var(--bon-line);
+    background: #fff;
+    color: var(--bon-ink);
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+}
+
+/* ---------- 8. STICKY MOBILE CTA BAR ------------------------- */
+/* Hidden on desktop; appears on product pages after scroll. */
+
+.bon-mobile-cta { display: none; }
+
+@media (max-width: 749px) {
+  .bon-mobile-cta {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: #fff;
+    border-top: 1px solid var(--bon-line);
+    box-shadow: 0 -4px 20px rgba(0,0,0,.08);
+    z-index: 9999;
+    transform: translateY(110%);
+    transition: transform .25s ease;
+    pointer-events: none;
+  }
+  .bon-mobile-cta.is-visible {
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .bon-mobile-cta__call,
+  .bon-mobile-cta__quote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-width: 64px;
+    padding: 8px 10px;
+    border: 1px solid var(--bon-line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--bon-ink);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .bon-mobile-cta__call svg,
+  .bon-mobile-cta__quote svg { color: var(--bon-accent); }
+
+  .bon-mobile-cta__add {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 10px 16px;
+    background: var(--bon-accent);
+    color: #fff;
+    border: 0;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background .15s ease, transform .1s ease;
+  }
+  .bon-mobile-cta__add:active { transform: scale(.98); background: var(--bon-accent-dark); }
+  .bon-mobile-cta__add.is-soldout {
+    background: #999;
+    cursor: not-allowed;
+  }
+  .bon-mobile-cta__add-price {
+    font-size: 12px;
+    font-weight: 500;
+    opacity: .9;
+  }
+
+  /* Add bottom padding to body when bar is up so it doesn't
+     cover the page's own footer Add-to-Cart */
+  body:has(.bon-mobile-cta.is-visible) { padding-bottom: var(--bon-cta-h); }
+}
+
+/* ---------- 9. HERO VIDEO ------------------------------------ */
+
+.bon-hero-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+}
+.bon-hero-video__poster,
+.bon-hero-video__video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.bon-hero-video__video { opacity: 0; transition: opacity .4s ease; }
+.bon-hero-video.is-playing .bon-hero-video__video { opacity: 1; }
+.bon-hero-video.is-playing .bon-hero-video__poster { opacity: 0; transition: opacity .4s ease; }
+
+.bon-hero-video__play {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255,255,255,.92);
+  color: var(--bon-ink);
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,.3);
+  display: flex; align-items: center; justify-content: center;
+}
+.bon-hero-video__play[hidden] { display: none; }
+
+@media (max-width: 749px) {
+  .bon-hero-video { aspect-ratio: 4 / 5; } /* taller, mobile-native */
+}
+
+/* ---------- 10. FORM USABILITY ------------------------------- */
+
+@media (max-width: 749px) {
+  form input[type="email"],
+  form input[type="text"],
+  form input[type="tel"],
+  form textarea,
+  form select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin: 6px 0;
+  }
+  form label { font-weight: 600; margin-top: 12px; display: block; }
+  form button[type="submit"] {
+    width: 100%;
+    padding: 16px;
+    background: var(--bon-accent);
+    color: #fff;
+    border: 0;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+}
+
+/* ---------- 11. PRODUCT PAGE PRICE/CTA --------------------- */
+/* Make sure the Price + Add-to-Cart sit above the fold on
+   mobile by trimming gallery height. */
+
+@media (max-width: 749px) {
+  .product__media-gallery,
+  .product-media-gallery { max-height: 60vh; }
+  .product__info-container,
+  .product-info { padding-top: 16px; }
+  .product__title,
+  .product-info__title { font-size: 22px !important; }
+
+/* ============================================================
+   PATCH — Dawn drawer quick-action sizing
+   ============================================================ */
+@media (max-width: 749px) {
+  .menu-drawer__navigation-container > .bon-nav-quick,
+  .menu-drawer__inner-container .bon-nav-quick,
+  .bon-nav-quick {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    padding: 14px !important;
+    margin: 0 !important;
+  }
+  .bon-nav-quick a {
+    height: 56px !important;
+    min-height: 56px !important;
+    max-height: 56px !important;
+    padding: 0 14px !important;
+    font-size: 15px !important;
+    line-height: 1 !important;
+  }
+
+/* ============================================================
+   PATCH — Remove gap between quick actions and menu list
+   ============================================================ */
+@media (max-width: 749px) {
+  .menu-drawer__navigation-container {
+    display: block !important;
+    height: auto !important;
+  }
+  .menu-drawer__navigation {
+    flex: 0 0 auto !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  .menu-drawer__inner-container {
+    display: block !important;
+    height: auto !important;
+    overflow-y: auto !important;
+  }
+  /* Optional: keep social/login pinned to bottom if present */
+  .menu-drawer__utility-links {
+    margin-top: auto !important;
+  }
+}
+
+
+
+}
+
+/* ============================================================
+   PATCH — Videos slider: 2.5-up horizontal swipe on mobile
+   ============================================================ */
+@media (max-width: 749px) {
+  /* Let the slider go edge-to-edge */
+  .video-slider .page-width {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    max-width: 100% !important;
+  }
+  .video-slider .title {
+    padding: 0 16px 16px !important;
+    font-size: clamp(24px, 6vw, 32px) !important;
+  }
+
+  /* Override the web component's CSS var */
+  .video-slider testimonials-component {
+    --block-width: auto !important;
+    --block-count: 1 !important;
+  }
+  .video-slider .testimonial__list-wrapper {
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  /* Horizontal scroll with snap */
+  .video-slider .video-slider-list {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 16px;
+    gap: 10px !important;
+    padding: 0 16px 12px !important;
+    margin: 0 !important;
+    width: auto !important;
+    scrollbar-width: none;
+  }
+  .video-slider .video-slider-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Each video card: 2.5 visible */
+  .video-slider .video-slider-item {
+    flex: 0 0 38vw !important;
+    margin: 0 !important;
+    scroll-snap-align: start;
+  }
+
+  /* Kill the hardcoded 500px height — use portrait aspect ratio */
+  .video-slider .testimonial__image,
+  .video-slider .testimonial__image.media-wrapper {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    aspect-ratio: 9 / 16;
+    margin: 0 !important;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+  }
+
+  /* The video itself fills the card */
+  .video-slider video,
+  .video-slider .testimonial__image video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 12px;
+  }
+}
+
+}
+}

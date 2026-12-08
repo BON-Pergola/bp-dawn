@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_YwPzAW": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ebhDYG": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Custom Pergola 3D Configurator: Design Your Own Louvered Pergola</h2><p>Design a custom pergola in 3D and see it before we build it. Try sizes, layouts, louvers, colors and lighting, then send us your design. We build every custom louvered pergola to your exact size, down to the millimeter, in motorized aluminum. Custom pergolas can be any size you need. It can be U shape, slope shape, roof mount, and many custom shapes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_ebhDYG"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_wU7KAC": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "img {max-width: 100%;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n{{ page.metafields.custom.featured_image | metafield_tag }}\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "configurator_NAcM6p": {
+      "type": "configurator",
+      "name": "Configurator",
+      "settings": {
+        "width": "1250",
+        "height": "800",
+        "link": "https://sfo3.digitaloceanspaces.com/marevo-vision-pt/BonPergolaCustom/0-1/index.html"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "ul {list-style-position: outside;}",
+        "@media screen and (min-width: 750px) {div:has(h1) {max-width: 120rem; padding-left: 5rem; padding-right: 5rem; }}"
+      ],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_3L9Tb7": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_YjaxV6": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- if page.metafields.custom.pify_form != null -%}\n<div class=\"page-width\">\n{{ page.metafields.custom.pify_form }}\n</div>\n{%- else -%}\n{%- style -%}\n #shopify-section-{{ section.id }} {\ndisplay: none;\n}\n{%- endstyle -%}\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "rich_text_YwPzAW",
+    "custom_liquid_wU7KAC",
+    "configurator_NAcM6p",
+    "main",
+    "custom_liquid_3L9Tb7",
+    "custom_liquid_YjaxV6"
+  ]
+}

@@ -1,0 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "div:has(h1) {max-width: var(--pw); padding-left: 5rem; padding-right: 5rem;}",
+        "@media screen and (max-width: 749px) {div:has(h1) {padding-left: 1.5rem; padding-right: 1.5rem; }}"
+      ],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_A6HPzt": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script>\n  /*\n   * Light YouTube Embeds by @labnol\n   * Credit: https://www.labnol.org/\n   */\n\n  function labnolIframe(div) {\n    var iframe = document.createElement('iframe');\n    iframe.setAttribute('src', 'https://www.youtube.com/embed/' + div.dataset.id + '?autoplay=1');\n    iframe.setAttribute('frameborder', '0');\n    iframe.setAttribute('allowfullscreen', '1');\n    iframe.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture');\n    div.parentNode.replaceChild(iframe, div);\n  }\n\n  function initYouTubeVideos() {\n    var playerElements = document.querySelectorAll('.youtube-player');\n    for (var n = 0; n < playerElements.length; n++) {\n      var videoId = playerElements[n].dataset.id;\n      var div = document.createElement('div');\n      div.setAttribute('data-id', videoId);\n      var thumbNode = document.createElement('img');\n      thumbNode.src = '//i.ytimg.com/vi/ID/hqdefault.jpg'.replace('ID', videoId);\n      div.appendChild(thumbNode);\n      var playButton = document.createElement('div');\n      playButton.setAttribute('class', 'play');\n      div.appendChild(playButton);\n      div.onclick = function () {\n        labnolIframe(this);\n      };\n      playerElements[n].appendChild(div);\n    }\n  }\n\n  document.addEventListener('DOMContentLoaded', initYouTubeVideos);\n</script>\n{% style %}\n  .youtube-player {\n    position: relative;\n    padding-bottom: 56.25%;\n    height: 0;\n    overflow: hidden;\n    max-width: 100%;\n    background: #000;\n    margin: 5px;\n  }\n\n  .youtube-player iframe {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    z-index: 100;\n    background: transparent;\n  }\n\n  .youtube-player img {\n    object-fit: cover;\n    display: block;\n    left: 0;\n    bottom: 0;\n    margin: auto;\n    max-width: 100%;\n    width: 100%;\n    position: absolute;\n    right: 0;\n    top: 0;\n    border: none;\n    height: auto;\n    cursor: pointer;\n    -webkit-transition: 0.4s all;\n    -moz-transition: 0.4s all;\n    transition: 0.4s all;\n  }\n\n  .youtube-player img:hover {\n    -webkit-filter: brightness(75%);\n  }\n\n  .youtube-player .play {\n    height: 48px;\n    width: 68px;\n    left: 50%;\n    top: 50%;\n    margin-left: -34px;\n    margin-top: -24px;\n    position: absolute;\n    background: url('https://i.ibb.co/j3jcJKv/yt.png') no-repeat;\n    cursor: pointer;\n  }\n{% endstyle %}",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "1789344099e56ea5a9": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_5522dc6_C7rYi6": {
+          "type": "ai_gen_block_5522dc6",
+          "settings": {
+            "instagram_embed_url": "",
+            "background_video_url": "https://cdn.shopify.com/videos/c/o/v/3e93771acb3b4c4ea082a664d4031b22.mp4",
+            "background_video_label": "Background video",
+            "overlay_image": "shopify://shop_images/Screenshot_2026-09-13_at_5.11.11_PM.png",
+            "overlay_video_url": "",
+            "overlay_video_label": "Overlay video",
+            "caption_text": "",
+            "influencer_handle": "",
+            "customer_link": "",
+            "desktop_width_percent": 50,
+            "margin_left": 16,
+            "margin_right": 16,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0,
+            "overlay_width": 45,
+            "overlay_left": 50,
+            "overlay_top": 90,
+            "scrim_color": "#000000",
+            "scrim_opacity": 20,
+            "border_radius": 8,
+            "overlay_radius": 8,
+            "body_font": "system_ui_n4"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_5522dc6_C7rYi6"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_liquid_3Y4tdb": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- comment -%}\nThis page can be done without custom code. But it's loading 30+ youtube videos, which, when you use the regular youtube embed, makes the page REALLY slow. This code that RS (CDA) added, loads a lighter player by getting the youtube source video without loading all the extra youtube junk until someone actually initiates playback by clicking - see \nhttps://www.labnol.org/internet/light-youtube-embeds/27941/\n{%- endcomment -%}\n{% assign videos = page.metafields.custom.testimonials.value %}\n<div class=\"page-width\">\n\t<div class=\"grid grid--1-col grid--2-col-desktop\">\n\t\t{% for video in videos %}\n\t\t{% assign id = video.video_url | split: \"/\" | last %}\n\t\t<div class=\"grid__item\">\n\t\t\t<div class=\"youtube-player\" data-id=\"{{ id }}\"></div>\n\t\t</div>\n\t\t{% endfor %}\n\t</div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_liquid_A6HPzt",
+    "1789344099e56ea5a9",
+    "custom_liquid_3Y4tdb"
+  ]
+}

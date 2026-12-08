@@ -1,0 +1,111 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_dkwCmH": {
+      "type": "rich-text",
+      "blocks": {
+        "text_bHM9qa": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>{{ metaobject.name.value }}</h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_bHM9qa"
+      ],
+      "custom_css": [],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "collapsible_content_KCCezy": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_yLLacb": {
+          "type": "collapsible_row",
+          "repeater": "{{ metaobject.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_yLLacb"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_gPEqGg": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_midTJV": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "Back to FAQ",
+            "link": "shopify://pages/q-a"
+          }
+        }
+      },
+      "block_order": [
+        "column_midTJV"
+      ],
+      "custom_css": [
+        "a.link.animate-arrow {display: flex; flex-direction: row-reverse; justify-content: center;}",
+        ".multicolumn-card__info {width: fit-content; margin: 0 auto;}",
+        ".icon-wrap {transform: scaleX(-1); -moz-transform: scaleX(-1); -webkit-transform: scaleX(-1); -ms-transform: scaleX(-1);}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "rich_text_dkwCmH",
+    "collapsible_content_KCCezy",
+    "multicolumn_gPEqGg"
+  ]
+}

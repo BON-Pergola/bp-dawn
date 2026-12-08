@@ -1,0 +1,156 @@
+{%- comment -%}
+  BON Pergola — Warranty Coverage Tiers
+  Section: warranty-coverage-tiers
+{%- endcomment -%}
+
+<section class="bp-warr bp-warr-tiers" id="shopify-section-{{ section.id }}">
+  <div class="bp-warr-container">
+    <div class="bp-warr-section-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="bp-warr-eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="bp-warr-h2">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p>{{ section.settings.subheading }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="bp-warr-tier-grid">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'tier' -%}
+          <article class="bp-warr-tier{% if block.settings.featured %} is-featured{% endif %}" {{ block.shopify_attributes }}>
+            {%- if block.settings.badge != blank -%}
+              <span class="bp-warr-tier__badge">{{ block.settings.badge }}</span>
+            {%- endif -%}
+            <h3 class="bp-warr-h3 bp-warr-tier__name">{{ block.settings.name }}</h3>
+            {%- if block.settings.tagline != blank -%}
+              <div class="bp-warr-tier__sub">{{ block.settings.tagline }}</div>
+            {%- endif -%}
+
+            <div class="bp-warr-cov-row">
+              <span class="bp-warr-cov-row__lbl">{{ block.settings.row1_label }}</span>
+              <span class="bp-warr-cov-row__yrs">{{ block.settings.row1_value }}{%- if block.settings.row1_unit != blank -%}<small>{{ block.settings.row1_unit }}</small>{%- endif -%}</span>
+            </div>
+            <hr />
+            <div class="bp-warr-cov-row">
+              <span class="bp-warr-cov-row__lbl">{{ block.settings.row2_label }}</span>
+              <span class="bp-warr-cov-row__yrs">{{ block.settings.row2_value }}{%- if block.settings.row2_unit != blank -%}<small>{{ block.settings.row2_unit }}</small>{%- endif -%}</span>
+            </div>
+            <hr />
+            <div class="bp-warr-cov-row">
+              <span class="bp-warr-cov-row__lbl">{{ block.settings.row3_label }}</span>
+              <span class="bp-warr-cov-row__yrs">{{ block.settings.row3_value }}{%- if block.settings.row3_unit != blank -%}<small>{{ block.settings.row3_unit }}</small>{%- endif -%}</span>
+            </div>
+          </article>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.footnote != blank -%}
+      <p class="bp-warr-footnote">{{ section.settings.footnote }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% style %}
+  #shopify-section-{{ section.id }} {
+    --bp-font-heading: {{ settings.type_header_font.family }}, {{ settings.type_header_font.fallback_families }};
+    --bp-font-body: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
+    --bp-eyebrow-size: {{ section.settings.eyebrow_size }}px;
+    --bp-h2-size: {{ section.settings.h2_size }}px;
+    --bp-subheading-size: {{ section.settings.subheading_size }}px;
+    --bp-tier-name-size: {{ section.settings.tier_name_size }}px;
+    --bp-tier-tagline-size: {{ section.settings.tier_tagline_size }}px;
+    --bp-tier-badge-size: {{ section.settings.tier_badge_size }}px;
+    --bp-row-label-size: {{ section.settings.row_label_size }}px;
+    --bp-row-year-size: {{ section.settings.row_year_size }}px;
+    --bp-footnote-size: {{ section.settings.footnote_size }}px;
+  }
+{% endstyle %}
+
+{% stylesheet %}
+.bp-warr-tiers { background: #ffffff; padding: 72px 28px; border-top: 1px solid #f0f0f0; }
+.bp-warr-tiers .bp-warr-container { max-width: 1200px; margin: 0 auto; }
+.bp-warr-tiers .bp-warr-section-head { text-align: center; max-width: 760px; margin: 0 auto 56px; }
+.bp-warr-tiers .bp-warr-eyebrow { font-family: var(--bp-font-heading, inherit); display: inline-block; font-size: var(--bp-eyebrow-size, 13px) !important; letter-spacing: 0.22em; text-transform: uppercase; color: #a32661; font-weight: 700; padding: 6px 0; margin-bottom: 16px; border-top: 1px solid #cb317a; border-bottom: 1px solid #cb317a; }
+.bp-warr-tiers .bp-warr-section-head p { font-size: var(--bp-subheading-size, 17px) !important; color: #4a4a48; margin: 0; line-height: 1.6; }
+.bp-warr-tiers .bp-warr-h2 { font-family: var(--bp-font-heading, inherit); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.15; font-size: var(--bp-h2-size, 36px) !important; margin: 0 0 0.75rem; color: #111111; }
+.bp-warr-tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+@media (max-width: 1100px) { .bp-warr-tier-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .bp-warr-tier-grid { grid-template-columns: 1fr; } }
+.bp-warr-tier { background: #ffffff; border: 1px solid #e6e6e6; padding: 28px 24px; border-radius: 4px; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; position: relative; }
+.bp-warr-tier:hover { transform: translateY(-4px); box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.06); border-color: #111111; }
+.bp-warr-tier.is-featured { border-color: #cb317a; }
+.bp-warr-tier__badge { font-family: var(--bp-font-heading, inherit); position: absolute; top: -10px; left: 24px; background: #cb317a; color: #ffffff; font-size: var(--bp-tier-badge-size, 10px) !important; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 800; padding: 5px 10px; border-radius: 2px; }
+.bp-warr-tier__name { font-family: var(--bp-font-heading, inherit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: var(--bp-tier-name-size, 16px) !important; min-height: 2.4em; margin: 0 0 6px; color: #111111; }
+.bp-warr-tier__sub { font-family: var(--bp-font-heading, inherit); font-size: var(--bp-tier-tagline-size, 11px) !important; color: #777777; margin-bottom: 22px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; min-height: 2.6em; }
+.bp-warr-tier hr { border: none; border-top: 1px solid #ececec; margin: 14px 0; }
+.bp-warr-cov-row { display: flex; align-items: baseline; justify-content: space-between; padding: 6px 0; gap: 8px; }
+.bp-warr-cov-row__yrs { font-family: var(--bp-font-heading, inherit); font-size: var(--bp-row-year-size, 26px) !important; font-weight: 800; color: #111111; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+.bp-warr-cov-row__yrs small { font-size: 0.5em; color: #777777; margin-left: 3px; font-weight: 600; }
+.bp-warr-cov-row__lbl { font-size: var(--bp-row-label-size, 16px) !important; font-weight: 600; color: #111111; }
+.bp-warr-footnote { text-align: center; margin-top: 40px; font-size: var(--bp-footnote-size, 15px) !important; color: #777777; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Warranty Tiers",
+  "tag": "section",
+  "class": "section-warranty-tiers",
+  "settings": [
+    { "type": "header", "content": "Content" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Coverage by Model" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Different builds. Different warranties." },
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Each BON Pergola line carries its own coverage based on materials and engineering. Confirm your model on your invoice or product page." },
+    { "type": "textarea", "id": "footnote", "label": "Footnote", "default": "Coverage applies to the original purchaser, residential applications, and products under normal & proper care. Commercial use coverage available — contact us for terms." },
+    { "type": "header", "content": "Typography sizes (px)" },
+    { "type": "range", "id": "eyebrow_size", "label": "Eyebrow", "min": 8, "max": 24, "step": 1, "default": 13, "unit": "px" },
+    { "type": "range", "id": "h2_size", "label": "Section heading (H2)", "min": 20, "max": 64, "step": 1, "default": 36, "unit": "px" },
+    { "type": "range", "id": "subheading_size", "label": "Subheading paragraph", "min": 12, "max": 26, "step": 1, "default": 17, "unit": "px" },
+    { "type": "range", "id": "tier_name_size", "label": "Tier name", "min": 12, "max": 28, "step": 1, "default": 16, "unit": "px" },
+    { "type": "range", "id": "tier_tagline_size", "label": "Tier tagline", "min": 8, "max": 18, "step": 1, "default": 11, "unit": "px" },
+    { "type": "range", "id": "tier_badge_size", "label": "Flagship badge", "min": 8, "max": 16, "step": 1, "default": 10, "unit": "px" },
+    { "type": "range", "id": "row_label_size", "label": "Row label (Structure, Electrical…)", "min": 10, "max": 22, "step": 1, "default": 16, "unit": "px" },
+    { "type": "range", "id": "row_year_size", "label": "Row year number", "min": 16, "max": 48, "step": 1, "default": 26, "unit": "px" },
+    { "type": "range", "id": "footnote_size", "label": "Footnote", "min": 10, "max": 20, "step": 1, "default": 15, "unit": "px" }
+  ],
+  "blocks": [
+    {
+      "type": "tier",
+      "name": "Coverage tier",
+      "limit": 8,
+      "settings": [
+        { "type": "checkbox", "id": "featured", "label": "Flagship (pink border + badge)", "default": false },
+        { "type": "text", "id": "badge", "label": "Badge text (shown only if Flagship is on)" },
+        { "type": "text", "id": "name", "label": "Tier name", "default": "Villa Pergola" },
+        { "type": "text", "id": "tagline", "label": "Tagline", "default": "Mid Duty · Motorized Louvered" },
+        { "type": "header", "content": "Row 1" },
+        { "type": "text", "id": "row1_label", "label": "Row 1 label", "default": "Structure" },
+        { "type": "text", "id": "row1_value", "label": "Row 1 value", "default": "10" },
+        { "type": "text", "id": "row1_unit", "label": "Row 1 unit", "default": "yr" },
+        { "type": "header", "content": "Row 2" },
+        { "type": "text", "id": "row2_label", "label": "Row 2 label", "default": "Electrical" },
+        { "type": "text", "id": "row2_value", "label": "Row 2 value", "default": "2" },
+        { "type": "text", "id": "row2_unit", "label": "Row 2 unit", "default": "yr" },
+        { "type": "header", "content": "Row 3" },
+        { "type": "text", "id": "row3_label", "label": "Row 3 label", "default": "Rotating mechanism" },
+        { "type": "text", "id": "row3_value", "label": "Row 3 value", "default": "10" },
+        { "type": "text", "id": "row3_unit", "label": "Row 3 unit", "default": "yr" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Warranty Tiers",
+      "blocks": [
+        { "type": "tier", "settings": { "featured": false, "name": "Villa Pergola", "tagline": "Mid Duty · Motorized Louvered", "row1_label": "Structure", "row1_value": "10", "row1_unit": "yr", "row2_label": "Electrical", "row2_value": "2", "row2_unit": "yr", "row3_label": "Rotating mechanism", "row3_value": "10", "row3_unit": "yr" } },
+        { "type": "tier", "settings": { "featured": false, "name": "Villa Pergola 2", "tagline": "Mid–Heavy Duty · Motorized Louvered", "row1_label": "Structure", "row1_value": "10", "row1_unit": "yr", "row2_label": "Electrical", "row2_value": "2", "row2_unit": "yr", "row3_label": "Rotating mechanism", "row3_value": "10", "row3_unit": "yr" } },
+        { "type": "tier", "settings": { "featured": true, "badge": "Flagship", "name": "Weatherproof Pergola", "tagline": "Heavy Duty · All-Season · Motorized Louvered", "row1_label": "Structure", "row1_value": "15", "row1_unit": "yr", "row2_label": "Electrical", "row2_value": "5", "row2_unit": "yr", "row3_label": "Rotating mechanism", "row3_value": "15", "row3_unit": "yr" } },
+        { "type": "tier", "settings": { "featured": false, "name": "Grand Retractable Pergola", "tagline": "Heavy Duty · Retractable Louvered", "row1_label": "Structure", "row1_value": "15", "row1_unit": "yr", "row2_label": "Electrical", "row2_value": "5", "row2_unit": "yr", "row3_label": "Retractable mechanism", "row3_value": "5", "row3_unit": "yr" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

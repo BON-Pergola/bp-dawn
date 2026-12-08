@@ -1,0 +1,192 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_RcAb8U": {
+      "type": "rich-text",
+      "blocks": {
+        "text_NFhQBQ": {
+          "type": "text",
+          "source": "{{ metaobject }}",
+          "settings": {
+            "text": "<h1>Installation Guides:<br/>{{ metaobject.name.value }} </h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_NFhQBQ"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_AQjDFf": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xhj6UJ": {
+          "type": "column",
+          "repeater": "{{ metaobject.items.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "<p>{{ block.repeater.video_main.value.video_embed.value }}</p>",
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_xhj6UJ"
+      ],
+      "custom_css": [
+        ".banner__buttons {display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word;}",
+        ".rte iframe {aspect-ratio: 16 / 9; width: 100%;}",
+        ".multicolumn-card__info {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}",
+        "@media screen and (min-width: 750px) {h3 {font-size: 2.25rem; margin-bottom: 2rem; }}",
+        ".rte {margin-top: auto;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_FQHPVV": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_tdefDb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions - Custom Weatherproof Pergola",
+            "icon": "check_mark",
+            "row_content": "<p>Before you start assembly. Lay it out like the 3D rendering and QC video we send, it will have all the labels on it like this in the link below. It will be as easy as putting a lego together.</p><p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Label_on_pergolas.png?v=1710453261\" target=\"_blank\" title=\"Notes and Clues\">Notes and Clues</a></p><p><br/><strong>Remember</strong>. Don’t use an impact driver. And if the screw broke at the bottom, no worry. It’s design to hold even with 4 small screw and 1 center larger screw. For it to smoothly goes in, you can apply some WD-40 on the screw before putting them in. We found that is pretty good!</p><p><br/>You can find general instructions below of how each screw goes where and how they are done.</p><ol><li>Paper Instruction: FreeStanding  =&gt; <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Standard_Weatherproof_Pergola_Freestanding_Version_2024.v4.pdf?v=1724453472\" target=\"_blank\" title=\"BON Pergola - Weatherproof Pergola 15x15 and 15x19 installation instruction\">BON Pergola - Weatherproof Pergola 15x15 and 15x19 installation instruction</a></li><li>Paper Instruction: FreeStanding 2 Bay =&gt; <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_Pergola_FreeStanding_15_x30.pdf?v=1720677966\" target=\"_blank\" title=\"BON Pergola - Weatherproof Freestanding 2 Bay\">BON Pergola - Weatherproof Freestanding 2 Bay</a></li><li>Paper Instruction: FreeStanding 4 Bay =&gt; <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_Pergola_FreeStanding_30_x30.pdf?v=1720677967\" target=\"_blank\" title=\"BON Pergola - Weatherproof Freestanding 2 Bay\">BON Pergola - Weatherproof Freestanding 2 Bay</a></li><li>Paper Instruction: Wall Mount =&gt; <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_Pergola_Wall_Mounting_15_x15.pdf?v=1720677967\" target=\"_blank\" title=\"BON Pergola - Weatherproof Wall Mount\">BON Pergola - Weatherproof Wall Mount</a> </li><li>Paper Instruction: Wall Mount 2 Bay =&gt; <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_Pergola_Wall_Mounting_15_x30.pdf?v=1720677968\" target=\"_blank\" title=\"BON Pergola - Weatherproof Wall Mount  2 Bay\">BON Pergola - Weatherproof Wall Mount  2 Bay</a></li><li>Video Instruction for assembly (Animation):<a href=\"https://youtu.be/X2trV6xk8AU\" target=\"_blank\" title=\"Weatherproof Pergola\">Video 1</a></li><li>Video Instruction for assembly (In person):<a href=\"https://www.youtube.com/watch?v=SSpnZojUsPU\" target=\"_blank\" title=\"https://www.youtube.com/watch?v=SSpnZojUsPU\">Video 2</a></li><li>End Louver Instruction: <a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_End_louver_2024.1227.pdf?v=1735595146\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_End_louver_2024.1227.pdf?v=1735595146\">End Louver Instruction</a></li></ol><p></p><p>Electrical Diagram: </p><p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_pergola-Wiring_Diagram.pdf?v=1710453420\" target=\"_blank\" title=\"Electrical Diagram\">Electrical Diagram</a></p><p>Pergola + Lighting : 110V 5AMP</p><p>Screen: 110V 5AMP</p><p>Heater: 110V 14AMP</p><p><br/></p><p>Wall Mount Diagram:</p><p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Weatherproof_Wall_Mount_2D_0305.pdf?v=1710453451\" target=\"_blank\" title=\"Wall Mount Spec\">Wall Mount Spec</a></p><p><br/>If you have a center post, you will receive this pieces that connect the beams to the center post.<br/><br/><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/ccf99da4bbe679d0643e4a075bb6ac23ee35691d-1_1.jpg?v=1715303706\" target=\"_blank\" title=\"Center Post Piece\">Center Post Piece</a><br/></p><p>Gutter Corner Without Drain: (usually for wall mount version on the wall mount side)<br/><br/><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Gutter_Corner.jpg?v=1715304752\" target=\"_blank\">Picture</a><br/><br/><br/>Gutter Corner With Drain: <br/><br/><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Gutter_With_Drain.jpg?v=1715304796\" target=\"_blank\">Picture</a></p><p></p><p>Please check which style you get before installing.</p><p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Fan_beam_install_instruction_v2023.02.pdf?v=1719025129\" target=\"_blank\" title=\"Fan Beam\">Fan Beam</a> - Add On Style</p><p><a href=\"https://cdn.shopify.com/s/files/1/0730/6808/5552/files/Fan_Beam_Instruction.pdf?v=1719248656\" target=\"_blank\" title=\"Fan Beam\">Fan Beam</a> - Custom Style</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_RznYxc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions - Custom Screen",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Motorized Screen </strong><br/><br/>Installation instruction:</p><p><a href=\"https://youtu.be/6N5IQ9vqzfI\">https://youtu.be/6N5IQ9vqzfI</a><br/><br/><br/><br/>How to adjust limit:<br/><br/><a href=\"https://youtu.be/dW2mfwJ8fOI\">https://youtu.be/dW2mfwJ8fOI</a><br/><br/></p><p>How to transfer signal, so you can make your black remote to control screen<br/><br/><a href=\"https://youtu.be/dZttoTU259M\">https://youtu.be/dZttoTU259M</a><br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_4dHEaN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions - Custom Shutter",
+            "icon": "check_mark",
+            "row_content": "<p><a href=\"https://youtu.be/VKlzLktUA6o\" target=\"_blank\" title=\"Weatherproof Pergola - Aluminium Sliding Shutters Installation Video Upper Railing Sliding System\">Weatherproof Pergola - Aluminium Sliding Shutters Installation Video Upper Railing Sliding System</a><br/><br/><a href=\"https://youtu.be/AelpRHmcAAE\" target=\"_blank\" title=\"Weatherproof Pergola - Custom Aluminium Fixed Shutter Installation\">Weatherproof Pergola - Custom Aluminium Fixed Shutter Installation</a></p><p><a href=\"https://youtu.be/XHCnp0IgFg8\" target=\"_blank\" title=\"https://youtu.be/Weatherproof Pergola - Custom Aluminium Bi Folding Shutter Installation\">Weatherproof Pergola - Custom Aluminium Bi Folding Shutter Installation</a></p><p></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_X4FUTn": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_tdefDb",
+        "collapsible_row_RznYxc",
+        "collapsible_row_4dHEaN",
+        "collapsible_row_X4FUTn"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Custom Weatherproof Pergola Instruction",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_BFyCRy": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless metaobject.accessory_variants.value == blank %}\n<div class=\"page-width center\">\n<h2>Accessories</h2>\n</div>\n{% endunless %}",
+        "color_scheme": "scheme-4",
+        "padding_top": 20,
+        "padding_bottom": 4
+      }
+    },
+    "multicolumn_tN7XEC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_PWHGxe": {
+          "type": "column",
+          "repeater": "{{ metaobject.accessory_variants.value }}",
+          "settings": {
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "See installation guide",
+            "link": "{{ block.repeater.system.url }}"
+          }
+        }
+      },
+      "block_order": [
+        "column_PWHGxe"
+      ],
+      "custom_css": [
+        ".multicolumn-list__item--empty > * {background: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 4,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "rich_text_RcAb8U",
+    "multicolumn_AQjDFf",
+    "collapsible_content_FQHPVV",
+    "custom_liquid_BFyCRy",
+    "multicolumn_tN7XEC"
+  ]
+}

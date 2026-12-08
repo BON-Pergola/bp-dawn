@@ -1,0 +1,524 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "custom_liquid_FwjbAm": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% if collection.image == blank %}\n{% assign class = \"page-width\" %}\n{% else %}\n{% assign class= \"visually-hidden\" %}\n{% endif %}\n<h1 class=\"{{ class }}\">\n{{ collection.title }} </h1>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "slideshow_h3Kt3w": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_KQYArg": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/1515_WP_Dark_Gray_Diamond_Apollo_db5ab184-cd00-420b-bf97-384869c1a4ea.jpg",
+            "heading": "Cypress Collection",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_kyQKiX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Oxford_5a71de67-fa82-4ecf-83ac-00eb4a30390a.jpg",
+            "heading": "Orchard Collection",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-right",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_qAJU4t": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Gower_Joy_V01_51e1a1dc-d6a0-45dd-8bff-891c69a9f7f6.jpg",
+            "heading": "Woodbury Collection",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_KQYArg",
+        "slide_kyQKiX",
+        "slide_qAJU4t"
+      ],
+      "custom_css": [],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 7,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-4",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_AjCpja": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_iCCWpr": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ collection.metafields.custom.video.value.video_embed.value }}</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_iCCWpr"
+      ],
+      "custom_css": [
+        ".rte iframe {max-width: 100%; aspect-ratio: 16 / 9; width: 100%;}",
+        ".multicolumn-list__item:only-child {max-width: unset;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_VrbBen": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"video-row\">\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/kjQSXlHG1E8?si=Fz_7pZQKTvAAETJu\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/nbXBpYtfz1Q?si=GdibvMxbub9PKTks\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n  <div class=\"video-item\">\n    <iframe width=\"360\" height=\"300\" src=\"https://www.youtube.com/embed/XWIGUHyCzgM?si=QjJwGe80mR5xoP4\" frameborder=\"0\" allowfullscreen></iframe>\n  </div>\n</div>\n\n<style>\n  .video-row {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: center; \n  }\n\n  .video-item {\n    width: calc(33.33% - 20px); /* Adjusted width to account for margins */\n    margin: 10px; \n  }\n\n  /* Mobile: One video per row */\n  @media (max-width: 768px) { \n    .video-item {\n      width: 100%; \n    }\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "slideshow_PMhYb6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_6wEitz": {
+          "type": "slide",
+          "repeater": "{{ collection.metafields.custom.slideshow_images.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6wEitz"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "small",
+        "slider_visual": "counter",
+        "auto_rotate": true,
+        "change_slides_speed": 7,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "multirow_GcGe4a": {
+      "type": "multirow",
+      "blocks": {
+        "row_Nnwn9J": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/BON_Living_Collection_With_Full_Aluminum_Rust_Free_Body_and_well_design_feature.png",
+            "caption": "",
+            "heading": "Premium Full Aluminum Rust Free Body",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_acQymr": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/BON_Living_Fire_Pit_Collection_perfect_match_with_BON_Pergola_Pergola_combo.png",
+            "caption": "",
+            "heading": "Perfect match with BON Pergola Pergola combo",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_PzRd9k": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/BON_Living_Fire_Pit_Collection_With_Real_Thick_Premium_Teak_Wood.png",
+            "caption": "",
+            "heading": "With Real Thick Premium Teak Wood",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_Nnwn9J",
+        "row_acQymr",
+        "row_PzRd9k"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_TX9mhU": {
+      "type": "featured-product",
+      "blocks": {
+        "text_9QbaAB": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_DeLDB8": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_qJ3GNH": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_jMtfxc": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_BTKyfa": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_qJRigP": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_phkE8D": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_9QbaAB",
+        "title_DeLDB8",
+        "price_qJ3GNH",
+        "variant_picker_jMtfxc",
+        "quantity_selector_BTKyfa",
+        "buy_buttons_qJRigP",
+        "share_phkE8D"
+      ],
+      "settings": {
+        "product": "cypresscollection",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_CMkX76": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_UCgU3p": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.main_feature_grid_items.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_UCgU3p"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
+        ".multicolumn-card__info {padding: 1rem;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_yBrTWn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_CtjUYm": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.brand.value.product_quality.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "{{ block.repeater.description | metafield_tag }}",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_CtjUYm"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_aWYaBQ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_8Uphpz": {
+          "type": "column",
+          "repeater": "{{ collection.metafields.custom.brand.value.main_items.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "{{ block.repeater.name.value }}",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_8Uphpz"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".multicolumn-card__image-wrapper {margin: 0;}",
+        ".multicolumn-card__info {padding-left: 0; padding-right: 0;}"
+      ],
+      "settings": {
+        "title": "{{ collection.metafields.custom.brand.value.name.value }} {{ collection.metafields.custom.brand.value.tagline.value }}",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "circle",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_c6Xj9E": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_NBhTwt": {
+          "type": "heading",
+          "settings": {
+            "heading": "{{ collection.title }}",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NBhTwt"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".banner:has(.placeholder) {display: none;}"
+      ],
+      "settings": {
+        "image": "{{ collection.image }}",
+        "image_overlay_opacity": 30,
+        "image_height": "small",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "rich_text_UNQnHW": {
+      "type": "rich-text",
+      "blocks": {
+        "text_HCQ9nk": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Fire Pits & Outdoor Furniture</h2><p>The BON Pergola fire pit and furniture collection is designed to elevate outdoor environments with a perfect balance of comfort, style, and functionality. Our premium fire pits bring warmth and ambiance to patios, gardens, and lounge areas, making outdoor gatherings more enjoyable throughout the year. Paired with modern outdoor furniture, this collection transforms simple spaces into luxurious extensions of the home.</p><p>Each piece is crafted with durable materials built to withstand outdoor conditions while maintaining a refined and contemporary appearance. From sleek seating arrangements to stylish fire pit designs, every product is made to complement modern outdoor architecture. This collection is ideal for homeowners and commercial spaces seeking to create welcoming, visually appealing outdoor settings.</p><h3>Designed for Comfort, Built for Lasting Outdoor Performance</h3><p>Outdoor furniture and fire pits from BON Pergola are engineered to deliver long-lasting performance without compromising on design. Weather-resistant materials, stable construction, and modern aesthetics ensure each product remains reliable and attractive in all seasons. Whether you are hosting guests or enjoying a quiet evening outdoors, this collection enhances every moment.</p><p>With a focus on both practicality and luxury, our fire pit and furniture range blends seamlessly with pergola structures and outdoor living systems. The result is a cohesive outdoor space that feels warm, functional, and visually stunning.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_HCQ9nk"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "custom_liquid_FwjbAm",
+    "slideshow_h3Kt3w",
+    "product-grid",
+    "multicolumn_AjCpja",
+    "custom_liquid_VrbBen",
+    "slideshow_PMhYb6",
+    "multirow_GcGe4a",
+    "featured_product_TX9mhU",
+    "multicolumn_CMkX76",
+    "multicolumn_yBrTWn",
+    "multicolumn_aWYaBQ",
+    "image_banner_c6Xj9E",
+    "rich_text_UNQnHW"
+  ]
+}

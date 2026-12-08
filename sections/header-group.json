@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.header.name",
   "type": "header",
@@ -8,37 +17,180 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Welcome to our store",
-            "text_alignment": "center",
-            "color_scheme": "scheme-1",
+            "text": "#1 North American Aluminum Motorized Louver Pergola Kit ",
+            "link": ""
+          }
+        },
+        "announcement_iawJiF": {
+          "type": "announcement",
+          "settings": {
+            "text": "120,000+ Satisfied customers worldwide with 0.06% return rate",
+            "link": ""
+          }
+        },
+        "announcement_Kced9B": {
+          "type": "announcement",
+          "settings": {
+            "text": "Price match guarantee on same-quality pergolas (ask us for details)",
             "link": ""
           }
         }
       },
       "block_order": [
-        "announcement-bar-0"
-      ]
+        "announcement-bar-0",
+        "announcement_iawJiF",
+        "announcement_Kced9B"
+      ],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "show_line_separator": true,
+        "show_social": false,
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "custom_liquid_ixW8JF": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".button--small {font-size: 1.2rem; padding: 0.5rem 2rem; min-width: unset; font-weight: bold; font-family: var(--font-heading-family); min-height: 44px;}",
+        ".container {display: flex; justify-content: space-between; align-items: center;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width container\">\n\t<div class=\"item\">\n<a class=\"button button--small button--secondary\" href=\"https://yodoko.com/\">Yodoko</a> <a class=\"button button--small button--primary\" href=\"#\">BON Pergola</a>\n\n</div>\n\t<div class=\"item\"><a class=\"announcement-bar__link link link--text\" href=\"tel:+19497163678\"><p class=\"announcement-bar__message h5\">Contact us: (949) 716-3678</p></a>\n</div>\n</div>",
+        "color_scheme": "scheme-2",
+        "padding_top": 16,
+        "padding_bottom": 8
+      }
+    },
+    "1787777328473c3b61": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_16ce482_ffCzHd": {
+          "type": "ai_gen_block_16ce482",
+          "settings": {
+            "yodoko_link": "https://yodokosheds.com",
+            "grayscale_opacity": 0.7,
+            "logo_height": 60,
+            "logo_spacing": 30,
+            "phone_number": "(555) 123-4567",
+            "show_phone_icon": true,
+            "phone_color": "#000000",
+            "phone_size": 16,
+            "phone_weight": "500",
+            "background_color": "#ffffff",
+            "bookmark_depth": 20,
+            "bookmark_notch_width": 20,
+            "border_radius": 8,
+            "vertical_padding": 20,
+            "horizontal_padding": 40,
+            "mobile_gap": 15,
+            "desktop_width_percent": 100
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_fdbe91b_wz7KmB": {
+          "type": "ai_gen_block_fdbe91b",
+          "settings": {
+            "bon_logo": "shopify://shop_images/BON_PERGOLA_logo_1920P_508ea796-3e8d-4e17-a2dc-8f79af3e03b8.png",
+            "bon_logo_width": 230,
+            "yodoko_logo": "shopify://shop_images/YODOKO_R.jpg",
+            "yodoko_logo_width": 150,
+            "yodoko_logo_opacity": 0.4,
+            "yodoko_hover_grayscale": 0,
+            "logo_gap": 30,
+            "phone_number": "(949) 716-3678",
+            "show_phone_icon": true,
+            "phone_font_size": 16,
+            "phone_font_weight": "500",
+            "phone_icon_size": 20,
+            "phone_color": "#000000",
+            "phone_hover_color": "#666666",
+            "desktop_width_percent": 100,
+            "max_width": 1200,
+            "vertical_padding": 0,
+            "horizontal_padding": 20,
+            "background_color": "#ffffff"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_16ce482_ffCzHd",
+        "ai_gen_block_fdbe91b_wz7KmB"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "announcement_bar_BChMrc": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_FmpaNE": {
+          "type": "announcement",
+          "settings": {
+            "text": "Contact us: (949) 716-3678",
+            "link": "tel:+19497163678"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_FmpaNE"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.announcement-bar__link {justify-content: flex-end; }}",
+        "svg {display: none;}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "show_line_separator": true,
+        "show_social": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
     },
     "header": {
       "type": "header",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.header__heading-logo {width: 400px; }}",
+        "@media screen and (max-width: 749px) {.header {padding-left: 1rem; padding-right: 1rem; } .header__heading-link {padding: 0 0 0 1rem; }}"
+      ],
       "settings": {
-        "color_scheme": "scheme-1",
-        "logo_position": "middle-left",
+        "logo_position": "top-center",
         "menu": "main-menu",
-        "menu_type_desktop": "dropdown",
-        "sticky_header_type": "on-scroll-up",
+        "menu_type_desktop": "mega",
+        "sticky_header_type": "none",
         "show_line_separator": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
-        "mobile_logo_position": "center",
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "enable_customer_avatar": false,
+        "mobile_logo_position": "left",
         "margin_bottom": 0,
-        "padding_top": 20,
-        "padding_bottom": 20
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_4yryDW": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script src=\"https://bon-pergola-files.s3.eu-north-1.amazonaws.com/WEBFLOW_script.js\"></script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },
   "order": [
     "announcement-bar",
-    "header"
+    "custom_liquid_ixW8JF",
+    "1787777328473c3b61",
+    "announcement_bar_BChMrc",
+    "header",
+    "custom_liquid_4yryDW"
   ]
 }
