@@ -28,6 +28,15 @@
           <div class="bp-buy__body">{{ block.settings.body }}</div>
         </li>
       {%- endfor -%}
+    {%- if section.settings.call_label != blank or section.settings.cta_heading != blank -%}
+      <li class="bp-buy__cta">
+        {%- if section.settings.cta_heading != blank -%}<p class="bp-buy__cta-h">{{ section.settings.cta_heading }}</p>{%- endif -%}
+        {%- if section.settings.call_label != blank -%}
+          <a class="bp-buy__btn" href="{{ section.settings.call_url }}">{{ section.settings.call_label }} →</a>
+        {%- endif -%}
+        {%- if section.settings.text_line != blank -%}<div class="bp-buy__cta-sub">{{ section.settings.text_line }}</div>{%- endif -%}
+      </li>
+    {%- endif -%}
     </ol>
 
     {%- if infos.size > 0 -%}
@@ -41,15 +50,6 @@
       </div>
     {%- endif -%}
 
-    {%- if section.settings.call_label != blank or section.settings.cta_heading != blank -%}
-      <div class="bp-buy__cta">
-        {%- if section.settings.cta_heading != blank -%}<p class="bp-buy__cta-h">{{ section.settings.cta_heading }}</p>{%- endif -%}
-        {%- if section.settings.call_label != blank -%}
-          <a class="bp-buy__btn" href="{{ section.settings.call_url }}">{{ section.settings.call_label }} →</a>
-        {%- endif -%}
-        {%- if section.settings.text_line != blank -%}<div class="bp-buy__cta-sub">{{ section.settings.text_line }}</div>{%- endif -%}
-      </div>
-    {%- endif -%}
   </div>
 </section>
 
@@ -77,7 +77,8 @@
 .bp-buy__band { margin-top: 64px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; border-top: 1px solid #e3e3e3; border-bottom: 1px solid #e3e3e3; padding: 28px 0; }
 .bp-buy__info-h { font-family: var(--bp-head-font); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; color: #a32661; margin: 0 0 8px; }
 .bp-buy__info-b, .bp-buy__info-b p { font-size: 14px; line-height: 1.55; color: #4a4a48; margin: 0; }
-.bp-buy__cta { text-align: center; margin-top: 56px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.bp-buy__cta { list-style: none; margin: 0; text-align: left; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 12px; border-top: 1px solid var(--bp-accent); padding-top: 22px; }
+.bp-buy__cta::marker { content: none; }
 .bp-buy__cta-h { font-family: var(--bp-head-font); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 17px; margin: 0; color: #111111; }
 .bp-buy__btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 14px 26px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 2px; text-decoration: none; font-family: var(--bp-head-font); background: #111111; color: #ffffff; transition: background .25s ease; }
 .bp-buy__btn:hover, .bp-buy__btn:focus-visible { background: #a32661; color: #ffffff; }
@@ -96,7 +97,7 @@
   .bp-buy__num { font-size: 40px; }
   .bp-buy__h3 { font-size: 17px; }
   .bp-buy__band { grid-template-columns: 1fr; gap: 20px; margin-top: 40px; }
-  .bp-buy__cta { margin-top: 40px; }
+  .bp-buy__cta { margin-top: 0; }
   .bp-buy__btn { width: 100%; justify-content: center; }
 }
 {% endstyle %}
