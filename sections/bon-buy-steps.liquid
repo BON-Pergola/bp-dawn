@@ -34,6 +34,9 @@
         {%- if section.settings.call_label != blank -%}
           <a class="bp-buy__btn" href="{{ section.settings.call_url }}">{{ section.settings.call_label }} →</a>
         {%- endif -%}
+        {%- if section.settings.text_label != blank -%}
+          <a class="bp-buy__btn" href="{{ section.settings.text_url }}">{{ section.settings.text_label }} →</a>
+        {%- endif -%}
         {%- if section.settings.text_line != blank -%}<div class="bp-buy__cta-sub">{{ section.settings.text_line }}</div>{%- endif -%}
       </li>
     {%- endif -%}
@@ -80,7 +83,7 @@
 .bp-buy__cta { list-style: none; margin: 0; text-align: left; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 12px; border-top: 1px solid var(--bp-accent); padding-top: 22px; }
 .bp-buy__cta::marker { content: none; }
 .bp-buy__cta-h { font-family: var(--bp-head-font); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; font-size: 17px; margin: 0; color: #111111; }
-.bp-buy__btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 14px 26px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 2px; text-decoration: none; font-family: var(--bp-head-font); background: #111111; color: #ffffff; transition: background .25s ease; }
+.bp-buy__btn { align-self: stretch; justify-content: center; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 14px 26px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 2px; text-decoration: none; font-family: var(--bp-head-font); background: #111111; color: #ffffff; transition: background .25s ease; }
 .bp-buy__btn:hover, .bp-buy__btn:focus-visible { background: #a32661; color: #ffffff; }
 .bp-buy__btn:focus-visible { outline: 2px solid #111111; outline-offset: 2px; }
 .bp-buy__cta-sub, .bp-buy__cta-sub p { font-size: 15px; color: #4a4a48; margin: 0; }
@@ -115,7 +118,9 @@
     { "type": "text", "id": "cta_heading", "label": "Heading above button", "default": "Questions at any step?" },
     { "type": "text", "id": "call_label", "label": "Button label", "default": "Call (949) 716-3678" },
     { "type": "url", "id": "call_url", "label": "Button link" },
-    { "type": "richtext", "id": "text_line", "label": "Line under button", "default": "<p>or text (949) 304-2488</p>" },
+    { "type": "text", "id": "text_label", "label": "Second button label", "default": "Text (949) 304-2488" },
+    { "type": "text", "id": "text_url", "label": "Second button link (e.g. sms:+19493042488)", "default": "sms:+19493042488" },
+    { "type": "richtext", "id": "text_line", "label": "Line under buttons" },
     { "type": "header", "content": "Style" },
     { "type": "color", "id": "accent", "label": "Accent color", "default": "#cb317a" },
     { "type": "color", "id": "background", "label": "Background", "default": "#ffffff" },

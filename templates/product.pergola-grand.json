@@ -705,12 +705,14 @@
         "cta_heading": "Questions at any step?",
         "call_label": "Call (949) 716-3678",
         "call_url": "tel:+19497163678",
-        "text_line": "<p>or text <a href=\"sms:+19493042488\">(949) 304-2488</a></p>",
+        "text_line": "",
         "accent": "#cb317a",
         "background": "#ffffff",
         "padding_top": 72,
         "padding_bottom": 72,
-        "eyebrow": "How it works"
+        "eyebrow": "How it works",
+        "text_label": "Text (949) 304-2488",
+        "text_url": "sms:+19493042488"
       }
     }
   },
