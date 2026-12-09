@@ -42,11 +42,11 @@
         "announcement_Kced9B"
       ],
       "settings": {
-        "color_scheme": "scheme-3",
-        "show_line_separator": true,
-        "show_social": false,
         "auto_rotate": true,
         "change_slides_speed": 5,
+        "color_scheme": "scheme-a3b5e7c2-2d4f-4e8a-b6c1-7f9e0d2a4b53",
+        "show_line_separator": true,
+        "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false
       }
@@ -143,11 +143,11 @@
         "svg {display: none;}"
       ],
       "settings": {
-        "color_scheme": "scheme-2",
-        "show_line_separator": true,
-        "show_social": false,
         "auto_rotate": false,
         "change_slides_speed": 5,
+        "color_scheme": "scheme-3",
+        "show_line_separator": true,
+        "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false
       }
@@ -160,15 +160,15 @@
       ],
       "settings": {
         "logo_position": "top-center",
+        "mobile_logo_position": "left",
         "menu": "main-menu",
         "menu_type_desktop": "mega",
         "sticky_header_type": "none",
         "show_line_separator": true,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
         "menu_color_scheme": "",
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "mobile_logo_position": "left",
         "margin_bottom": 0,
         "padding_top": 0,
         "padding_bottom": 0
@@ -182,6 +182,15 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "custom_liquid_mono_font": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{%- comment -%} Button/nav font from Theme settings > Typography > Buttons and navigation (type_button_font). Nitti in the Figma design. {%- endcomment -%}\n{%- assign button_font = settings.type_button_font -%}\n{%- assign button_font_medium = button_font | font_modify: 'weight', '500' -%}\n{% style %}\n  {{ button_font | font_face: font_display: 'swap' }}\n  {%- if button_font_medium %}\n  {{ button_font_medium | font_face: font_display: 'swap' }}\n  {%- endif %}\n  :root {\n    --font-button-family: {{ button_font.family }}, {{ button_font.fallback_families }};\n    --font-button-tracking: 0.12em;\n  }\n  .button,\n  .announcement-bar__message,\n  .gm-menu-installed .gm-menu-140126 .gm-item.gm-level-0 > .gm-target > .gm-text {\n    font-family: var(--font-button-family) !important;\n    letter-spacing: var(--font-button-tracking);\n  }\n{% endstyle %}",
+        "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -190,6 +199,7 @@
     "1787777328473c3b61",
     "announcement_bar_BChMrc",
     "header",
-    "custom_liquid_4yryDW"
+    "custom_liquid_4yryDW",
+    "custom_liquid_mono_font"
   ]
 }

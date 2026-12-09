@@ -143,6 +143,17 @@
         "unit": "%",
         "label": "t:settings_schema.typography.settings.body_scale.label",
         "default": 100
+      },
+      {
+        "type": "header",
+        "content": "Buttons and navigation"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_button_font",
+        "default": "roboto_mono_n4",
+        "label": "Font",
+        "info": "Loaded by the Custom Liquid section in the header group."
       }
     ]
   },
