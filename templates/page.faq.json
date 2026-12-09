@@ -285,10 +285,118 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "bon_buy_steps": {
+      "type": "bon-buy-steps",
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "title": "Plan your layout",
+            "body": "<p>Free help with size, post placement, color and louver direction. Choose a standard size or true custom.</p>"
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "title": "Check permits & HOA",
+            "body": "<p>We send a spec sheet for your city or HOA. Engineering needed? We connect you with an engineer (adds 3–4 weeks, at your cost).</p>"
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "title": "Place your order",
+            "body": "<p>Confirm model, size, color and extras. Pick standard freight or white-glove delivery, and an installer or DIY.</p>"
+          }
+        },
+        "s4": {
+          "type": "step",
+          "settings": {
+            "title": "We ship or build it",
+            "body": "<p>In stock: we ship it from our warehouse. Pre-order or custom: we build it in 8–14 weeks.</p>"
+          }
+        },
+        "s5": {
+          "type": "step",
+          "settings": {
+            "title": "Delivery day",
+            "body": "<p>The carrier calls to schedule. Be there, check every crate, and photo or video any damage before you sign.</p>"
+          }
+        },
+        "s6": {
+          "type": "step",
+          "settings": {
+            "title": "Install",
+            "body": "<p>Do it yourself, or ask for a BON-recommended installer.</p>"
+          }
+        },
+        "s7": {
+          "type": "step",
+          "settings": {
+            "title": "Power up & enjoy",
+            "body": "<p>Everything comes pre-programmed. Just power it up and use it, no programming needed.</p>"
+          }
+        },
+        "i1": {
+          "type": "info",
+          "settings": {
+            "title": "Warranty",
+            "body": "<p>Villa Pergola &amp; Villa Pergola 2.0: 10 years structure, 2 years electrical. Weatherproof Pergola: 15 years structure, 5 years electrical.</p>"
+          }
+        },
+        "i2": {
+          "type": "info",
+          "settings": {
+            "title": "Parts for years",
+            "body": "<p>Louvers, brackets, controllers and remotes stay available, even after the warranty.</p>"
+          }
+        },
+        "i3": {
+          "type": "info",
+          "settings": {
+            "title": "Returns",
+            "body": "<p>30 days, 15% minimum restocking fee. Custom orders can't be returned.</p>"
+          }
+        },
+        "i4": {
+          "type": "info",
+          "settings": {
+            "title": "Visit our showroom",
+            "body": "<p>2781 Dow Ave., Tustin, CA 92780</p>"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ],
+      "settings": {
+        "heading": "How buying a BON Pergola works",
+        "subheading": "Buy direct with no dealer markup. You pick the size and color — we handle the engineering.",
+        "cta_heading": "Questions at any step?",
+        "call_label": "Call (949) 716-3678",
+        "call_url": "tel:+19497163678",
+        "text_line": "<p>or text <a href=\"sms:+19493042488\">(949) 304-2488</a></p>",
+        "accent": "#DB1B7B",
+        "background": "#f7f7f7",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
     }
   },
   "order": [
     "main",
+    "bon_buy_steps",
     "multicolumn_jbGEnX",
     "custom_liquid_3L9Tb7",
     "collapsible_content_9NdRW6",
