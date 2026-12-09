@@ -14,66 +14,70 @@
     "footer": {
       "type": "footer",
       "blocks": {
-        "link_list_cFL4ky": {
-          "type": "link_list",
+        "brand_information_6dBpni": {
+          "type": "brand_information",
           "settings": {
-            "heading": "Get in Touch",
-            "menu": "footer"
+            "show_social": true
           }
         },
-        "link_list_ri3b7K": {
-          "type": "link_list",
+        "text_fR4Q9D": {
+          "type": "text",
           "settings": {
-            "heading": "Policies & more",
-            "menu": "custom"
+            "heading": "",
+            "subtext": ""
           }
         },
         "text_eYdfJp": {
           "type": "text",
           "settings": {
             "heading": "Locations",
-            "subtext": "<p><strong>Showroom/Warehouse:<br/></strong>Monday-Friday 10am - 5pm<br/>Weekend Appointment Only<br/>2781 Dow Ave.<br/>Tustin, CA 92780<br/>(949) 716-3678</p><p><strong>Warehouse:</strong><br/>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670</p>"
+            "subtext": "<p><em>Showroom / Warehouse:</em><br/>Mon - Fri: 10am - 5pm</p><p>2781 Dow Ave.<br/>Tustin, CA 92780<br/>(949) 716-3678</p><h2>Warehouse</h2><p>8945 Dice Rd<br/>Santa Fe Springs, CA, 90670<br/>(949) 716-3678</p>"
           }
         },
-        "image_6UeKQx": {
-          "type": "image",
+        "link_list_ri3b7K": {
+          "type": "link_list",
           "settings": {
-            "image": "shopify://shop_images/2_80abb70a-3342-4266-955a-badf9cddecb4.png",
-            "image_width": 200,
-            "alignment": "center"
+            "heading": "Policies & More",
+            "menu": "custom"
           }
         },
-        "image_pNNUx4": {
-          "type": "image",
+        "link_list_cFL4ky": {
+          "type": "link_list",
+          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/1.png",
-            "image_width": 200,
-            "alignment": "center"
+            "heading": "Here for you—all the way through.",
+            "menu": "footer"
           }
         }
       },
       "block_order": [
-        "link_list_cFL4ky",
-        "link_list_ri3b7K",
+        "brand_information_6dBpni",
+        "text_fR4Q9D",
         "text_eYdfJp",
-        "image_6UeKQx",
-        "image_pNNUx4"
+        "link_list_ri3b7K",
+        "link_list_cFL4ky"
       ],
       "custom_css": [
-        ".footer__copyright.caption .copyright__content:nth-of-type(2) {display: none;}"
+        ".footer__copyright.caption .copyright__content:nth-of-type(2) {display: none;}",
+        ".footer-block__heading,h3,h2 {font-family: var(--font-body-family); font-weight: 700;}",
+        "h3,.footer-block__brand-info p {margin: 0;}",
+        "p,h2 {font-size: 1.4rem; color: rgba(var(--color-foreground), 0.75);}",
+        "h3 {margin: 0.5rem 0 0 0;}",
+        ".footer-block__brand-info .footer-block__heading,h3 {color: #e3ab39;}",
+        ".footer-block__brand-info a {font-style: italic; text-decoration: none;}"
       ],
       "settings": {
         "color_scheme": "scheme-c9d8e1f0-5a6b-4c7d-8e9f-0a1b2c3d4e75",
         "newsletter_enable": true,
         "newsletter_heading": "Subscribe to our emails",
         "enable_follow_on_shop": false,
-        "show_social": true,
+        "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "payment_enable": true,
+        "payment_enable": false,
         "show_policy": true,
         "margin_top": 0,
-        "padding_top": 16,
+        "padding_top": 64,
         "padding_bottom": 0
       }
     }
