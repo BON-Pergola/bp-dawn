@@ -462,57 +462,6 @@
         "padding_bottom": 52
       }
     },
-    "meet_the_founders": {
-      "type": "image-with-text",
-      "blocks": {
-        "caption": {
-          "type": "caption",
-          "settings": {
-            "caption": "MEET THE FOUNDERS",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>We wanted to make great outdoor living possible for more families. So we built a pergola that's thoughtfully engineered, customizable, and made to last.</p><p>And we back it with real people who care, ready to answer questions and figure things out with you.</p><p><strong>From our family to yours,</strong></p>",
-            "text_style": "body"
-          }
-        },
-        "button": {
-          "type": "button",
-          "settings": {
-            "button_label": "OUR STORY",
-            "button_link": "shopify://pages/about-us",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "caption",
-        "text",
-        "button"
-      ],
-      "custom_css": [
-        ".image-with-text__text.rte {font-weight: 500; padding-bottom: 7rem; background: url(https://cdn.shopify.com/s/files/1/0730/6808/5552/files/bon-home-founders-signature.png) 0 100%/207px auto no-repeat;}"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/bon-home-founders.png",
-        "height": "adapt",
-        "desktop_image_width": "small",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "scheme-3",
-        "color_scheme": "scheme-3",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "image_banner_GiGGUU": {
       "type": "image-banner",
       "blocks": {
@@ -547,6 +496,7 @@
         "text_aP8mb4",
         "buttons_dw3kXV"
       ],
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/bon-home-founders-signature.png",
@@ -562,6 +512,75 @@
         "mobile_content_alignment": "center",
         "show_text_below": true
       }
+    },
+    "custom_liquid_VVYTn4": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{%- assign founders = images['bon-home-founders.png'] -%}\n{%- assign signature = images['bon-home-founders-signature.png'] -%}\n<div class=\"bon-founders\">\n  <div class=\"bon-founders__content\">\n    <p class=\"bon-founders__caption caption-with-letter-spacing\">Meet the founders</p>\n    <div class=\"bon-founders__text rte\">\n      <p>We wanted to make great outdoor living possible for more families. So we built a pergola that's thoughtfully engineered, customizable, and made to last.</p>\n      <p>And we back it with real people who care, ready to answer questions and figure things out with you.</p>\n      <p>From our family to yours,</p>\n    </div>\n    {%- if signature -%}\n      {{ signature | image_url: width: 600 | image_tag: class: 'bon-founders__signature', alt: \"Founders' signature\", loading: 'lazy' }}\n    {%- endif -%}\n    <a href=\"/pages/about-us\" class=\"button\">OUR STORY</a>\n  </div>\n  {%- if founders -%}\n    <div class=\"bon-founders__media\">\n      {{ founders | image_url: width: 1500 | image_tag: alt: 'BON Pergola founders', loading: 'lazy', widths: '600, 900, 1200, 1500', sizes: '(min-width: 750px) 45vw, 100vw' }}\n    </div>\n  {%- endif -%}\n</div>\n<style>\n  .bon-founders { display: grid; grid-template-columns: 1fr; }\n  .bon-founders__content { padding: 0 5rem 5rem; }\n  .bon-founders__caption { margin: 0 -5rem 3rem; padding: 1.2rem 5rem; border-top: 1px solid rgb(var(--color-foreground)); border-bottom: 1px solid rgb(var(--color-foreground)); }\n  .bon-founders__text { font-weight: 500; }\n  .bon-founders__text p:last-child { margin-bottom: 1.5rem; }\n  .bon-founders__signature { display: block; width: 207px; height: auto; margin-bottom: 3rem; }\n  .bon-founders__media img { display: block; width: 100%; height: 100%; object-fit: cover; }\n  @media screen and (min-width: 750px) {\n    .bon-founders { grid-template-columns: 55% 45%; align-items: stretch; }\n    .bon-founders__content { padding: 0 6rem 6rem; }\n    .bon-founders__caption { margin: 0 -6rem 3.5rem; padding: 1.2rem 6rem; }\n  }\n</style>",
+        "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_liquid_e8tDpF": {
+      "type": "multicolumn-liquid",
+      "blocks": {
+        "column_pi6PGp": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>We wanted to make great outdoor living possible for more families. So we built a pergola that's thoughtfully engineered, customizable, and made to last.</p><p>And we back it with real people who care, ready to answer questions and figure things out with you.</p><p>From our family to yours,</p>",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "link",
+            "custom_liquid": "{%- assign signature = images['bon-home-founders-signature.png'] -%}\n<div>\n      {{ signature | image_url: width: 200 | image_tag: class: 'bon-founders__signature', alt: \"Founders' signature\", loading: 'lazy' }}\n</div>"
+          }
+        },
+        "column_F8LC6E": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/bon-home-founders.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "liquid_location": "media",
+            "custom_liquid": "{%- style -%}\n  #shopify-section-{{ section.id }} .multicolumn-card__info:has(p){\ndisplay: flex;\n  flex-direction: column;\njustify-content: center;\n  }\n\n{%- endstyle -%}"
+          }
+        }
+      },
+      "block_order": [
+        "column_pi6PGp",
+        "column_F8LC6E"
+      ],
+      "custom_css": [
+        ".gradient > div {padding: 0;}",
+        "P + P {margin-top: 2rem;}",
+        "h2 {font-family: var(--font-button-family) !important; border: 1px solid black; border-width: 0px 1px 0px 1px; font-size: 16px; padding: 1rem; margin-left: 3rem;}",
+        ".multicolumn__title {border: 1px solid black; border-width: 1px 0px 1px 0px; margin-bottom: 1rem;}",
+        ".button {margin-top: 0; position: absolute; bottom: 0; left: 50%; transform: translate(-50%, -50%);}",
+        ".multicolumn-card__image-wrapper {margin: -8rem 0 0 0;}",
+        ".multicolumn-card,.multicolumn-card__info {padding-bottom: 0; height: 100%;}"
+      ],
+      "name": "Multicolumn Custom Liquid",
+      "settings": {
+        "title": "MEET THE FOUNDERS",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "OUR STORY",
+        "button_link": "shopify://pages/about-us",
+        "color_scheme": "scheme-3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -574,7 +593,8 @@
     "give_us_a_call",
     "pergola_types",
     "refreshingly_sensible",
-    "meet_the_founders",
-    "image_banner_GiGGUU"
+    "image_banner_GiGGUU",
+    "custom_liquid_VVYTn4",
+    "multicolumn_liquid_e8tDpF"
   ]
 }
