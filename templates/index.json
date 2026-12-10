@@ -547,7 +547,7 @@
             "link_label": "",
             "link": "",
             "liquid_location": "media",
-            "custom_liquid": "{%- style -%}\n  #shopify-section-{{ section.id }} .multicolumn-card__info:has(p){\ndisplay: flex;\n  flex-direction: column;\njustify-content: center;\n  }\n\n{%- endstyle -%}"
+            "custom_liquid": "{%- style -%}\n  #shopify-section-{{ section.id }} .multicolumn-card__info:has(p){\ndisplay: flex;\n  flex-direction: column;\njustify-content: center;\n  }\n@media screen and (min-width: 750px) {\n#shopify-section-{{ section.id }} .multicolumn-card__image-wrapper {\n  margin: -8rem 0 0 0;\n}\n#shopify-section-{{ section.id }} .gradient > div {\n  padding: 0;\n}\n}\n{%- endstyle -%}"
           }
         }
       },
@@ -556,12 +556,10 @@
         "column_F8LC6E"
       ],
       "custom_css": [
-        ".gradient > div {padding: 0;}",
-        "P + P {margin-top: 2rem;}",
+        "p + P {margin-top: 2rem;}",
         "h2 {font-family: var(--font-button-family) !important; border: 1px solid black; border-width: 0px 1px 0px 1px; font-size: 16px; padding: 1rem; margin-left: 3rem;}",
         ".multicolumn__title {border: 1px solid black; border-width: 1px 0px 1px 0px; margin-bottom: 1rem;}",
         ".button {margin-top: 0; position: absolute; bottom: 0; left: 50%; transform: translate(-50%, -50%);}",
-        ".multicolumn-card__image-wrapper {margin: -8rem 0 0 0;}",
         ".multicolumn-card,.multicolumn-card__info {padding-bottom: 0; height: 100%;}"
       ],
       "name": "Multicolumn Custom Liquid",
