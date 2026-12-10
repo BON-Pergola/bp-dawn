@@ -500,7 +500,7 @@
       "settings": {
         "image": "shopify://shop_images/bon-home-founders.png",
         "height": "adapt",
-        "desktop_image_width": "medium",
+        "desktop_image_width": "small",
         "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
@@ -511,6 +511,56 @@
         "color_scheme": "scheme-3",
         "padding_top": 0,
         "padding_bottom": 0
+      }
+    },
+    "image_banner_GiGGUU": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_3hQjji": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_aP8mb4": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_dw3kXV": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3hQjji",
+        "text_aP8mb4",
+        "buttons_dw3kXV"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/bon-home-founders-signature.png",
+        "image_2": "shopify://shop_images/bon-home-founders.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
       }
     }
   },
@@ -524,6 +574,7 @@
     "give_us_a_call",
     "pergola_types",
     "refreshingly_sensible",
-    "meet_the_founders"
+    "meet_the_founders",
+    "image_banner_GiGGUU"
   ]
 }
