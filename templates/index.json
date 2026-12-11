@@ -44,11 +44,11 @@
         "buttons"
       ],
       "custom_css": [
-        ".banner__buttons{max-width:max-content;gap:2rem}",
-        ".banner__buttons .button{min-width:unset;padding:0 3rem;min-height:44px}",
-        ".banner__buttons .button:first-child{font-weight:500;padding:0;background:repeating-linear-gradient(-45deg,#e3ab39 0 1px,transparent 1px 4px) 0 100%/100% 8px no-repeat}",
-        ".banner__buttons .button:first-child:after{box-shadow:none}",
-        ".banner__buttons .button:first-child:hover{background:linear-gradient(#e3ab39 0 0) 0 100%/100% 8px no-repeat}"
+        ".banner__buttons {max-width: max-content; gap: 2rem;}",
+        ".banner__buttons .button {min-width: unset; padding: 0 3rem; min-height: 44px;}",
+        ".banner__buttons .button:first-child {font-weight: 500; padding: 0; background: repeating-linear-gradient( -45deg, #e3ab39 0 1px, transparent 1px 4px ) 0 100%/100% 8px no-repeat;}",
+        ".banner__buttons .button:first-child:after {box-shadow: none;}",
+        ".banner__buttons .button:first-child:hover {background: linear-gradient(#e3ab39 0 0) 0 100%/100% 8px no-repeat;}"
       ],
       "settings": {
         "image": "shopify://shop_images/bon-home-hero.jpg",
@@ -111,7 +111,7 @@
         ".rte {font-size: 25.2px; letter-spacing: -0.027em; line-height: 1.28;}"
       ],
       "settings": {
-        "image": "shopify://shop_images/DRAFT_-_Custom_Pergola_Variations.gif",
+        "image": "shopify://shop_images/DRAFT_-_Custom_Pergola_Variations_1.gif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
