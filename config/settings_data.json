@@ -301,7 +301,7 @@
       },
       "scheme-6f1c2a40-8f3e-4c1b-9d52-1a7e3b9c0d11": {
         "settings": {
-          "background": "#F3EEEA",
+          "background": "#f3eeea",
           "background_gradient": "",
           "text": "#272019",
           "button": "#e3ab39",
@@ -539,8 +539,8 @@
       ".product-form__input .form__label {font-weight: bold;}",
       "span[data-selected-value] {font-weight: initial;}",
       ".custom-description {color: #db1b7b; font-weight: bold;}",
-      ".button--secondary {background: linear-gradient(currentColor 0 0) 0 4px/100% 1px, linear-gradient(currentColor 0 0) 0 calc(100% - 4px) / 100% 1px, linear-gradient(currentColor 0 0) 4px 0/1px 100%, linear-gradient(currentColor 0 0) calc(100% - 4px) 0/1px 100%; background-repeat: no-repeat;}",
-      ".button--secondary:after,.button--secondary:before {box-shadow: none !important;}"
+      " .button--secondary {background-image: linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0); background-size: 100% var(--buttons-border-width), 100% var(--buttons-border-width), var(--buttons-border-width) 100%, var(--buttons-border-width) 100%; background-position: left 0 top 4px, left 0 bottom 4px, left 4px top 0, right 4px top 0; background-repeat: no-repeat;}",
+      ".button--secondary:after {inset: calc(var(--buttons-border-width) + 4px);}"
     ]
   }
 }
