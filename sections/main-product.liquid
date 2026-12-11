@@ -732,10 +732,10 @@
         <script type="application/json" id="ProductJSON-{{ product.id }}">
           {{ product.media | where: 'media_type', 'model' | json }}
         </script>
-        <script src="{{ 'product-model.js' 
-      {% render 'configurator-data', product: product %}
-| asset_url }}" defer></script>
+        <script src="{{ 'product-model.js' | asset_url }}" defer></script>
       {%- endif -%}
+
+      {% render 'configurator-data', product: product %}
 
       {%- liquid
         if product.selected_or_first_available_variant.featured_media
