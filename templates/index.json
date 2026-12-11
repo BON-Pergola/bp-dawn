@@ -70,7 +70,7 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Built around <em>you.</em>",
+            "heading": "Built around <span style=\"text-decoration:underline\"><em>you</em></span><em>.</em>",
             "heading_size": "h2"
           }
         },
@@ -105,10 +105,9 @@
         "button"
       ],
       "custom_css": [
-        ".image-with-text__heading {font-family: var(--font-body-family); font-weight: 600; font-size: 34.6px; letter-spacing: -0.02em; color: #983a29;}",
-        ".image-with-text__heading em {font-style: normal; text-decoration: underline 2px; text-underline-offset: 0.15em;}",
-        ".image-with-text__text--caption {font-weight: 500; font-size: 26.5px; letter-spacing: -0.016em; line-height: 1.2;}",
-        ".rte {font-size: 25.2px; letter-spacing: -0.027em; line-height: 1.28;}"
+        ".image-with-text__heading {font-family: var(--font-body-family); font-weight: 600; color: #983a29;}",
+        ".image-with-text__text--caption {font-weight: 500;}",
+        "img {object-fit: contain;}"
       ],
       "settings": {
         "image": "shopify://shop_images/DRAFT_-_Custom_Pergola_Variations_1.gif",
