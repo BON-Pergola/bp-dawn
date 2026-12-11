@@ -1,1 +1,629 @@
-{"sections":{"main":{"type":"main-product","blocks":{"okendo_star_rating_mE9zmy":{"type":"shopify:\/\/apps\/okendo\/blocks\/star-rating\/bb689e69-ea70-4661-8fb7-ad24a2e23c29","settings":{"product":"{{product}}"}},"title":{"type":"title","settings":{}},"caption":{"type":"text","settings":{"text":"{{ product.metafields.descriptors.subtitle.value }}","text_style":"subtitle"}},"price":{"type":"price","settings":{}},"variant_picker":{"type":"variant_picker","settings":{"picker_type":"dropdown","swatch_shape":"square"}},"text_J3JLtj":{"type":"text","settings":{"text":"❓ Can't find the color or size you want? Talk to us! We build customizable pergola.","text_style":"body"}},"text_txNfEc":{"type":"text","settings":{"text":"✨ Try With  <a href=\"\/pages\/standard-config-tool\" target=\"_blank\" title=\"Standard Config Tool\"><strong>3D view  <\/strong><\/a>👀 or <a href=\"\/pages\/pergola-systems\" target=\"_blank\" title=\"Pergola Systems\"><strong>Order Form <\/strong><\/a>📝","text_style":"body"}},"collapsible_tab_XT9Jxq":{"type":"collapsible_tab","disabled":true,"settings":{"heading":"Want another way of ordering?","icon":"check_mark","content":"<p>CLICK &gt;&gt;&gt; <a href=\"\/pages\/standard-config-tool\" target=\"_blank\" title=\"Standard Config Tool\">3D view <\/a><br\/><br\/>CLICK &gt;&gt;&gt; <a href=\"\/pages\/pergola-systems\" target=\"_blank\" title=\"Pergola Systems\">List view - Order Form<\/a><\/p>","page":""}},"custom_liquid_EGRMqD":{"type":"custom_liquid","settings":{"custom_liquid":"{%- assign product_form_id = 'product-form-' | append: section.id -%}\n{% for variant in product.variants %}\n  {% assign status = \"\" %}\n  {% assign sofa_variant = product.selected_or_first_available_variant %}\n  {% if sofa_variant.id == variant.id %}\n    {% assign status = variant.metafields.custom.delivery_status %}\n      {% if status != blank %}\n        <div class=\"custom-description\">\n          {{ status }}\n          <input type=\"hidden\" name=\"properties[Status]\" value=\"{{ status | escape }}\" form=\"{{ product_form_id }}\">\n        <\/div>\n      {% endif %}\n  {% endif %}\n{% endfor %}\n\n\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n <\/script>"}},"quantity_selector":{"type":"quantity_selector","settings":{}},"easify_options_easify_product_options_ThqmaW":{"type":"shopify:\/\/apps\/easify-options\/blocks\/easify-product-options\/d2288b18-c1ba-42f5-b3b3-26c75c8820bf","settings":{}},"buy_buttons":{"type":"buy_buttons","settings":{"show_dynamic_checkout":false,"show_gift_card_recipient":false}},"trustpilot_trustpilot_product_mini_widget_grTCNq":{"type":"shopify:\/\/apps\/trustpilot\/blocks\/trustpilot_product_mini_widget\/af628f2e-96c9-437f-bc0a-e8f7ff3fa8b4","disabled":true,"settings":{"locale":"en-US","width":100,"height":25,"height_with_explainer":60,"vertical_space":10,"horizontal_alignment":"center","product_skus":"","review_explainer":true,"hide_widget_when_no_reviews":true,"scroll_to_list":true,"font_family":"Helvetica Neue","theme":"light","font_color_light":"#191919","font_color_dark":"#ffffff","star_color":"#00b67b"}},"collapsible_tab_tyk6qY":{"type":"collapsible_tab","settings":{"heading":"PRO TIPS","icon":"check_mark","content":"<p><strong>1.<\/strong> Need you to be on site to receive the pergola.<br\/><strong>2.<\/strong> If you order your pergola, please be there and let your installer know what you ordered before installation to double check such as size, color, or ways of installing.<br\/><strong>3.<\/strong> Please find instruction here: <a href=\"\/pages\/installation-guides\" target=\"_blank\" title=\"Installation Guides\">Instructions<\/a><br\/><strong>4.<\/strong> Please find spec sheet here <a href=\"\/pages\/spec-sheets\" target=\"_blank\" title=\"Spec Sheets\">Spec Sheet<\/a><br\/><strong>5.<\/strong> If you need some help while installing please text AND call 9493042488.<\/p>","page":""}},"collapsible_tab_yHpwww":{"type":"collapsible_tab","settings":{"heading":"HOW TO SERIES","icon":"check_mark","content":"<p><strong>1.<\/strong> How to Fulfill City & HOA requirement <a href=\"https:\/\/youtube.com\/shorts\/szmU9eykJIU?feature=share\" target=\"_blank\" title=\"How to fulfill City & HOA requirement?\">Video<\/a><br\/><strong>2.<\/strong> How to Choose Side Accessories <a href=\"https:\/\/youtube.com\/shorts\/Re-5QZSG0BU?feature=share\" target=\"_blank\" title=\"How to choose accessories?\">Video<\/a><br\/><strong>3.<\/strong> How to Design a Custom Pergola <a href=\"https:\/\/youtube.com\/shorts\/wvgZfPbKn-w?feature=share\" target=\"_blank\" title=\"How to design a custom pergola, BON Pergola\">Video<\/a><\/p>","page":""}},"custom_liquid_4iVVqJ":{"type":"custom_liquid","name":"Easy Installation","disabled":true,"settings":{"custom_liquid":"<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Pro Tips\n    <\/h2>\n  <\/div>\n  {% render 'icon-caret' %}\n<\/summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.<\/p>\n<p>Please note, we recommend having people on site for the unloading process.<\/p>\n<a class=\"link\" href=\"{{ product.metafields.guide.product.value.system.url }}\">See instructions<\/a>\n<\/div>\n<\/details>\n<\/div>"}},"custom_liquid_cqgNXi":{"type":"custom_liquid","name":"Feature bullets","settings":{"custom_liquid":"{% assign feature_bullets = product.metafields.pdp.feature_bullets %}\n{% assign awards = product.metafields.pergola.awards %}\n\n<ul class=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{% for item in feature_bullets.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      <\/span>\n    <\/li>\n{% endfor %}\n{% for item in awards.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      <\/span>\n    <\/li>\n{% endfor %}\n\n<\/ul>"}},"icon_with_text_F9hepQ":{"type":"icon-with-text","settings":{"layout":"vertical","icon_1":"heart","heading_1":"Designed in California","icon_2":"truck","heading_2":"Free US Shipping","icon_3":"lock","heading_3":"Must Have Concrete or Deck Foundation"}},"icon_with_text_8eregh":{"type":"icon-with-text","settings":{"layout":"vertical","icon_1":"snowflake","heading_1":"{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating","icon_2":"lightning_bolt","heading_2":"Engineered to your site's design wind speed: {{ product.metafields.pergola.wind_resistance.value }} MPH (Exposure C) with project-specific engineering.","icon_3":"star","heading_3":""}},"icon_with_text_G8HiNt":{"type":"icon-with-text","settings":{"layout":"vertical","icon_1":"ruler","heading_1":"{{ product.metafields.custom.bottom_clearance_string.value }} bottom clearance","icon_2":"ruler","heading_2":"{{ product.metafields.custom.pergola_height_string.value }} overall","icon_3":"ruler","heading_3":"{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"}}},"block_order":["okendo_star_rating_mE9zmy","title","caption","price","variant_picker","text_J3JLtj","text_txNfEc","collapsible_tab_XT9Jxq","custom_liquid_EGRMqD","quantity_selector","easify_options_easify_product_options_ThqmaW","buy_buttons","trustpilot_trustpilot_product_mini_widget_grTCNq","collapsible_tab_tyk6qY","collapsible_tab_yHpwww","custom_liquid_4iVVqJ","custom_liquid_cqgNXi","icon_with_text_F9hepQ","icon_with_text_8eregh","icon_with_text_G8HiNt"],"custom_css":[".product__tax.caption.rte {display: none;}"],"settings":{"enable_sticky_info":true,"color_scheme":"scheme-1","media_size":"medium","constrain_to_viewport":true,"media_fit":"contain","gallery_layout":"thumbnail_slider","media_position":"left","image_zoom":"lightbox","mobile_thumbnails":"hide","hide_variants":true,"enable_video_looping":false,"padding_top":36,"padding_bottom":16}},"featured_collection_Pi7Grt":{"type":"featured-collection","name":"t:sections.featured-collection.presets.name","settings":{"title":"Accessories","heading_size":"h1","description":"","show_description":false,"description_style":"body","collection":"{{ product.metafields.custom.accessory_collection.value }}","products_to_show":12,"columns_desktop":6,"full_width":false,"show_view_all":true,"view_all_style":"solid","enable_desktop_slider":false,"color_scheme":"","image_ratio":"adapt","image_shape":"default","show_secondary_image":false,"show_vendor":false,"show_rating":false,"quick_add":"bulk","columns_mobile":"2","swipe_on_mobile":false,"padding_top":36,"padding_bottom":36}},"1786762548dac41a42":{"type":"_blocks","settings":{}},"custom_liquid_8GXLDg":{"type":"custom-liquid","name":"Description below the fold","settings":{"custom_liquid":"{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t<\/div>\n<\/div>\n{%- endif -%}","color_scheme":"","padding_top":40,"padding_bottom":52}},"1737504581360e6a37":{"type":"apps","blocks":{"common_ninja_comparison_tables_app_block_QEMd94":{"type":"shopify:\/\/apps\/common-ninja-comparison-tables\/blocks\/app-block\/ec6400d6-5ee0-4f0c-bc55-28e6510f1481","settings":{"isVisible":true,"appId":"c3ac8651-a5a9-4bbc-a014-9445d1a61a09"}}},"block_order":["common_ninja_comparison_tables_app_block_QEMd94"],"settings":{"include_margins":true}},"image_with_text_MDe4MN":{"type":"image-with-text","blocks":{"heading_g9hnzW":{"type":"heading","settings":{"heading":"Easy and smooth assembly","heading_size":"h1"}},"button_Qd6fUn":{"type":"button","settings":{"button_label":"See installation guide","button_link":"{{ product.metafields.guide.product.value.system.url }}","button_style_secondary":false}}},"block_order":["heading_g9hnzW","button_Qd6fUn"],"custom_css":[".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",".image-with-text__media-item:has(.placeholder) {display: none;}"],"settings":{"image":"{{ product.metafields.guide.product.value.image.value }}","height":"adapt","desktop_image_width":"medium","layout":"image_first","desktop_content_position":"middle","desktop_content_alignment":"left","content_layout":"no-overlap","section_color_scheme":"","color_scheme":"scheme-4","image_behavior":"none","mobile_content_alignment":"left","padding_top":36,"padding_bottom":36}},"image_with_text_zPDJ7d":{"type":"image-with-text","blocks":{"heading_dUD7EA":{"type":"heading","settings":{"heading":"Easy and smooth assembly","heading_size":"h1"}},"button_cWwBBe":{"type":"button","settings":{"button_label":"See installation guide","button_link":"{{ product.metafields.guide.variant.value.system.url }}","button_style_secondary":false}}},"block_order":["heading_dUD7EA","button_cWwBBe"],"custom_css":[".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",".image-with-text__media-item:has(.placeholder) {display: none;}"],"settings":{"image":"{{ product.metafields.guide.variant.value.parent.value.image.value }}","height":"adapt","desktop_image_width":"medium","layout":"image_first","desktop_content_position":"middle","desktop_content_alignment":"left","content_layout":"no-overlap","section_color_scheme":"","color_scheme":"scheme-4","image_behavior":"none","mobile_content_alignment":"left","padding_top":36,"padding_bottom":36}},"17545117383de16bf0":{"type":"apps","blocks":{"xo_gallery_xo_gallery_y7WFyn":{"type":"shopify:\/\/apps\/xo-gallery\/blocks\/xo-gallery\/e61dfbaa-1a75-4e4e-bffc-324f17325251","settings":{"id":0,"mid":"{{ product.metafields.custom.image_gallery_id.value }}"}}},"block_order":["xo_gallery_xo_gallery_y7WFyn"],"settings":{"include_margins":true}},"custom_liquid_iGVgHx":{"type":"custom-liquid","disabled":true,"custom_css":["button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}","button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"],"name":"Gallery","settings":{"custom_liquid":"<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>","color_scheme":"","padding_top":40,"padding_bottom":52}},"rich_text_p4kLCb":{"type":"rich-text","blocks":{"heading_6yzchY":{"type":"heading","settings":{"heading":"Product Reviews","heading_size":"h1"}},"text_Xr8cnB":{"type":"text","settings":{"text":"<p>See all <a href=\"\/pages\/reviews\" title=\"Reviews\">reviews<\/a><\/p>"}}},"block_order":["heading_6yzchY","text_Xr8cnB"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"","full_width":true,"padding_top":40,"padding_bottom":20}},"172322797970b0fe80":{"type":"apps","blocks":{"okendo_reviews_widget_jUCbYN":{"type":"shopify:\/\/apps\/okendo\/blocks\/reviews-widget\/bb689e69-ea70-4661-8fb7-ad24a2e23c29","settings":{"product":"{{product}}","widget_type":"reviews_widget"}}},"block_order":["okendo_reviews_widget_jUCbYN"],"custom_css":[],"settings":{"include_margins":true}},"multicolumn":{"type":"multicolumn","blocks":{"column_6MPyTa":{"type":"column","repeater":"{{ product.metafields.custom.features.value }}","settings":{"image":"{{ block.repeater.media.value }}","title":"","text":"<p>{{ block.repeater.name.value }}<\/p>","link_label":"","link":""}}},"block_order":["column_6MPyTa"],"disabled":true,"custom_css":[".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",".multicolumn-card__info {padding: 1rem;}"],"settings":{"title":"","heading_size":"h1","image_width":"full","image_ratio":"adapt","columns_desktop":2,"column_alignment":"center","background_style":"primary","button_label":"","button_link":"","color_scheme":"scheme-1","columns_mobile":"1","swipe_on_mobile":false,"padding_top":36,"padding_bottom":36}},"rich_text_6cfyik":{"type":"rich-text","blocks":{"heading_MfYF8f":{"type":"heading","settings":{"heading":"Don't compromise on material quality","heading_size":"h1"}},"text_TmyLah":{"type":"text","settings":{"text":"<p>Quality aluminum-louvered pergolas are designed to last a long time and resist rust while protecting your family, appliances, and furniture.<\/p>"}}},"block_order":["heading_MfYF8f","text_TmyLah"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"scheme-4","full_width":true,"padding_top":40,"padding_bottom":52}},"related-products":{"type":"related-products","disabled":true,"settings":{"heading":"You may also like","heading_size":"h2","products_to_show":4,"columns_desktop":4,"color_scheme":"scheme-1","image_ratio":"square","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"columns_mobile":"2","padding_top":36,"padding_bottom":28}},"custom_liquid_qbHWkB":{"type":"custom-liquid","disabled":true,"custom_css":["button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}","button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"],"name":"Duplicate of gallery?","settings":{"custom_liquid":"<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>","color_scheme":"","padding_top":40,"padding_bottom":52}},"collapsible_content_BUhxgE":{"type":"collapsible-content","blocks":{"collapsible_row_jQmcJ7":{"type":"collapsible_row","repeater":"{{ product.metafields.custom.faq_group.value.faqs.value }}","settings":{"heading":"{{ block.repeater.question.value }}","icon":"check_mark","row_content":"<p>{{ block.repeater.answer | metafield_tag }}<\/p>","page":""}}},"block_order":["collapsible_row_jQmcJ7"],"settings":{"caption":"","heading":"{{ product.metafields.custom.faq_group.value.name.value }}","heading_size":"h1","heading_alignment":"center","layout":"none","color_scheme":"","container_color_scheme":"","open_first_collapsible_row":false,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36}},"custom_liquid_4nW9dY":{"type":"custom-liquid","disabled":true,"name":"Duplicate of gallery?","settings":{"custom_liquid":"<script type=\"text\/javascript\" src=\"https:\/\/wdtapps.com\/apps\/responsive_image_gallery\/script\/wdt_gallery_814.js\"><\/script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"><\/div>\n<\/div>","color_scheme":"","padding_top":40,"padding_bottom":52}},"custom_liquid_FLFmyW":{"type":"custom-liquid","name":"t:sections.custom-liquid.presets.name","settings":{"custom_liquid":"{%- assign faqs = product.metafields.custom.faq_group.value.faqs.value -%}\n{%- if faqs.size > 0 -%}\n<script type=\"application\/ld+json\">\n{\"@context\":\"https:\/\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{%- for f in faqs -%}{\"@type\":\"Question\",\"name\":{{ f.question.value | json }},\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":{{ f.answer | metafield_text | json }}}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}\n<\/script>\n{%- endif -%}","color_scheme":"","padding_top":40,"padding_bottom":52}}},"order":["main","featured_collection_Pi7Grt","1786762548dac41a42","custom_liquid_8GXLDg","1737504581360e6a37","image_with_text_MDe4MN","image_with_text_zPDJ7d","17545117383de16bf0","custom_liquid_iGVgHx","rich_text_p4kLCb","172322797970b0fe80","multicolumn","rich_text_6cfyik","related-products","custom_liquid_qbHWkB","collapsible_content_BUhxgE","custom_liquid_4nW9dY","custom_liquid_FLFmyW"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "okendo_star_rating_mE9zmy": {
+          "type": "shopify://apps/okendo/blocks/star-rating/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown",
+            "swatch_shape": "square"
+          }
+        },
+        "text_J3JLtj": {
+          "type": "text",
+          "settings": {
+            "text": "❓ Can't find the color or size you want? Talk to us! We build customizable pergola.",
+            "text_style": "body"
+          }
+        },
+        "text_txNfEc": {
+          "type": "text",
+          "settings": {
+            "text": "✨ Try With  <a href=\"/pages/standard-config-tool\" target=\"_blank\" title=\"Standard Config Tool\"><strong>3D view  </strong></a>👀 or <a href=\"/pages/pergola-systems\" target=\"_blank\" title=\"Pergola Systems\"><strong>Order Form </strong></a>📝",
+            "text_style": "body"
+          }
+        },
+        "collapsible_tab_XT9Jxq": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Want another way of ordering?",
+            "icon": "check_mark",
+            "content": "<p>CLICK &gt;&gt;&gt; <a href=\"/pages/standard-config-tool\" target=\"_blank\" title=\"Standard Config Tool\">3D view </a><br/><br/>CLICK &gt;&gt;&gt; <a href=\"/pages/pergola-systems\" target=\"_blank\" title=\"Pergola Systems\">List view - Order Form</a></p>",
+            "page": ""
+          }
+        },
+        "custom_liquid_EGRMqD": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign product_form_id = 'product-form-' | append: section.id -%}\n{% for variant in product.variants %}\n  {% assign status = \"\" %}\n  {% assign sofa_variant = product.selected_or_first_available_variant %}\n  {% if sofa_variant.id == variant.id %}\n    {% assign status = variant.metafields.custom.delivery_status %}\n      {% if status != blank %}\n        <div class=\"custom-description\">\n          {{ status }}\n          <input type=\"hidden\" name=\"properties[Status]\" value=\"{{ status | escape }}\" form=\"{{ product_form_id }}\">\n        </div>\n      {% endif %}\n  {% endif %}\n{% endfor %}\n\n\n <script>\n   window.addEventListener('DOMContentLoaded', () => {\n    subscribe (PUB_SUB_EVENTS.variantChange, (event) => {\n     const { html, variant, sectionId } = event.data;\n      debugger;\n     const source = html.querySelector(`[data-section=${sectionId}] .custom-description`);\n     const destination = document.querySelector(`[data-section=${sectionId}] .custom-description`);\n     if (source && destination) destination.innerHTML = source.innerHTML;\n    });\n   });\n </script>"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "easify_options_easify_product_options_ThqmaW": {
+          "type": "shopify://apps/easify-options/blocks/easify-product-options/d2288b18-c1ba-42f5-b3b3-26c75c8820bf",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "trustpilot_trustpilot_product_mini_widget_grTCNq": {
+          "type": "shopify://apps/trustpilot/blocks/trustpilot_product_mini_widget/af628f2e-96c9-437f-bc0a-e8f7ff3fa8b4",
+          "disabled": true,
+          "settings": {
+            "locale": "en-US",
+            "width": 100,
+            "height": 25,
+            "height_with_explainer": 60,
+            "vertical_space": 10,
+            "horizontal_alignment": "center",
+            "product_skus": "",
+            "review_explainer": true,
+            "hide_widget_when_no_reviews": true,
+            "scroll_to_list": true,
+            "font_family": "Helvetica Neue",
+            "theme": "light",
+            "font_color_light": "#191919",
+            "font_color_dark": "#ffffff",
+            "star_color": "#00b67b"
+          }
+        },
+        "collapsible_tab_tyk6qY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "PRO TIPS",
+            "icon": "check_mark",
+            "content": "<p><strong>1.</strong> Need you to be on site to receive the pergola.<br/><strong>2.</strong> If you order your pergola, please be there and let your installer know what you ordered before installation to double check such as size, color, or ways of installing.<br/><strong>3.</strong> Please find instruction here: <a href=\"/pages/installation-guides\" target=\"_blank\" title=\"Installation Guides\">Instructions</a><br/><strong>4.</strong> Please find spec sheet here <a href=\"/pages/spec-sheets\" target=\"_blank\" title=\"Spec Sheets\">Spec Sheet</a><br/><strong>5.</strong> If you need some help while installing please text AND call 9493042488.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_yHpwww": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW TO SERIES",
+            "icon": "check_mark",
+            "content": "<p><strong>1.</strong> How to Fulfill City & HOA requirement <a href=\"https://youtube.com/shorts/szmU9eykJIU?feature=share\" target=\"_blank\" title=\"How to fulfill City & HOA requirement?\">Video</a><br/><strong>2.</strong> How to Choose Side Accessories <a href=\"https://youtube.com/shorts/Re-5QZSG0BU?feature=share\" target=\"_blank\" title=\"How to choose accessories?\">Video</a><br/><strong>3.</strong> How to Design a Custom Pergola <a href=\"https://youtube.com/shorts/wvgZfPbKn-w?feature=share\" target=\"_blank\" title=\"How to design a custom pergola, BON Pergola\">Video</a></p>",
+            "page": ""
+          }
+        },
+        "custom_liquid_4iVVqJ": {
+          "type": "custom_liquid",
+          "name": "Easy Installation",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<div class=\"product__accordion accordion quick-add-hidden\" {{ block.shopify_attributes }}>\n<details id=\"Details-{{ block.id }}-{{ section.id }}\">\n<summary>\n  <div class=\"summary__title\">\n    {% render 'icon-accordion', icon: 'box' %}\n    <h2 class=\"h4 accordion__title inline-richtext\">\n      Pro Tips\n    </h2>\n  </div>\n  {% render 'icon-caret' %}\n</summary>\n<div class=\"accordion__content rte\" id=\"ProductAccordion-{{ block.id }}-{{ section.id }}\">\n<p>Comes in a crate, so once it arrives, you can just pry open the crate and move the pieces to your install location.</p>\n<p>Please note, we recommend having people on site for the unloading process.</p>\n<a class=\"link\" href=\"{{ product.metafields.guide.product.value.system.url }}\">See instructions</a>\n</div>\n</details>\n</div>"
+          }
+        },
+        "custom_liquid_cqgNXi": {
+          "type": "custom_liquid",
+          "name": "Feature bullets",
+          "settings": {
+            "custom_liquid": "{% assign feature_bullets = product.metafields.pdp.feature_bullets %}\n{% assign awards = product.metafields.pergola.awards %}\n\n<ul class=\"icon-with-text icon-with-text--vertical list-unstyled\">\n{% for item in feature_bullets.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n{% for item in awards.value %}\n <li class=\"icon-with-text__item\">\n        {%- render 'icon-accordion', icon: 'star' -%}\n      <span class=\"h4 inline-richtext\">\n        {{ item }}\n      </span>\n    </li>\n{% endfor %}\n\n</ul>"
+          }
+        },
+        "icon_with_text_F9hepQ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "heading_1": "Designed in California",
+            "icon_2": "truck",
+            "heading_2": "Free US Shipping",
+            "icon_3": "lock",
+            "heading_3": "Must Have Concrete or Deck Foundation"
+          }
+        },
+        "icon_with_text_8eregh": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "snowflake",
+            "heading_1": "{{ product.metafields.pergola.snow_resistance.value }} PSF snow rating",
+            "icon_2": "lightning_bolt",
+            "heading_2": "Engineered to your site's design wind speed: {{ product.metafields.pergola.wind_resistance.value }} MPH (Exposure C) with project-specific engineering.",
+            "icon_3": "star",
+            "heading_3": ""
+          }
+        },
+        "icon_with_text_G8HiNt": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "ruler",
+            "heading_1": "{{ product.metafields.custom.bottom_clearance_string.value }} bottom clearance",
+            "icon_2": "ruler",
+            "heading_2": "{{ product.metafields.custom.pergola_height_string.value }} overall",
+            "icon_3": "ruler",
+            "heading_3": "{{ product.metafields.pergola.length_span | metafield_tag }} length span without center post"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_star_rating_mE9zmy",
+        "title",
+        "caption",
+        "price",
+        "variant_picker",
+        "text_J3JLtj",
+        "text_txNfEc",
+        "collapsible_tab_XT9Jxq",
+        "custom_liquid_EGRMqD",
+        "quantity_selector",
+        "easify_options_easify_product_options_ThqmaW",
+        "buy_buttons",
+        "trustpilot_trustpilot_product_mini_widget_grTCNq",
+        "collapsible_tab_tyk6qY",
+        "collapsible_tab_yHpwww",
+        "custom_liquid_4iVVqJ",
+        "custom_liquid_cqgNXi",
+        "icon_with_text_F9hepQ",
+        "icon_with_text_8eregh",
+        "icon_with_text_G8HiNt"
+      ],
+      "custom_css": [
+        ".product__tax.caption.rte {display: none;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 16
+      }
+    },
+    "featured_collection_Pi7Grt": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "Accessories",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "{{ product.metafields.custom.accessory_collection.value }}",
+        "products_to_show": 12,
+        "columns_desktop": 6,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "bulk",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1786762548dac41a42": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "custom_liquid_8GXLDg": {
+      "type": "custom-liquid",
+      "name": "Description below the fold",
+      "settings": {
+        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "1737504581360e6a37": {
+      "type": "apps",
+      "blocks": {
+        "common_ninja_comparison_tables_app_block_QEMd94": {
+          "type": "shopify://apps/common-ninja-comparison-tables/blocks/app-block/ec6400d6-5ee0-4f0c-bc55-28e6510f1481",
+          "settings": {
+            "isVisible": true,
+            "appId": "c3ac8651-a5a9-4bbc-a014-9445d1a61a09"
+          }
+        }
+      },
+      "block_order": [
+        "common_ninja_comparison_tables_app_block_QEMd94"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_with_text_MDe4MN": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_g9hnzW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and smooth assembly",
+            "heading_size": "h1"
+          }
+        },
+        "button_Qd6fUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.guide.product.value.system.url }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_g9hnzW",
+        "button_Qd6fUn"
+      ],
+      "custom_css": [
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+      ],
+      "settings": {
+        "image": "{{ product.metafields.guide.product.value.image.value }}",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_zPDJ7d": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dUD7EA": {
+          "type": "heading",
+          "settings": {
+            "heading": "Easy and smooth assembly",
+            "heading_size": "h1"
+          }
+        },
+        "button_cWwBBe": {
+          "type": "button",
+          "settings": {
+            "button_label": "See installation guide",
+            "button_link": "{{ product.metafields.guide.variant.value.system.url }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dUD7EA",
+        "button_cWwBBe"
+      ],
+      "custom_css": [
+        ".gradient:has(.button[aria-disabled=\"true\"]) {display: none;}",
+        ".image-with-text__media-item:has(.placeholder) {display: none;}"
+      ],
+      "settings": {
+        "image": "{{ product.metafields.guide.variant.value.parent.value.image.value }}",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "17545117383de16bf0": {
+      "type": "apps",
+      "blocks": {
+        "xo_gallery_xo_gallery_y7WFyn": {
+          "type": "shopify://apps/xo-gallery/blocks/xo-gallery/e61dfbaa-1a75-4e4e-bffc-324f17325251",
+          "settings": {
+            "id": 0,
+            "mid": "{{ product.metafields.custom.image_gallery_id.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "xo_gallery_xo_gallery_y7WFyn"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_liquid_iGVgHx": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
+        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_p4kLCb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_6yzchY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews",
+            "heading_size": "h1"
+          }
+        },
+        "text_Xr8cnB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See all <a href=\"/pages/reviews\" title=\"Reviews\">reviews</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6yzchY",
+        "text_Xr8cnB"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "172322797970b0fe80": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_widget_jUCbYN": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_widget_jUCbYN"
+      ],
+      "custom_css": [],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_6MPyTa": {
+          "type": "column",
+          "repeater": "{{ product.metafields.custom.features.value }}",
+          "settings": {
+            "image": "{{ block.repeater.media.value }}",
+            "title": "",
+            "text": "<p>{{ block.repeater.name.value }}</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_6MPyTa"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".multicolumn-card__image-wrapper--full-width {padding-top: 0; margin: 0;}",
+        ".multicolumn-card__info {padding: 1rem;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_6cfyik": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MfYF8f": {
+          "type": "heading",
+          "settings": {
+            "heading": "Don't compromise on material quality",
+            "heading_size": "h1"
+          }
+        },
+        "text_TmyLah": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Quality aluminum-louvered pergolas are designed to last a long time and resist rust while protecting your family, appliances, and furniture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MfYF8f",
+        "text_TmyLah"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_qbHWkB": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "button {display: inline-flex; justify-content: center; align-items: center; border: 0; padding: 0 3rem; font: inherit; font-size: 1.5rem; min-width: calc(12rem + var(--buttons-border-width) * 2); min-height: calc(4.5rem + var(--buttons-border-width) * 2);}",
+        "button:not(:hover) {color: rgb(var(--color-button-text)); background-color: rgba(var(--color-button), var(--alpha-button-background));}",
+        ".gradient:has(.wdt_gallery[gallery_id=\"\"]) {display: none;}"
+      ],
+      "name": "Duplicate of gallery?",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collapsible_content_BUhxgE": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_jQmcJ7": {
+          "type": "collapsible_row",
+          "repeater": "{{ product.metafields.custom.faq_group.value.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_jQmcJ7"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "{{ product.metafields.custom.faq_group.value.name.value }}",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_4nW9dY": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "Duplicate of gallery?",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\" src=\"https://wdtapps.com/apps/responsive_image_gallery/script/wdt_gallery_814.js\"></script> \n<div class=\"page-width\">\n<div class=\"wdt_gallery\" gallery_id=\"{{ product.metafields.custom.image_gallery_id }}\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_FLFmyW": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{%- assign faqs = product.metafields.custom.faq_group.value.faqs.value -%}\n{%- if faqs.size > 0 -%}\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{%- for f in faqs -%}{\"@type\":\"Question\",\"name\":{{ f.question.value | json }},\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":{{ f.answer | metafield_text | json }}}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}\n</script>\n{%- endif -%}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_collection_Pi7Grt",
+    "1786762548dac41a42",
+    "custom_liquid_8GXLDg",
+    "1737504581360e6a37",
+    "image_with_text_MDe4MN",
+    "image_with_text_zPDJ7d",
+    "17545117383de16bf0",
+    "custom_liquid_iGVgHx",
+    "rich_text_p4kLCb",
+    "172322797970b0fe80",
+    "multicolumn",
+    "rich_text_6cfyik",
+    "related-products",
+    "custom_liquid_qbHWkB",
+    "collapsible_content_BUhxgE",
+    "custom_liquid_4nW9dY",
+    "custom_liquid_FLFmyW"
+  ]
+}
