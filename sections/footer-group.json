@@ -13,6 +13,7 @@
   "sections": {
     "bon_talk_to_us": {
       "type": "bon-talk-to-us",
+      "disabled": true,
       "settings": {
         "heading": "Which pergola is right for your space?",
         "text": "Talk to our pro team member about size, color, permits, and custom options for your project.",
