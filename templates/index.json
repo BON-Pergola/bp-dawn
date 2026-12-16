@@ -60,6 +60,29 @@
         "padding_bottom": 0
       }
     },
+    "bon_talk_to_us_c8PEyT": {
+      "type": "bon-talk-to-us",
+      "name": "Talk to us bar",
+      "settings": {
+        "heading": "Which pergola is right for your space?",
+        "text": "Talk with our pros about size, color, permits, and custom options for your project.",
+        "call_label": "Call",
+        "phone": "(949) 716-3678",
+        "book_label": "Schedule an appointment",
+        "book_link": "",
+        "show_status": true,
+        "open_hour": 10,
+        "close_hour": 17,
+        "open_days": "1,2,3,4,5",
+        "open_text": "Open now · until [close]",
+        "closed_text": "Back [day] from [open]",
+        "hours_fallback": "Mon–Fri, 10 AM – 5 PM PT",
+        "background": "#FFFFFF",
+        "accent": "#DB1B7B",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
     "rich_text_YtdeUF": {
       "type": "rich-text",
       "blocks": {
@@ -1351,29 +1374,6 @@
       ],
       "settings": {
         "include_margins": true
-      }
-    },
-    "bon_talk_to_us_c8PEyT": {
-      "type": "bon-talk-to-us",
-      "name": "Talk to us bar",
-      "settings": {
-        "heading": "Which pergola is right for your space?",
-        "text": "Talk with a pergola specialist about size, color, permits, and custom options for your project.",
-        "call_label": "Call",
-        "phone": "(949) 716-3678",
-        "book_label": "Schedule an appointment",
-        "book_link": "",
-        "show_status": true,
-        "open_hour": 10,
-        "close_hour": 17,
-        "open_days": "1,2,3,4,5",
-        "open_text": "Open now · until [close]",
-        "closed_text": "Back [day] from [open]",
-        "hours_fallback": "Mon–Fri, 10 AM – 5 PM PT",
-        "background": "#FFFFFF",
-        "accent": "#DB1B7B",
-        "padding_top": 48,
-        "padding_bottom": 48
       }
     }
   },
