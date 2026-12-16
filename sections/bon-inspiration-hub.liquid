@@ -1,0 +1,349 @@
+{%- comment -%}
+  BON Pergola inspiration hub.
+  "Path" blocks are the tabs (Homeowners, Styles, Builders, Commercial, See it work).
+  "Project" blocks are the cards; each one is assigned to a path by its "Path" setting.
+{%- endcomment -%}
+{%- liquid
+  assign sid = section.id
+  assign path_blocks = section.blocks | where: 'type', 'path'
+  assign project_blocks = section.blocks | where: 'type', 'project'
+-%}
+
+<style>
+  #bih-{{ sid }} { --bih-ink: rgb(var(--color-foreground)); --bih-muted: rgba(var(--color-foreground), 0.74); --bih-line: rgba(var(--color-foreground), 0.14); --bih-accent: rgb(var(--color-button)); --bih-accent-text: rgb(var(--color-button-text)); --bih-radius: var(--buttons-radius, 8px); color: var(--bih-ink); font-family: var(--font-body-family); }
+  #bih-{{ sid }} h1, #bih-{{ sid }} h2, #bih-{{ sid }} h3, #bih-{{ sid }} .bih-tab-label, #bih-{{ sid }} .bih-chips button, #bih-{{ sid }} .bih-btn { font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); }
+  #bih-{{ sid }} .bih-wrap { max-width: 136rem; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+  #bih-{{ sid }} .bih-hero { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; padding: clamp(36px, 6vw, 64px) 0 32px; }
+  #bih-{{ sid }} .bih-hero h1 { flex: 1 1 460px; margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.1; text-transform: uppercase; letter-spacing: 0.01em; }
+  #bih-{{ sid }} .bih-hero p { flex: 1 1 360px; max-width: 540px; margin: 0; font-size: 18px; line-height: 1.55; color: var(--bih-muted); }
+  #bih-{{ sid }} .bih-tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  #bih-{{ sid }} .bih-tabs button { text-align: left; padding: 18px 20px; min-height: 104px; border-radius: var(--bih-radius); border: 1.5px solid var(--bih-line); background: transparent; color: var(--bih-ink); cursor: pointer; display: flex; flex-direction: column; gap: 6px; }
+  #bih-{{ sid }} .bih-tabs button[aria-selected="true"] { background: var(--bih-accent); border-color: var(--bih-accent); color: var(--bih-accent-text); }
+  #bih-{{ sid }} .bih-tab-label { font-size: 18px; }
+  #bih-{{ sid }} .bih-tab-hint { font-size: 14px; line-height: 1.4; opacity: 0.85; }
+  #bih-{{ sid }} .bih-head { padding: clamp(40px, 6vw, 56px) 0 20px; }
+  #bih-{{ sid }} .bih-head h2 { margin: 0 0 10px; font-size: clamp(26px, 3vw, 36px); }
+  #bih-{{ sid }} .bih-head p { margin: 0; max-width: 680px; font-size: 17px; line-height: 1.55; color: var(--bih-muted); }
+  #bih-{{ sid }} .bih-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 0; margin-bottom: 24px; border-top: 1px solid var(--bih-line); border-bottom: 1px solid var(--bih-line); }
+  #bih-{{ sid }} .bih-chips button { font-size: 15px; padding: 10px 18px; min-height: 44px; border-radius: var(--bih-radius); border: 1.5px solid var(--bih-line); background: transparent; color: var(--bih-ink); cursor: pointer; }
+  #bih-{{ sid }} .bih-chips button[aria-pressed="true"] { background: var(--bih-accent); border-color: var(--bih-accent); color: var(--bih-accent-text); }
+  #bih-{{ sid }} .bih-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 28px; padding-bottom: 40px; }
+  #bih-{{ sid }} .bih-card { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  #bih-{{ sid }} .bih-card[hidden] { display: none; }
+  #bih-{{ sid }} .bih-media { position: relative; aspect-ratio: 4 / 3; border-radius: var(--bih-radius); overflow: hidden; background: rgba(var(--color-foreground), 0.06); }
+  #bih-{{ sid }} .bih-media img, #bih-{{ sid }} .bih-media video, #bih-{{ sid }} .bih-media iframe, #bih-{{ sid }} .bih-media svg { width: 100%; height: 100%; object-fit: cover; display: block; border: 0; }
+  #bih-{{ sid }} .bih-media svg { fill: rgba(var(--color-foreground), 0.35); }
+  #bih-{{ sid }} .bih-tag { position: absolute; top: 12px; left: 12px; background: #fff; color: #1c1d1d; font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 6px; pointer-events: none; }
+  #bih-{{ sid }} .bih-card h3 { margin: 0; font-size: 19px; line-height: 1.3; }
+  #bih-{{ sid }} .bih-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bih-muted); }
+  #bih-{{ sid }} .bih-specs { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 15px; }
+  #bih-{{ sid }} .bih-specs dt { color: var(--bih-muted); }
+  #bih-{{ sid }} .bih-specs dd { margin: 0; }
+  #bih-{{ sid }} .bih-card-link { font-weight: 600; font-size: 15px; color: var(--bih-accent); }
+  #bih-{{ sid }} .bih-empty { margin: 0 0 40px; padding: 40px 24px; text-align: center; border-radius: var(--bih-radius); background: rgba(var(--color-foreground), 0.05); }
+  #bih-{{ sid }} .bih-empty[hidden] { display: none; }
+  #bih-{{ sid }} .bih-facts { margin: 0 0 48px; padding: clamp(24px, 4vw, 40px); border-radius: var(--bih-radius); background: {{ section.settings.facts_bg }}; }
+  #bih-{{ sid }} .bih-facts h3 { margin: 0 0 20px; font-size: 24px; }
+  #bih-{{ sid }} .bih-facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px 32px; }
+  #bih-{{ sid }} .bih-facts li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.5; }
+  #bih-{{ sid }} .bih-facts svg { flex: 0 0 auto; margin-top: 3px; stroke: var(--bih-accent); }
+  #bih-{{ sid }} .bih-btn { display: inline-flex; align-items: center; min-height: 50px; padding: 14px 26px; border-radius: var(--bih-radius); border: 1.5px solid currentColor; font-size: 17px; text-decoration: none; color: inherit; }
+  #bih-{{ sid }} .bih-btn--solid { background: var(--bih-accent); border-color: var(--bih-accent); color: var(--bih-accent-text); }
+  #bih-{{ sid }} .bih-cta { background: {{ section.settings.cta_bg }}; color: {{ section.settings.cta_text_color }}; }
+  #bih-{{ sid }} .bih-cta .bih-wrap { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; padding-top: clamp(56px, 8vw, 88px); padding-bottom: clamp(56px, 8vw, 88px); }
+  #bih-{{ sid }} .bih-cta-main { flex: 1 1 520px; min-width: 0; }
+  #bih-{{ sid }} .bih-cta h2 { margin: 0 0 18px; color: inherit; font-size: clamp(28px, 4vw, 44px); line-height: 1.1; text-transform: uppercase; letter-spacing: 0.01em; }
+  #bih-{{ sid }} .bih-cta p { margin: 0 0 28px; max-width: 580px; font-size: 18px; line-height: 1.55; opacity: 0.85; }
+  #bih-{{ sid }} .bih-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  #bih-{{ sid }} .bih-cta-side { flex: 1 1 300px; min-width: 0; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 20px; }
+  #bih-{{ sid }} .bih-cta-side p { margin: 0 0 16px; font-size: 16px; }
+  #bih-{{ sid }} .bih-cta-side strong { display: block; font-family: var(--font-heading-family); font-size: 18px; opacity: 1; }
+  #bih-{{ sid }} .bih-cta { --color-foreground: 255, 255, 255; }
+  #bih-{{ sid }} .bih-cta p, #bih-{{ sid }} .bih-cta strong, #bih-{{ sid }} .bih-cta span, #bih-{{ sid }} .bih-cta a:not(.bih-btn) { color: inherit; }
+  #bih-{{ sid }} .bih-share .bih-wrap { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; padding-top: 48px; padding-bottom: 56px; }
+  #bih-{{ sid }} .bih-share h2 { margin: 0 0 8px; font-size: 24px; }
+  #bih-{{ sid }} .bih-share p { margin: 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--bih-muted); }
+  #bih-{{ sid }} button:focus-visible, #bih-{{ sid }} a:focus-visible { outline: 3px solid var(--bih-accent); outline-offset: 3px; }
+</style>
+
+<div id="bih-{{ sid }}" class="bih color-{{ section.settings.color_scheme }} gradient">
+  <div class="bih-wrap">
+    <div class="bih-hero">
+      <h1>{{ section.settings.heading | escape | newline_to_br }}</h1>
+      {%- if section.settings.intro != blank -%}<p>{{ section.settings.intro | escape }}</p>{%- endif -%}
+    </div>
+    <div class="bih-tabs" role="tablist" aria-label="{{ section.settings.tabs_label | escape }}">
+      {%- for b in path_blocks -%}
+        <button type="button" role="tab" id="bih-tab-{{ sid }}-{{ b.id }}" aria-controls="bih-panel-{{ sid }}-{{ b.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" {{ b.shopify_attributes }}>
+          <span class="bih-tab-label">{{ b.settings.label | escape }}</span>
+          {%- if b.settings.hint != blank -%}<span class="bih-tab-hint">{{ b.settings.hint | escape }}</span>{%- endif -%}
+        </button>
+      {%- endfor -%}
+    </div>
+  </div>
+
+  {%- for b in path_blocks -%}
+    {%- assign key = b.settings.key -%}
+    <div class="bih-panel" role="tabpanel" id="bih-panel-{{ sid }}-{{ b.id }}" aria-labelledby="bih-tab-{{ sid }}-{{ b.id }}" {% unless forloop.first %}hidden{% endunless %}>
+      <div class="bih-wrap">
+        <div class="bih-head">
+          <h2>{{ b.settings.headline | escape }}</h2>
+          {%- if b.settings.intro != blank -%}<p>{{ b.settings.intro | escape }}</p>{%- endif -%}
+        </div>
+
+        {%- if b.settings.filters != blank -%}
+          {%- assign filters = b.settings.filters | split: ',' -%}
+          <div class="bih-chips" role="group" aria-label="{{ b.settings.filters_label | escape }}">
+            <button type="button" data-filter="all" aria-pressed="true">{{ b.settings.all_label | escape }}</button>
+            {%- for f in filters -%}
+              {%- assign ft = f | strip -%}
+              {%- if ft != blank -%}<button type="button" data-filter="{{ ft | handleize }}" aria-pressed="false">{{ ft | escape }}</button>{%- endif -%}
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+
+        <div class="bih-grid">
+          {%- for p in project_blocks -%}
+            {%- if p.settings.path == key -%}
+              {%- liquid
+                assign ps = p.settings
+                assign alt_text = ps.alt
+                if alt_text == blank
+                  assign alt_text = ps.title
+                endif
+              -%}
+              <article class="bih-card" data-tag="{{ ps.tag | handleize }}" {{ p.shopify_attributes }}>
+                <div class="bih-media">
+                  {%- if ps.video != blank -%}
+                    {{ ps.video | video_tag: controls: true, playsinline: true, preload: 'metadata', image_size: '900x' }}
+                  {%- elsif ps.video_url != blank -%}
+                    {{ ps.video_url | external_video_url: rel: 0 | external_video_tag: loading: 'lazy', title: alt_text }}
+                  {%- elsif ps.image != blank -%}
+                    {{ ps.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400, 600, 900, 1200', sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 100vw', alt: alt_text }}
+                  {%- else -%}
+                    {{ 'lifestyle-1' | placeholder_svg_tag }}
+                  {%- endif -%}
+                  {%- if ps.tag != blank -%}<span class="bih-tag">{{ ps.tag | escape }}</span>{%- endif -%}
+                </div>
+                <h3>{{ ps.title | escape }}</h3>
+                {%- if ps.desc != blank -%}<p>{{ ps.desc | escape }}</p>{%- endif -%}
+                {%- if ps.model != blank or ps.size != blank or ps.color != blank or ps.city != blank -%}
+                  <dl class="bih-specs">
+                    {%- if ps.model != blank -%}<dt>{{ section.settings.label_model | escape }}</dt><dd><strong>{{ ps.model | escape }}</strong></dd>{%- endif -%}
+                    {%- if ps.size != blank -%}<dt>{{ section.settings.label_size | escape }}</dt><dd>{{ ps.size | escape }}</dd>{%- endif -%}
+                    {%- if ps.color != blank -%}<dt>{{ section.settings.label_color | escape }}</dt><dd>{{ ps.color | escape }}</dd>{%- endif -%}
+                    {%- if ps.city != blank -%}<dt>{{ section.settings.label_city | escape }}</dt><dd>{{ ps.city | escape }}</dd>{%- endif -%}
+                  </dl>
+                {%- endif -%}
+                {%- if b.settings.card_link_label != blank -%}
+                  <a class="bih-card-link" href="#bih-cta-{{ sid }}-{{ b.id }}">{{ b.settings.card_link_label | escape }}</a>
+                {%- endif -%}
+              </article>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        <p class="bih-empty" hidden>{{ section.settings.empty_text | escape }}</p>
+
+        {%- if b.settings.facts != blank -%}
+          {%- assign fact_lines = b.settings.facts | newline_to_br | split: '<br />' -%}
+          <div class="bih-facts">
+            {%- if b.settings.facts_title != blank -%}<h3>{{ b.settings.facts_title | escape }}</h3>{%- endif -%}
+            <ul>
+              {%- for line in fact_lines -%}
+                {%- assign l = line | strip -%}
+                {%- if l != blank -%}
+                  {%- assign parts = l | split: '|' -%}
+                  <li>
+                    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+                    <span>{% if parts.size > 1 %}<strong>{{ parts[0] | strip | escape }}</strong> {{ parts[1] | strip | escape }}{% else %}{{ l | escape }}{% endif %}</span>
+                  </li>
+                {%- endif -%}
+              {%- endfor -%}
+            </ul>
+          </div>
+        {%- endif -%}
+      </div>
+
+      <div class="bih-cta" id="bih-cta-{{ sid }}-{{ b.id }}">
+        <div class="bih-wrap">
+          <div class="bih-cta-main">
+            <h2>{{ b.settings.cta_title | escape }}</h2>
+            {%- if b.settings.cta_text != blank -%}<p>{{ b.settings.cta_text | escape }}</p>{%- endif -%}
+            <div class="bih-cta-row">
+              {%- if b.settings.cta_primary_label != blank -%}<a class="bih-btn bih-btn--solid" href="{{ b.settings.cta_primary_link | default: '#' }}">{{ b.settings.cta_primary_label | escape }}</a>{%- endif -%}
+              {%- if b.settings.cta_secondary_label != blank -%}<a class="bih-btn" href="{{ b.settings.cta_secondary_link | default: '#' }}">{{ b.settings.cta_secondary_label | escape }}</a>{%- endif -%}
+            </div>
+          </div>
+          <div class="bih-cta-side">
+            {%- if section.settings.showroom != blank -%}<p><strong>{{ section.settings.showroom_title | escape }}</strong>{{ section.settings.showroom | escape }}</p>{%- endif -%}
+            <p><strong>{{ section.settings.talk_title | escape }}</strong>
+              {%- if section.settings.call_number != blank -%}{{ section.settings.call_label | escape }} <a href="tel:{{ section.settings.call_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ section.settings.call_number | escape }}</a>{%- endif -%}
+              {%- if section.settings.text_number != blank -%} {{ section.settings.text_label | escape }} <a href="sms:{{ section.settings.text_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ section.settings.text_number | escape }}</a>{%- endif -%}
+            </p>
+            {%- if section.settings.reviews_url != blank -%}<p><a href="{{ section.settings.reviews_url }}">{{ section.settings.reviews_label | escape }}</a></p>{%- endif -%}
+          </div>
+        </div>
+      </div>
+    </div>
+  {%- endfor -%}
+
+  {%- if section.settings.share_heading != blank -%}
+    <div class="bih-share">
+      <div class="bih-wrap">
+        <div>
+          <h2>{{ section.settings.share_heading | escape }}</h2>
+          {%- if section.settings.share_text != blank -%}<p>{{ section.settings.share_text | escape }}</p>{%- endif -%}
+        </div>
+        {%- if section.settings.share_label != blank -%}<a class="bih-btn" href="{{ section.settings.share_link | default: '#' }}">{{ section.settings.share_label | escape }}</a>{%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+</div>
+
+<script>
+  (function () {
+    var root = document.getElementById('bih-{{ sid }}');
+    if (!root) return;
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.setAttribute('tabindex', on ? '0' : '-1');
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+        if (!on && panel) panel.querySelectorAll('video').forEach(function (v) { v.pause(); });
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t, false); });
+      t.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') n = tabs[0];
+        if (e.key === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    root.querySelectorAll('.bih-panel').forEach(function (panel) {
+      var group = panel.querySelector('.bih-chips');
+      if (!group) return;
+      var cards = Array.prototype.slice.call(panel.querySelectorAll('.bih-card'));
+      var empty = panel.querySelector('.bih-empty');
+      group.addEventListener('click', function (e) {
+        var btn = e.target.closest('button');
+        if (!btn) return;
+        var f = btn.getAttribute('data-filter');
+        group.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        var shown = 0;
+        cards.forEach(function (c) {
+          var ok = f === 'all' || c.getAttribute('data-tag') === f;
+          c.hidden = !ok;
+          if (ok) shown++;
+        });
+        if (empty) empty.hidden = shown !== 0;
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Inspiration hub",
+  "tag": "section",
+  "class": "section-bon-inspiration-hub",
+  "max_blocks": 50,
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "textarea", "id": "heading", "label": "Heading", "default": "Ideas for every\noutdoor space" },
+    { "type": "textarea", "id": "intro", "label": "Intro", "default": "Real BON Pergola projects, sorted by who they were built for." },
+    { "type": "text", "id": "tabs_label", "label": "Tabs label (screen readers)", "default": "Who is this for" },
+    { "type": "text", "id": "empty_text", "label": "Text when no project matches a filter", "default": "No projects match yet. Try another filter." },
+    { "type": "header", "content": "Project detail labels" },
+    { "type": "text", "id": "label_model", "label": "Model label", "default": "Model" },
+    { "type": "text", "id": "label_size", "label": "Size label", "default": "Size" },
+    { "type": "text", "id": "label_color", "label": "Color label", "default": "Color" },
+    { "type": "text", "id": "label_city", "label": "Location label", "default": "Where" },
+    { "type": "header", "content": "Colors" },
+    { "type": "color", "id": "facts_bg", "label": "\"What you get\" box background", "default": "#FCF4F1" },
+    { "type": "color", "id": "cta_bg", "label": "Call-to-action band background", "default": "#1C1D1D" },
+    { "type": "color", "id": "cta_text_color", "label": "Call-to-action band text", "default": "#FFFFFF" },
+    { "type": "header", "content": "Contact column" },
+    { "type": "text", "id": "showroom_title", "label": "Showroom title", "default": "See one in person" },
+    { "type": "text", "id": "showroom", "label": "Showroom text", "default": "Showroom at 2781 Dow Ave., Tustin, CA 92780" },
+    { "type": "text", "id": "talk_title", "label": "Talk title", "default": "Prefer to talk?" },
+    { "type": "text", "id": "call_label", "label": "Call label", "default": "Call" },
+    { "type": "text", "id": "call_number", "label": "Call number", "default": "(949) 716-3678" },
+    { "type": "text", "id": "text_label", "label": "Text label", "default": "or text" },
+    { "type": "text", "id": "text_number", "label": "Text number", "default": "(949) 304-2488" },
+    { "type": "text", "id": "reviews_label", "label": "Reviews link label", "default": "Read our Google reviews" },
+    { "type": "url", "id": "reviews_url", "label": "Reviews link" },
+    { "type": "header", "content": "Share band" },
+    { "type": "text", "id": "share_heading", "label": "Heading", "default": "Built one with us?" },
+    { "type": "textarea", "id": "share_text", "label": "Text", "default": "Send photos or a short video of your project. With your OK, we add it here." },
+    { "type": "text", "id": "share_label", "label": "Button label", "default": "Share my project" },
+    { "type": "text", "id": "share_link", "label": "Button link", "info": "A page URL, mailto: or sms: link" }
+  ],
+  "blocks": [
+    {
+      "type": "path",
+      "name": "Path (tab)",
+      "settings": [
+        { "type": "select", "id": "key", "label": "Path", "info": "Projects with the same path show under this tab.", "default": "homes", "options": [
+          { "value": "homes", "label": "Homeowners" },
+          { "value": "themes", "label": "Styles & themes" },
+          { "value": "builders", "label": "Builders & designers" },
+          { "value": "commercial", "label": "Commercial" },
+          { "value": "action", "label": "See it work" }
+        ] },
+        { "type": "text", "id": "label", "label": "Tab label", "default": "Homeowners" },
+        { "type": "text", "id": "hint", "label": "Tab hint", "default": "Find a project that looks like your yard" },
+        { "type": "text", "id": "headline", "label": "Headline", "default": "Homes like yours" },
+        { "type": "textarea", "id": "intro", "label": "Intro" },
+        { "type": "text", "id": "filters", "label": "Filters", "info": "Comma-separated. Each must match a project's tag exactly. Leave empty for no filters." },
+        { "type": "text", "id": "all_label", "label": "\"All\" filter label", "default": "All" },
+        { "type": "text", "id": "filters_label", "label": "Filters label (screen readers)", "default": "Filter projects" },
+        { "type": "text", "id": "card_link_label", "label": "Card link label", "default": "Start my layout from this one" },
+        { "type": "header", "content": "What you get (optional)" },
+        { "type": "text", "id": "facts_title", "label": "Title" },
+        { "type": "textarea", "id": "facts", "label": "Points", "info": "One per line. Use | to split a bold lead from the rest, e.g. Spec sheet at the start | for permit submittal." },
+        { "type": "header", "content": "Call to action" },
+        { "type": "text", "id": "cta_title", "label": "Heading", "default": "Seen one you like?" },
+        { "type": "textarea", "id": "cta_text", "label": "Text" },
+        { "type": "text", "id": "cta_primary_label", "label": "Main button label", "default": "Start my free layout" },
+        { "type": "text", "id": "cta_primary_link", "label": "Main button link", "info": "A page URL, tel: or sms: link" },
+        { "type": "text", "id": "cta_secondary_label", "label": "Second button label" },
+        { "type": "text", "id": "cta_secondary_link", "label": "Second button link", "info": "A page URL, tel: or sms: link" }
+      ]
+    },
+    {
+      "type": "project",
+      "name": "Project",
+      "settings": [
+        { "type": "select", "id": "path", "label": "Path", "default": "homes", "options": [
+          { "value": "homes", "label": "Homeowners" },
+          { "value": "themes", "label": "Styles & themes" },
+          { "value": "builders", "label": "Builders & designers" },
+          { "value": "commercial", "label": "Commercial" },
+          { "value": "action", "label": "See it work" }
+        ] },
+        { "type": "text", "id": "title", "label": "Title", "default": "Project title" },
+        { "type": "text", "id": "tag", "label": "Tag", "info": "Shown on the photo. On a tab with filters, must match one filter exactly." },
+        { "type": "textarea", "id": "desc", "label": "Short description" },
+        { "type": "image_picker", "id": "image", "label": "Photo" },
+        { "type": "video", "id": "video", "label": "Or video uploaded to Shopify" },
+        { "type": "video_url", "id": "video_url", "label": "Or YouTube / Vimeo link", "accept": ["youtube", "vimeo"] },
+        { "type": "text", "id": "alt", "label": "Photo description (screen readers)" },
+        { "type": "header", "content": "Project details (optional)" },
+        { "type": "text", "id": "model", "label": "Model" },
+        { "type": "text", "id": "size", "label": "Size", "info": "Example: 12' × 16'" },
+        { "type": "text", "id": "color", "label": "Color" },
+        { "type": "text", "id": "city", "label": "City", "info": "Example: Irvine, CA" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Inspiration hub" } ]
+}
+{% endschema %}

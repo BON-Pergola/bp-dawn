@@ -175,7 +175,7 @@
     "custom_liquid_8GXLDg": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
+        "custom_liquid": "{% render 'bp-product-description', product: product %}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52

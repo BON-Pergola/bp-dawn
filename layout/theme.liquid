@@ -41,6 +41,7 @@
     {%- comment smartseo_integration_begin_meta_data -%}<meta name="description" content="{{ page_description | escape }}">{%- endcomment smartseo_integration_end_meta_data -%}
     {% endif %}
 
+    {%- assign bp_faq_tpl = template.suffix | default: 'default' -%}{%- if request.page_type == 'product' and 'default,pergola,pergola-grand,screen,bondbreeze,bondbridge,fire-pit' contains bp_faq_tpl -%}{% render 'bp-faq-schema', product: product %}{%- endif -%}
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",

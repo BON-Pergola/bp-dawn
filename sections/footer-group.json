@@ -11,6 +11,10 @@
   "name": "t:sections.footer.name",
   "type": "footer",
   "sections": {
+    "bon_talk_to_us": {
+      "type": "bon-talk-to-us",
+      "settings": {}
+    },
     "footer": {
       "type": "footer",
       "blocks": {
@@ -79,6 +83,7 @@
     }
   },
   "order": [
+    "bon_talk_to_us",
     "footer"
   ]
 }

@@ -254,7 +254,7 @@
       "type": "custom-liquid",
       "name": "Description below the fold",
       "settings": {
-        "custom_liquid": "{%- if product.description != blank -%}\n<div class=\"page-width\">\n\t<div class=\"product__description rte\">\n\t{{ product.description }}\n\t</div>\n</div>\n{%- endif -%}",
+        "custom_liquid": "{% render 'bp-product-description', product: product %}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
@@ -569,6 +569,7 @@
       "block_order": [
         "collapsible_row_jQmcJ7"
       ],
+      "disabled": true,
       "settings": {
         "caption": "",
         "heading": "{{ product.metafields.custom.faq_group.value.name.value }}",
@@ -597,6 +598,7 @@
     },
     "custom_liquid_FLFmyW": {
       "type": "custom-liquid",
+      "disabled": true,
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
         "custom_liquid": "{%- assign faqs = product.metafields.custom.faq_group.value.faqs.value -%}\n{%- if faqs.size > 0 -%}\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{%- for f in faqs -%}{\"@type\":\"Question\",\"name\":{{ f.question.value | json }},\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":{{ f.answer | metafield_text | json }}}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}\n</script>\n{%- endif -%}",
@@ -700,19 +702,36 @@
         "i4"
       ],
       "settings": {
+        "eyebrow": "How it works",
         "heading": "How buying a BON Pergola works",
         "subheading": "Buy direct with no dealer markup. You pick the size and color — we handle the engineering.",
         "cta_heading": "Questions at any step?",
         "call_label": "Call (949) 716-3678",
         "call_url": "tel:+19497163678",
+        "text_label": "Text (949) 304-2488",
+        "text_url": "sms:+19493042488",
         "text_line": "",
         "accent": "#cb317a",
         "background": "#ffffff",
         "padding_top": 72,
-        "padding_bottom": 72,
-        "eyebrow": "How it works",
-        "text_label": "Text (949) 304-2488",
-        "text_url": "sms:+19493042488"
+        "padding_bottom": 72
+      }
+    },
+    "bp_product_qa": {
+      "type": "bp-product-qa",
+      "settings": {
+        "heading": "Common Questions",
+        "heading_size": "h1",
+        "show_specs": true,
+        "specs_heading": "Key specs",
+        "label_wind": "Wind rating",
+        "label_snow": "Snow load",
+        "label_height": "Overall height",
+        "label_clearance": "Bottom clearance",
+        "label_awards": "Awards",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     }
   },
@@ -735,6 +754,7 @@
     "custom_liquid_qbHWkB",
     "collapsible_content_BUhxgE",
     "custom_liquid_4nW9dY",
-    "custom_liquid_FLFmyW"
+    "custom_liquid_FLFmyW",
+    "bp_product_qa"
   ]
 }

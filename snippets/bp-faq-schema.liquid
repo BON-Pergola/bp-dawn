@@ -1,0 +1,10 @@
+{%- comment -%}
+  FAQPage data for search engines and AI assistants, output in <head> so it sits near the top of the page HTML.
+  Reads the product's FAQ group (custom.faq_group). Renders nothing when the product has no FAQs.
+{%- endcomment -%}
+{%- assign bp_faqs = product.metafields.custom.faq_group.value.faqs.value -%}
+{%- if bp_faqs.size > 0 -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{%- for f in bp_faqs -%}{"@type":"Question","name":{{ f.question.value | json }},"acceptedAnswer":{"@type":"Answer","text":{{ f.answer | metafield_text | json }}}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}
+</script>
+{%- endif -%}

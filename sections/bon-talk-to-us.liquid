@@ -1,0 +1,171 @@
+{%- assign bon_book_path = section.settings.book_link | default: "/pages/appointment" -%}
+{%- unless request.path == bon_book_path -%}
+{%- liquid
+  assign phone_digits = section.settings.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' | remove: '.'
+-%}
+<style>
+  #bon-talk-{{ section.id }} {
+    background: {{ section.settings.background }};
+    padding: {{ section.settings.padding_top }}px 2rem {{ section.settings.padding_bottom }}px;
+    border-top: 1px solid rgba(0,0,0,.06);
+  }
+  #bon-talk-{{ section.id }} .bon-talk__inner {
+    max-width: 1320px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 2.4rem;
+    font-family: Poppins, var(--font-heading-family), sans-serif;
+  }
+  #bon-talk-{{ section.id }} .bon-talk__left { flex: 1 1 auto; display: flex; align-items: center; gap: 2.8rem; min-width: 0; }
+  #bon-talk-{{ section.id }} .bon-talk__copy { flex: 1 1 auto; min-width: 0; max-width: 680px; }
+  #bon-talk-{{ section.id }} .bon-talk__avatar {
+    flex: 0 0 auto; width: 76px; height: 76px; border-radius: 50%; overflow: hidden;
+    background: {{ section.settings.accent }}26;
+    box-shadow: 0 6px 24px {{ section.settings.accent }}40;
+    display: flex; align-items: center; justify-content: center; color: {{ section.settings.accent }};
+  }
+  #bon-talk-{{ section.id }} .bon-talk__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #bon-talk-{{ section.id }} .bon-talk__avatar svg { width: 32px; height: 32px; }
+  #bon-talk-{{ section.id }} .bon-talk__heading {
+    margin: 0 0 .4rem; font-size: 2.6rem; line-height: 1.2; font-weight: 600; color: #000; letter-spacing: -.01em;
+  }
+  #bon-talk-{{ section.id }} .bon-talk__text { margin: 0; font-size: 1.7rem; line-height: 1.45; color: #4a4a4a; }
+  #bon-talk-{{ section.id }} .bon-talk__right { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+  #bon-talk-{{ section.id }} .bon-talk__buttons { display: flex; gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+  #bon-talk-{{ section.id }} .bon-talk__btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .8rem;
+    min-height: 52px; padding: 0 2.2rem; border-radius: 999px;
+    font-size: 1.5rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+  }
+  #bon-talk-{{ section.id }} .bon-talk__btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+  #bon-talk-{{ section.id }} .bon-talk__btn--call { background: #1c1c1e; color: #fff; border: 2px solid #1c1c1e; }
+  #bon-talk-{{ section.id }} .bon-talk__btn--call:hover { background: {{ section.settings.accent }}; border-color: {{ section.settings.accent }}; }
+  #bon-talk-{{ section.id }} .bon-talk__btn--book { background: transparent; color: #1c1c1e; border: 2px solid #1c1c1e; }
+  #bon-talk-{{ section.id }} .bon-talk__btn--book:hover { border-color: {{ section.settings.accent }}; color: {{ section.settings.accent }}; }
+  #bon-talk-{{ section.id }} .bon-talk__btn:focus-visible { outline: 3px solid {{ section.settings.accent }}; outline-offset: 3px; }
+  #bon-talk-{{ section.id }} .bon-talk__status { display: flex; align-items: center; gap: .8rem; font-size: 1.4rem; color: #6b6b6b; margin: 0; min-height: 2rem; }
+  #bon-talk-{{ section.id }} .bon-talk__dot { width: 9px; height: 9px; border-radius: 50%; background: #9a9a9a; }
+  #bon-talk-{{ section.id }} .bon-talk__status[data-open="true"] .bon-talk__dot { background: #22a559; box-shadow: 0 0 0 4px #22a55926; }
+  @media screen and (max-width: 989px) {
+    #bon-talk-{{ section.id }} .bon-talk__inner { flex-direction: column; align-items: stretch; text-align: left; gap: 2rem; }
+    #bon-talk-{{ section.id }} .bon-talk__left { gap: 1.6rem; }
+    #bon-talk-{{ section.id }} .bon-talk__avatar { width: 60px; height: 60px; }
+    #bon-talk-{{ section.id }} .bon-talk__heading { font-size: 2.1rem; }
+    #bon-talk-{{ section.id }} .bon-talk__text { font-size: 1.5rem; }
+    #bon-talk-{{ section.id }} .bon-talk__buttons { flex-direction: column; }
+    #bon-talk-{{ section.id }} .bon-talk__btn { width: 100%; }
+  }
+</style>
+
+<div id="bon-talk-{{ section.id }}" class="bon-talk" {{ section.shopify_attributes }}>
+  <div class="bon-talk__inner">
+    <div class="bon-talk__left">
+      <div class="bon-talk__avatar">
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 200 | image_tag: loading: 'lazy', width: 76, height: 76, alt: section.settings.image.alt | default: section.settings.heading }}
+        {%- else -%}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        {%- endif -%}
+      </div>
+      <div class="bon-talk__copy">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="bon-talk__heading">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.text != blank -%}
+          <p class="bon-talk__text">{{ section.settings.text | escape }}</p>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="bon-talk__right">
+      <div class="bon-talk__buttons">
+        {%- if section.settings.phone != blank -%}
+          <a class="bon-talk__btn bon-talk__btn--call" href="tel:+1{{ phone_digits | remove_first: '+1' }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            {{ section.settings.call_label | escape }} {{ section.settings.phone | escape }}
+          </a>
+        {%- endif -%}
+        {%- if section.settings.book_label != blank -%}
+          <a class="bon-talk__btn bon-talk__btn--book" href="{{ section.settings.book_link | default: '/pages/appointment' }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            {{ section.settings.book_label | escape }}
+          </a>
+        {%- endif -%}
+      </div>
+      {%- if section.settings.show_status -%}
+        <p class="bon-talk__status" data-bon-status data-open-hour="{{ section.settings.open_hour }}" data-close-hour="{{ section.settings.close_hour }}" data-days="{{ section.settings.open_days }}" data-open-text="{{ section.settings.open_text | escape }}" data-closed-text="{{ section.settings.closed_text | escape }}">
+          <span class="bon-talk__dot" aria-hidden="true"></span>
+          <span data-bon-status-text>{{ section.settings.hours_fallback | escape }}</span>
+        </p>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{%- if section.settings.show_status -%}
+<script>
+  (function () {
+    var el = document.querySelector('#bon-talk-{{ section.id }} [data-bon-status]');
+    if (!el || !window.Intl) return;
+    try {
+      var openH = parseInt(el.dataset.openHour, 10), closeH = parseInt(el.dataset.closeHour, 10);
+      var days = (el.dataset.days || '').split(',').map(function (d) { return parseInt(d, 10); });
+      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour12: false, weekday: 'short', hour: 'numeric', minute: 'numeric' }).formatToParts(new Date());
+      var map = {}; parts.forEach(function (p) { map[p.type] = p.value; });
+      var dayIdx = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(map.weekday);
+      var hour = parseInt(map.hour, 10) % 24 + parseInt(map.minute, 10) / 60;
+      var fmt = function (h) { var ap = h >= 12 ? 'PM' : 'AM'; var hh = h % 12 || 12; return hh + ' ' + ap; };
+      var names = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+      var textEl = el.querySelector('[data-bon-status-text]');
+      if (days.indexOf(dayIdx) > -1 && hour >= openH && hour < closeH) {
+        el.dataset.open = 'true';
+        textEl.textContent = el.dataset.openText.replace('[close]', fmt(closeH) + ' PT');
+        return;
+      }
+      el.dataset.open = 'false';
+      var label = '';
+      if (days.indexOf(dayIdx) > -1 && hour < openH) { label = 'today'; }
+      else {
+        for (var i = 1; i <= 7; i++) {
+          var d = (dayIdx + i) % 7;
+          if (days.indexOf(d) > -1) { label = i === 1 ? 'tomorrow' : names[d]; break; }
+        }
+      }
+      if (label) textEl.textContent = el.dataset.closedText.replace('[day]', label).replace('[open]', fmt(openH) + ' PT');
+    } catch (e) {}
+  })();
+</script>
+{%- endif -%}
+
+{%- endunless -%}
+
+{% schema %}
+{
+  "name": "Talk to us bar",
+  "tag": "section",
+  "class": "section-bon-talk",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Avatar photo", "info": "Square photo, shown in a circle. Leave empty to show a phone icon." },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Which pergola is right for your space?" },
+    { "type": "text", "id": "text", "label": "Subtext", "default": "Talk with a pergola specialist about size, color, permits, and custom options for your project." },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "call_label", "label": "Call button label", "default": "Call" },
+    { "type": "text", "id": "phone", "label": "Phone number", "default": "(949) 716-3678" },
+    { "type": "text", "id": "book_label", "label": "Appointment button label", "default": "Schedule an appointment" },
+    { "type": "url", "id": "book_link", "label": "Appointment link", "info": "Leave blank to use /pages/appointment" },
+    { "type": "header", "content": "Open / closed status" },
+    { "type": "checkbox", "id": "show_status", "label": "Show status line", "default": true },
+    { "type": "range", "id": "open_hour", "label": "Opens at (hour, Pacific)", "min": 0, "max": 23, "step": 1, "default": 10 },
+    { "type": "range", "id": "close_hour", "label": "Closes at (hour, Pacific)", "min": 1, "max": 24, "step": 1, "default": 17 },
+    { "type": "text", "id": "open_days", "label": "Open days", "info": "0 = Sunday … 6 = Saturday, comma separated", "default": "1,2,3,4,5" },
+    { "type": "text", "id": "open_text", "label": "Open text", "info": "[close] is replaced with the closing time", "default": "Open now · until [close]" },
+    { "type": "text", "id": "closed_text", "label": "Closed text", "info": "[day] and [open] are replaced automatically", "default": "Back [day] from [open]" },
+    { "type": "text", "id": "hours_fallback", "label": "Hours text (shown before the status loads)", "default": "Mon–Fri, 10 AM – 5 PM PT" },
+    { "type": "header", "content": "Style" },
+    { "type": "color", "id": "background", "label": "Background", "default": "#FFFFFF" },
+    { "type": "color", "id": "accent", "label": "Accent color", "default": "#DB1B7B" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 48 }
+  ],
+  "presets": [{ "name": "Talk to us bar" }]
+}
+{% endschema %}

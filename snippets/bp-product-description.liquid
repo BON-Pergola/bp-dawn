@@ -1,0 +1,25 @@
+{%- comment -%}
+  Product description in an expandable row. The full description stays in the page HTML even when closed.
+  Usage (Custom Liquid section): {% render 'bp-product-description', product: product %}
+{%- endcomment -%}
+{%- if product.description != blank -%}
+<style>
+  .bp-desc { border-top: 0.1rem solid rgba(var(--color-foreground), 0.15); border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.15); }
+  .bp-desc summary { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; padding: 1.8rem 0; cursor: pointer; list-style: none; }
+  .bp-desc summary::-webkit-details-marker { display: none; }
+  .bp-desc__title { margin: 0; font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); font-size: 2rem; line-height: 1.3; letter-spacing: normal; color: rgb(var(--color-foreground)); }
+  .bp-desc__icon { flex: 0 0 auto; width: 1.4rem; height: 1.4rem; position: relative; }
+  .bp-desc__icon::before, .bp-desc__icon::after { content: ''; position: absolute; left: 0; top: 50%; width: 100%; height: 0.15rem; background: rgb(var(--color-foreground)); transition: transform 0.2s; }
+  .bp-desc__icon::after { transform: rotate(90deg); }
+  .bp-desc[open] .bp-desc__icon::after { transform: rotate(0); }
+  .bp-desc__body { padding: 0 0 2.4rem; }
+</style>
+<div class="page-width">
+  <details class="bp-desc">
+    <summary><h2 class="bp-desc__title">Product details</h2><span class="bp-desc__icon" aria-hidden="true"></span></summary>
+    <div class="bp-desc__body product__description rte">
+      {{ product.description }}
+    </div>
+  </details>
+</div>
+{%- endif -%}
