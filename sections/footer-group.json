@@ -13,7 +13,25 @@
   "sections": {
     "bon_talk_to_us": {
       "type": "bon-talk-to-us",
-      "settings": {}
+      "settings": {
+        "heading": "Which pergola is right for your space?",
+        "text": "Talk to our pro team member about size, color, permits, and custom options for your project.",
+        "call_label": "Call",
+        "phone": "(949) 716-3678",
+        "book_label": "Schedule an appointment",
+        "book_link": "",
+        "show_status": true,
+        "open_hour": 10,
+        "close_hour": 17,
+        "open_days": "1,2,3,4,5",
+        "open_text": "Open now · until [close]",
+        "closed_text": "Back [day] from [open]",
+        "hours_fallback": "Mon–Fri, 10 AM – 5 PM PT",
+        "background": "#ffffff",
+        "accent": "#db1b7b",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     },
     "footer": {
       "type": "footer",
