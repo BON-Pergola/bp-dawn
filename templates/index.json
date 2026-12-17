@@ -307,7 +307,7 @@
             "title": "Villa Pergola 1.0/2.0",
             "text": "<p>Post-to-post maximum span: 13/19 feet</p><p>Wind rating: 80/100 mph</p><p>Snow rating: 15-40 psf</p><p>Motorized</p><p>LED lighting</p>",
             "link_label": "Shop Villa Pergola",
-            "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
+            "link": "shopify://products/villa-pergola"
           }
         },
         "column_LXVyPD": {
@@ -847,17 +847,6 @@
     },
     "1721257052ac0a2af7": {
       "type": "apps",
-      "blocks": {
-        "judge_me_reviews_featured_carousel_tHEU8p": {
-          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "maxwidth": 1080
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_featured_carousel_tHEU8p"
-      ],
       "settings": {
         "include_margins": true
       }
