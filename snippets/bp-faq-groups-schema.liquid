@@ -1,0 +1,27 @@
+{%- comment -%}
+  FAQPage data for search engines and AI assistants, built from one or more FAQ group metaobjects.
+  Usage: {% render 'bp-faq-groups-schema', handles: 'group-a,group-b' %}
+  Only use on pages that show these same groups, so the data matches what visitors see.
+{%- endcomment -%}
+{%- assign bp_handles = handles | split: ',' -%}
+{%- assign bp_seen = '|' -%}
+{%- capture bp_items -%}
+  {%- for h in bp_handles -%}
+    {%- assign bp_group = metaobjects.faq_group[h] -%}
+    {%- for f in bp_group.faqs.value -%}
+      {%- assign q = f.question.value | strip -%}
+      {%- assign key = '|' | append: q | append: '|' -%}
+      {%- if q != blank and f.answer != blank -%}{%- unless bp_seen contains key -%}
+        {%- assign bp_seen = bp_seen | append: q | append: '|' -%}
+        {"@type":"Question","name":{{ q | json }},"acceptedAnswer":{"@type":"Answer","text":{{ f.answer | metafield_text | strip | json }}}},
+      {%- endunless -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign bp_items = bp_items | strip -%}
+{%- if bp_items != blank -%}
+  {%- assign bp_len = bp_items | size | minus: 1 -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{ bp_items | slice: 0, bp_len }}]}
+</script>
+{%- endif -%}

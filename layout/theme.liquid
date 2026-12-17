@@ -42,6 +42,7 @@
     {% endif %}
 
     {%- assign bp_faq_tpl = template.suffix | default: 'default' -%}{%- if request.page_type == 'product' and 'default,pergola,pergola-grand,screen,bondbreeze,bondbridge,fire-pit' contains bp_faq_tpl -%}{% render 'bp-faq-schema', product: product %}{%- endif -%}
+    {%- if template.name == 'page' and template.suffix == 'faq' -%}{% render 'bp-faq-groups-schema', handles: 'urgent-troubleshooting-process,shipping-delivery,payment,troubleshooting,assembly-installation,why-bon-pergola' %}{%- endif -%}
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",

@@ -204,30 +204,10 @@
             "row_content": "{{ block.repeater.answer | metafield_tag }}",
             "page": ""
           }
-        },
-        "collapsible_row_Lf9FkU": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_LDKhhw": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
         }
       },
       "block_order": [
-        "collapsible_row_nqVtUT",
-        "collapsible_row_Lf9FkU",
-        "collapsible_row_LDKhhw"
+        "collapsible_row_nqVtUT"
       ],
       "settings": {
         "caption": "How do I fulfill the city or HOA requirement?",

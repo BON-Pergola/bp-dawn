@@ -80,17 +80,6 @@
         "padding_bottom": 20
       }
     },
-    "bp_google_reviews": {
-      "type": "bp-google-reviews",
-      "settings": {
-        "rating": "4.8",
-        "count": "96",
-        "link": "https://www.google.com/maps?cid=7462289452464188290",
-        "color_scheme": "scheme-1",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "multicolumn_LkUnM9": {
       "type": "multicolumn",
       "blocks": {
@@ -303,29 +292,6 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "bon_talk_to_us_c8PEyT": {
-      "type": "bon-talk-to-us",
-      "name": "Talk to us bar",
-      "settings": {
-        "heading": "Which pergola is right for your space?",
-        "text": "Talk with our pros about size, color, permits, and custom options for your project.",
-        "call_label": "Call",
-        "phone": "(949) 716-3678",
-        "book_label": "Schedule an appointment",
-        "book_link": "",
-        "show_status": true,
-        "open_hour": 10,
-        "close_hour": 17,
-        "open_days": "1,2,3,4,5",
-        "open_text": "Open now · until [close]",
-        "closed_text": "Back [day] from [open]",
-        "hours_fallback": "Mon–Fri, 10 AM – 5 PM PT",
-        "background": "#ffffff",
-        "accent": "#db1b7b",
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
-    },
     "multicolumn_BM9kFq": {
       "type": "multicolumn",
       "blocks": {
@@ -336,7 +302,7 @@
             "title": "Standard Size Pergola",
             "text": "<p>Post-to-Post Span: 19 feet</p><p>Wind Rating: up to 175 mph<br/>Snow Rating: up to 70 psf</p><p>Motorized W/ LED Lighting</p>",
             "link_label": "Shop Villa Pergola",
-            "link": "shopify://products/villa-pergola"
+            "link": "shopify://products/villa-pergola-motorization-lighting-included-medium-duty"
           }
         },
         "column_LXVyPD": {
@@ -1185,7 +1151,7 @@
           "settings": {
             "heading": "Peace of mind.",
             "icon": "check_mark",
-            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with an industry-leading 10-15 years warranty.</p>",
+            "row_content": "<p>Our pergolas are engineered to withstand wind and snow, and come with a 10–15 year structural warranty, depending on the model.</p>",
             "page": ""
           }
         },
@@ -1203,7 +1169,7 @@
           "settings": {
             "heading": "Our pergolas can withstand snow.",
             "icon": "check_mark",
-            "row_content": "<p><em>Our ratings come from engineering analysis to US load standards (ASCE 7): up to 70 PSF snow on the Weatherproof Pergola and up to 40 PSF on the Villa Pergola. Ratings vary by model, and each product page lists its own.</em></p>",
+            "row_content": "<p><em>Our ratings come from engineering analysis to US load standards (ASCE 7): up to 70 PSF snow on the Weatherproof Pergola, up to 60 PSF on the Villa Pergola 2.0 and Grand Retractable Pergola, and up to 40 PSF on the Villa Pergola. Ratings vary by model, and each product page lists its own.</em></p>",
             "page": ""
           }
         },
@@ -1219,9 +1185,9 @@
         "3308ddc4-c50a-4287-b99b-b4b97b759733": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Our pergolas reach 13-19 feet in width with 4 posts.",
+            "heading": "Our pergolas span up to 20 feet without a center post.",
             "icon": "check_mark",
-            "row_content": "<p>The VILLA PERGOLA is engineered to be 13 feet apart without a center post. Our biggest pergola with 4 posts is the 13x13’ pergola with louvers that are 13 feet wide.<br/><br/>The WEATHERPROOF PERGOLA is engineered to be 19'8\" apart without a center post.</p>",
+            "row_content": "<p>The VILLA PERGOLA spans up to 13 feet without a center post; its biggest 4-post size is 13x13’, with louvers 13 feet wide.</p><p>The VILLA PERGOLA 2.0 spans up to 19 feet without a center post.</p><p>The WEATHERPROOF PERGOLA spans up to 20 feet without a center post.</p>",
             "page": ""
           }
         },
@@ -1237,9 +1203,9 @@
         "fc7778e0-9932-4764-8ee2-f412809458af": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "We have an industry-leading 10-year warranty.",
+            "heading": "We have a 10–15 year structural warranty.",
             "icon": "check_mark",
-            "row_content": "<p>We offer an industry-leading 10 year limited warranty on the structure (frame, posts, and beams) and 2 years on fabric and electrical parts.* </p><p>The VILLA PERGOLA is built to last 20+ years.</p><p><em>*If the purchase is made on our own platform.</em></p>",
+            "row_content": "<p>The structure (frame, posts and beams) is covered for 10 years on the Villa Pergola, Villa Pergola 2.0 and Grand Retractable Pergola, and 15 years on the Weatherproof Pergola. Electrical parts and fabric are covered for 2 years (5 years on the Weatherproof Pergola; 3 years on the Grand Retractable Pergola’s motor parts and retractable mechanism).*</p><p>The VILLA PERGOLA is built to last 20+ years.</p><p><em>*If the purchase is made on our own platform.</em></p>",
             "page": ""
           }
         },
@@ -1284,7 +1250,7 @@
           "settings": {
             "heading": "Our pergolas are easy to assemble.",
             "icon": "check_mark",
-            "row_content": "<p>Two handy people + 4-6 hours =  Villa in your backyard.</p><p>Through our years of experience making aluminum-louvered pergola kits, we've identified the DOs and DON'Ts of pergola assembly—and we've made it as smooth and as fast as possible. Even the lighting simply twists in and it's ready to go!</p>",
+            "row_content": "<p>Two handy people + 4–8 hours = a standard Villa Pergola in your backyard.</p><p>Through our years of experience making aluminum-louvered pergola kits, we&#39;ve identified the DOs and DON&#39;Ts of pergola assembly—and we&#39;ve made it as smooth and as fast as possible. Even the lighting simply twists in and it&#39;s ready to go!</p>",
             "page": ""
           }
         },
@@ -1376,18 +1342,52 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "bp_google_reviews": {
+      "type": "bp-google-reviews",
+      "settings": {
+        "rating": "4.8",
+        "count": "96",
+        "link": "https://www.google.com/maps?cid=7462289452464188290",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "bon_talk_to_us_c8PEyT": {
+      "type": "bon-talk-to-us",
+      "name": "Talk to us bar",
+      "settings": {
+        "heading": "Which pergola is right for your space?",
+        "text": "Talk with our pros about size, color, permits, and custom options for your project.",
+        "call_label": "Call",
+        "phone": "(949) 716-3678",
+        "book_label": "Schedule an appointment",
+        "book_link": "",
+        "show_status": true,
+        "open_hour": 10,
+        "close_hour": 17,
+        "open_days": "1,2,3,4,5",
+        "open_text": "Open now · until [close]",
+        "closed_text": "Back [day] from [open]",
+        "hours_fallback": "Mon–Fri, 10 AM – 5 PM PT",
+        "background": "#ffffff",
+        "accent": "#db1b7b",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     }
   },
   "order": [
     "custom_liquid_JtYgMD",
     "custom_liquid_MQNG9D",
+    "bon_talk_to_us_c8PEyT",
     "rich_text_YtdeUF",
     "bp_google_reviews",
     "multicolumn_LkUnM9",
     "178953186315c95b30",
     "rich_text_pmecRj",
     "slideshow_WbGqjf",
-    "bon_talk_to_us_c8PEyT",
     "multicolumn_BM9kFq",
     "rich_text_4NK3xQ",
     "multicolumn_UPG6yd",

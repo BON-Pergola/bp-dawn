@@ -1,0 +1,99 @@
+{%- comment -%}
+  Comparison table in plain HTML (no app, no scripts) so shoppers, search engines and AI tools can all read it.
+  Rows are blocks: "Group heading" or "Row". In a row, type yes / no for a check or cross; anything else shows as text.
+{%- endcomment -%}
+<style>
+  .bp-cmp { padding: {{ section.settings.padding_top }}px 0 {{ section.settings.padding_bottom }}px; }
+  .bp-cmp__wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .bp-cmp table { width: 100%; min-width: 72rem; border-collapse: separate; border-spacing: 0.3rem; font-size: 1.4rem; line-height: 1.4; color: rgb(var(--color-foreground)); }
+  .bp-cmp caption { caption-side: top; text-align: left; font-size: 1.3rem; color: rgba(var(--color-foreground), 0.7); padding: 0 0 0.8rem; }
+  .bp-cmp thead th { font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); font-size: 1.5rem; background: #b9b9b9; color: #222; padding: 1.4rem 1rem; text-align: center; vertical-align: middle; }
+  .bp-cmp thead th.is-us { background: rgb(var(--color-button)); color: rgb(var(--color-button-text)); }
+  .bp-cmp thead th:first-child { background: #b9b9b9; }
+  .bp-cmp tbody th[scope="row"] { text-align: left; font-weight: 500; padding: 1rem 1.2rem; background: #ebebeb; width: 18%; }
+  .bp-cmp tbody td { text-align: center; padding: 1rem; background: #ebebeb; vertical-align: middle; }
+  .bp-cmp tbody tr:nth-child(even) th[scope="row"], .bp-cmp tbody tr:nth-child(even) td { background: #fff; }
+  .bp-cmp tbody td.is-us { font-weight: 600; }
+  .bp-cmp tr.bp-cmp__group th { background: #fdf1ef !important; text-align: center; font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); padding: 1rem; }
+  .bp-cmp__yes, .bp-cmp__no { display: inline-block; width: 1.8rem; height: 1.8rem; vertical-align: middle; }
+  .bp-cmp__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media screen and (max-width: 749px) {
+    .bp-cmp table { font-size: 1.3rem; }
+    .bp-cmp tbody th[scope="row"], .bp-cmp thead th:first-child { position: sticky; left: 0; z-index: 1; }
+  }
+</style>
+<div class="bp-cmp color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width">
+    <div class="bp-cmp__wrap">
+      <table>
+        {%- if section.settings.caption != blank -%}<caption>{{ section.settings.caption }}</caption>{%- endif -%}
+        <thead>
+          <tr>
+            <th scope="col"><span class="bp-cmp__sr">Feature</span></th>
+            <th scope="col" class="is-us">{{ section.settings.col1 }}</th>
+            <th scope="col">{{ section.settings.col2 }}</th>
+            <th scope="col">{{ section.settings.col3 }}</th>
+            <th scope="col">{{ section.settings.col4 }}</th>
+            <th scope="col">{{ section.settings.col5 }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'group' -%}
+              <tr class="bp-cmp__group" {{ block.shopify_attributes }}><th colspan="6" scope="colgroup">{{ block.settings.title }}</th></tr>
+            {%- else -%}
+              <tr {{ block.shopify_attributes }}>
+                <th scope="row">{{ block.settings.label }}</th>
+                {%- for n in (1..5) -%}
+                  {%- capture key -%}v{{ n }}{%- endcapture -%}
+                  {%- assign val = block.settings[key] | strip -%}
+                  {%- assign low = val | downcase -%}
+                  <td{% if n == 1 %} class="is-us"{% endif %}>
+                    {%- if low == 'yes' -%}
+                      <svg class="bp-cmp__yes" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#2fa84f" stroke-width="3" d="M4 12.5l5 5L20 6.5"/></svg><span class="bp-cmp__sr">Yes</span>
+                    {%- elsif low == 'no' -%}
+                      <svg class="bp-cmp__no" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#c0392b" stroke-width="3" d="M6 6l12 12M18 6L6 18"/></svg><span class="bp-cmp__sr">No</span>
+                    {%- else -%}
+                      {{ val }}
+                    {%- endif -%}
+                  </td>
+                {%- endfor -%}
+              </tr>
+            {%- endif -%}
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Comparison table",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "caption", "label": "Caption (above table)" },
+    { "type": "text", "id": "col1", "label": "Column 1 (highlighted)", "default": "Bon Pergola" },
+    { "type": "text", "id": "col2", "label": "Column 2", "default": "Wood or Vinyl Pergola Kits" },
+    { "type": "text", "id": "col3", "label": "Column 3", "default": "Budget Aluminum Louver Pergola Kits" },
+    { "type": "text", "id": "col4", "label": "Column 4", "default": "Mid-range Aluminum Louver Pergola Kits" },
+    { "type": "text", "id": "col5", "label": "Column 5", "default": "High-end Aluminum Louver Pergolas" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 24 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 24 }
+  ],
+  "blocks": [
+    { "type": "group", "name": "Group heading", "settings": [ { "type": "text", "id": "title", "label": "Heading" } ] },
+    { "type": "row", "name": "Row", "settings": [
+      { "type": "text", "id": "label", "label": "Feature" },
+      { "type": "text", "id": "v1", "label": "Column 1", "info": "yes / no shows a check / cross" },
+      { "type": "text", "id": "v2", "label": "Column 2" },
+      { "type": "text", "id": "v3", "label": "Column 3" },
+      { "type": "text", "id": "v4", "label": "Column 4" },
+      { "type": "text", "id": "v5", "label": "Column 5" }
+    ] }
+  ],
+  "presets": [{ "name": "Comparison table" }]
+}
+{% endschema %}
