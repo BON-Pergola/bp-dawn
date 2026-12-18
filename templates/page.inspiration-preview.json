@@ -403,6 +403,61 @@
             "tag": "Video",
             "desc": "See how big each standard size feels in person."
           }
+        },
+        "quote_1": {
+          "type": "testimonial",
+          "settings": {
+            "path": "all",
+            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
+            "name": "[First name, last initial]",
+            "state": "[State]",
+            "size": "[W × L]",
+            "model": "Villa Pergola 2.0"
+          }
+        },
+        "quote_2": {
+          "type": "testimonial",
+          "settings": {
+            "path": "homes",
+            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
+            "name": "[First name, last initial]",
+            "state": "[State]",
+            "size": "[W × L]",
+            "model": "Weatherproof Pergola"
+          }
+        },
+        "quote_3": {
+          "type": "testimonial",
+          "settings": {
+            "path": "homes",
+            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
+            "name": "[First name, last initial]",
+            "state": "[State]",
+            "size": "[W × L]",
+            "model": "Villa Pergola"
+          }
+        },
+        "quote_4": {
+          "type": "testimonial",
+          "settings": {
+            "path": "builders",
+            "quote": "[Paste a real quote from a builder or installer, with their permission]",
+            "name": "[Name, company]",
+            "state": "[State]",
+            "size": "[W × L]",
+            "model": "Weatherproof Pergola"
+          }
+        },
+        "quote_5": {
+          "type": "testimonial",
+          "settings": {
+            "path": "commercial",
+            "quote": "[Paste a real quote from a business owner, with their permission]",
+            "name": "[Name, business]",
+            "state": "[State]",
+            "size": "[W × L]",
+            "model": "Weatherproof Pergola"
+          }
         }
       },
       "block_order": [
@@ -440,7 +495,12 @@
         "proj_action_3",
         "proj_action_4",
         "proj_action_5",
-        "proj_action_6"
+        "proj_action_6",
+        "quote_1",
+        "quote_2",
+        "quote_3",
+        "quote_4",
+        "quote_5"
       ],
       "settings": {
         "color_scheme": "scheme-1",

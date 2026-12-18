@@ -7,6 +7,7 @@
   assign sid = section.id
   assign path_blocks = section.blocks | where: 'type', 'path'
   assign project_blocks = section.blocks | where: 'type', 'project'
+  assign testimonial_blocks = section.blocks | where: 'type', 'testimonial'
 -%}
 
 <style>
@@ -64,6 +65,15 @@
   #bih-{{ sid }} .bih-share h2 { margin: 0 0 8px; font-size: 24px; }
   #bih-{{ sid }} .bih-share p { margin: 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--bih-muted); }
   #bih-{{ sid }} button:focus-visible, #bih-{{ sid }} a:focus-visible { outline: 3px solid var(--bih-accent); outline-offset: 3px; }
+  #bih-{{ sid }} .bih-quotes { padding: 8px 0 56px; }
+  #bih-{{ sid }} .bih-quotes h3 { margin: 0 0 20px; font-size: 24px; }
+  #bih-{{ sid }} .bih-quote-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; }
+  #bih-{{ sid }} .bih-quote { margin: 0; padding: 24px; border: 1px solid var(--bih-line); border-radius: var(--bih-radius); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+  #bih-{{ sid }} .bih-quote blockquote { margin: 0; padding: 0; border: 0; font-size: 17px; line-height: 1.55; font-style: normal; color: var(--bih-ink); }
+  #bih-{{ sid }} .bih-quote figcaption { display: flex; flex-direction: column; gap: 10px; }
+  #bih-{{ sid }} .bih-quote-name { font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); font-size: 16px; }
+  #bih-{{ sid }} .bih-quote-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  #bih-{{ sid }} .bih-quote-meta li { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: {{ section.settings.facts_bg }}; color: var(--bih-ink); }
 </style>
 
 <div id="bih-{{ sid }}" class="bih color-{{ section.settings.color_scheme }} gradient">
@@ -164,6 +174,35 @@
         {%- endif -%}
       </div>
 
+      {%- assign tcount = 0 -%}
+      {%- capture tcards -%}
+        {%- for t in testimonial_blocks -%}
+          {%- if t.settings.path == key or t.settings.path == 'all' -%}
+            {%- assign tcount = tcount | plus: 1 -%}
+            <figure class="bih-quote" {{ t.shopify_attributes }}>
+              <blockquote>“{{ t.settings.quote | escape }}”</blockquote>
+              <figcaption>
+                <span class="bih-quote-name">{{ t.settings.name | escape }}</span>
+                <ul class="bih-quote-meta" aria-label="{{ section.settings.quote_meta_label | escape }}">
+                  {%- if t.settings.state != blank -%}<li>{{ t.settings.state | escape }}</li>{%- endif -%}
+                  {%- if t.settings.size != blank -%}<li>{{ t.settings.size | escape }}</li>{%- endif -%}
+                  {%- if t.settings.model != blank -%}<li>{{ t.settings.model | escape }}</li>{%- endif -%}
+                </ul>
+                {%- if t.settings.review_url != blank -%}<a class="bih-card-link" href="{{ t.settings.review_url }}">{{ section.settings.review_link_label | escape }}</a>{%- endif -%}
+              </figcaption>
+            </figure>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if tcount > 0 -%}
+        <div class="bih-wrap">
+          <div class="bih-quotes">
+            <h3>{{ section.settings.quotes_heading | escape }}</h3>
+            <div class="bih-quote-grid">{{ tcards }}</div>
+          </div>
+        </div>
+      {%- endif -%}
+
       <div class="bih-cta" id="bih-cta-{{ sid }}-{{ b.id }}">
         <div class="bih-wrap">
           <div class="bih-cta-main">
@@ -178,7 +217,7 @@
             {%- if section.settings.showroom != blank -%}<p><strong>{{ section.settings.showroom_title | escape }}</strong>{{ section.settings.showroom | escape }}</p>{%- endif -%}
             <p><strong>{{ section.settings.talk_title | escape }}</strong>
               {%- if section.settings.call_number != blank -%}{{ section.settings.call_label | escape }} <a href="tel:{{ section.settings.call_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ section.settings.call_number | escape }}</a>{%- endif -%}
-              {%- if section.settings.text_number != blank -%} {{ section.settings.text_label | escape }} <a href="sms:{{ section.settings.text_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ section.settings.text_number | escape }}</a>{%- endif -%}
+              {%- if section.settings.text_number != blank %} {{ section.settings.text_label | escape }} <a href="sms:{{ section.settings.text_number | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ section.settings.text_number | escape }}</a>{%- endif -%}
             </p>
             {%- if section.settings.reviews_url != blank -%}<p><a href="{{ section.settings.reviews_url }}">{{ section.settings.reviews_label | escape }}</a></p>{%- endif -%}
           </div>
@@ -261,6 +300,10 @@
     { "type": "textarea", "id": "intro", "label": "Intro", "default": "Real BON Pergola projects, sorted by who they were built for." },
     { "type": "text", "id": "tabs_label", "label": "Tabs label (screen readers)", "default": "Who is this for" },
     { "type": "text", "id": "empty_text", "label": "Text when no project matches a filter", "default": "No projects match yet. Try another filter." },
+    { "type": "header", "content": "Testimonials" },
+    { "type": "text", "id": "quotes_heading", "label": "Testimonials heading", "default": "What owners say" },
+    { "type": "text", "id": "review_link_label", "label": "Review link label", "default": "Read the full review" },
+    { "type": "text", "id": "quote_meta_label", "label": "Details label (screen readers)", "default": "Project details" },
     { "type": "header", "content": "Project detail labels" },
     { "type": "text", "id": "label_model", "label": "Model label", "default": "Model" },
     { "type": "text", "id": "label_size", "label": "Size label", "default": "Size" },
@@ -287,6 +330,26 @@
     { "type": "text", "id": "share_link", "label": "Button link", "info": "A page URL, mailto: or sms: link" }
   ],
   "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        { "type": "select", "id": "path", "label": "Show on", "default": "all", "options": [
+          { "value": "all", "label": "Every tab" },
+          { "value": "homes", "label": "Homeowners" },
+          { "value": "themes", "label": "Styles & themes" },
+          { "value": "builders", "label": "Builders & designers" },
+          { "value": "commercial", "label": "Commercial" },
+          { "value": "action", "label": "See it work" }
+        ] },
+        { "type": "textarea", "id": "quote", "label": "Quote", "info": "Use the customer's own words, with their permission." },
+        { "type": "text", "id": "name", "label": "Name", "info": "Example: Maria G. or Owner, Café Sol" },
+        { "type": "text", "id": "state", "label": "State", "info": "Example: California" },
+        { "type": "text", "id": "size", "label": "Size", "info": "Example: 12' × 16'" },
+        { "type": "text", "id": "model", "label": "Model" },
+        { "type": "url", "id": "review_url", "label": "Link to the original review" }
+      ]
+    },
     {
       "type": "path",
       "name": "Path (tab)",
