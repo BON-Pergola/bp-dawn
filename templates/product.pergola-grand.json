@@ -736,7 +736,10 @@
     },
     "bon_installer_bar": {
       "type": "bon-installer-bar",
-      "settings": {}
+      "settings": {
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
     }
   },
   "order": [
