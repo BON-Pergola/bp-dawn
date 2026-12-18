@@ -125,7 +125,8 @@
             "model": "Weatherproof Pergola",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "California"
           }
         },
         "proj_homes_2": {
@@ -137,7 +138,8 @@
             "model": "Villa Pergola 2.0",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "Arizona"
           }
         },
         "proj_homes_3": {
@@ -149,7 +151,8 @@
             "model": "Villa Pergola 2.0",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "Texas"
           }
         },
         "proj_homes_4": {
@@ -161,7 +164,8 @@
             "model": "Villa Pergola",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "California"
           }
         },
         "proj_homes_5": {
@@ -173,7 +177,8 @@
             "model": "Villa Pergola 2.0",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "Florida"
           }
         },
         "proj_homes_6": {
@@ -185,7 +190,8 @@
             "model": "Weatherproof Pergola",
             "size": "[W × L]",
             "color": "[Color]",
-            "city": "[City, State]"
+            "city": "[City]",
+            "state": "Colorado"
           }
         },
         "proj_themes_1": {
@@ -248,7 +254,8 @@
             "path": "builders",
             "title": "New-build backyards",
             "tag": "Builder",
-            "desc": "The pergola goes in with the hardscape, sized to the plan from day one."
+            "desc": "The pergola goes in with the hardscape, sized to the plan from day one.",
+            "state": "California"
           }
         },
         "proj_builders_2": {
@@ -275,7 +282,8 @@
             "path": "builders",
             "title": "Roof decks",
             "tag": "Architect",
-            "desc": "Roof-mounted and engineered for the site."
+            "desc": "Roof-mounted and engineered for the site.",
+            "state": "New York"
           }
         },
         "proj_builders_5": {
@@ -302,7 +310,8 @@
             "path": "commercial",
             "title": "Restaurants and bars",
             "tag": "Hospitality",
-            "desc": "Turn the patio into seats you can use in sun and rain."
+            "desc": "Turn the patio into seats you can use in sun and rain.",
+            "state": "Texas"
           }
         },
         "proj_commercial_2": {
@@ -311,7 +320,8 @@
             "path": "commercial",
             "title": "Hotels and resorts",
             "tag": "Hospitality",
-            "desc": "Cabanas, pool decks and event lawns."
+            "desc": "Cabanas, pool decks and event lawns.",
+            "state": "Florida"
           }
         },
         "proj_commercial_3": {
@@ -410,7 +420,7 @@
             "path": "all",
             "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
             "name": "[First name, last initial]",
-            "state": "[State]",
+            "state": "California",
             "size": "[W × L]",
             "model": "Villa Pergola 2.0"
           }
@@ -421,7 +431,7 @@
             "path": "homes",
             "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
             "name": "[First name, last initial]",
-            "state": "[State]",
+            "state": "Arizona",
             "size": "[W × L]",
             "model": "Weatherproof Pergola"
           }
@@ -432,7 +442,7 @@
             "path": "homes",
             "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
             "name": "[First name, last initial]",
-            "state": "[State]",
+            "state": "Texas",
             "size": "[W × L]",
             "model": "Villa Pergola"
           }
@@ -443,7 +453,7 @@
             "path": "builders",
             "quote": "[Paste a real quote from a builder or installer, with their permission]",
             "name": "[Name, company]",
-            "state": "[State]",
+            "state": "California",
             "size": "[W × L]",
             "model": "Weatherproof Pergola"
           }
@@ -454,7 +464,7 @@
             "path": "commercial",
             "quote": "[Paste a real quote from a business owner, with their permission]",
             "name": "[Name, business]",
-            "state": "[State]",
+            "state": "Texas",
             "size": "[W × L]",
             "model": "Weatherproof Pergola"
           }

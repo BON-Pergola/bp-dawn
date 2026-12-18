@@ -74,6 +74,10 @@
   #bih-{{ sid }} .bih-quote-name { font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); font-size: 16px; }
   #bih-{{ sid }} .bih-quote-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
   #bih-{{ sid }} .bih-quote-meta li { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: {{ section.settings.facts_bg }}; color: var(--bih-ink); }
+  #bih-{{ sid }} .bih-state { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; padding: 16px 20px; border-radius: var(--bih-radius); background: {{ section.settings.facts_bg }}; }
+  #bih-{{ sid }} .bih-state label { font-family: var(--font-heading-family); font-weight: var(--font-heading-weight); font-size: 17px; }
+  #bih-{{ sid }} .bih-state select { font: inherit; font-size: 16px; min-height: 44px; min-width: 220px; padding: 8px 40px 8px 14px; border-radius: var(--bih-radius); border: 1.5px solid var(--bih-line); background-color: #fff; color: var(--bih-ink); cursor: pointer; }
+  #bih-{{ sid }} .bih-quote[hidden], #bih-{{ sid }} .bih-quotes[hidden] { display: none; }
 </style>
 
 <div id="bih-{{ sid }}" class="bih color-{{ section.settings.color_scheme }} gradient">
@@ -91,6 +95,28 @@
       {%- endfor -%}
     </div>
   </div>
+
+  {%- liquid
+    assign state_list = ''
+    for blk in section.blocks
+      if blk.settings.state != blank
+        assign st = blk.settings.state | strip
+        assign state_list = state_list | append: st | append: '|'
+      endif
+    endfor
+    assign states = state_list | split: '|' | uniq | sort
+  -%}
+  {%- if states.size > 0 -%}
+    <div class="bih-wrap">
+      <div class="bih-state">
+        <label for="bih-state-{{ sid }}">{{ section.settings.state_label | escape }}</label>
+        <select id="bih-state-{{ sid }}">
+          <option value="all">{{ section.settings.state_all_label | escape }}</option>
+          {%- for s in states -%}<option value="{{ s | handleize }}">{{ s | escape }}</option>{%- endfor -%}
+        </select>
+      </div>
+    </div>
+  {%- endif -%}
 
   {%- for b in path_blocks -%}
     {%- assign key = b.settings.key -%}
@@ -122,7 +148,7 @@
                   assign alt_text = ps.title
                 endif
               -%}
-              <article class="bih-card" data-tag="{{ ps.tag | handleize }}" {{ p.shopify_attributes }}>
+              <article class="bih-card" data-tag="{{ ps.tag | handleize }}" data-state="{{ ps.state | strip | handleize }}" {{ p.shopify_attributes }}>
                 <div class="bih-media">
                   {%- if ps.video != blank -%}
                     {{ ps.video | video_tag: controls: true, playsinline: true, preload: 'metadata', image_size: '900x' }}
@@ -137,12 +163,12 @@
                 </div>
                 <h3>{{ ps.title | escape }}</h3>
                 {%- if ps.desc != blank -%}<p>{{ ps.desc | escape }}</p>{%- endif -%}
-                {%- if ps.model != blank or ps.size != blank or ps.color != blank or ps.city != blank -%}
+                {%- if ps.model != blank or ps.size != blank or ps.color != blank or ps.city != blank or ps.state != blank -%}
                   <dl class="bih-specs">
                     {%- if ps.model != blank -%}<dt>{{ section.settings.label_model | escape }}</dt><dd><strong>{{ ps.model | escape }}</strong></dd>{%- endif -%}
                     {%- if ps.size != blank -%}<dt>{{ section.settings.label_size | escape }}</dt><dd>{{ ps.size | escape }}</dd>{%- endif -%}
                     {%- if ps.color != blank -%}<dt>{{ section.settings.label_color | escape }}</dt><dd>{{ ps.color | escape }}</dd>{%- endif -%}
-                    {%- if ps.city != blank -%}<dt>{{ section.settings.label_city | escape }}</dt><dd>{{ ps.city | escape }}</dd>{%- endif -%}
+                    {%- if ps.city != blank or ps.state != blank -%}<dt>{{ section.settings.label_city | escape }}</dt><dd>{{ ps.city | escape }}{% if ps.city != blank and ps.state != blank %}, {% endif %}{{ ps.state | escape }}</dd>{%- endif -%}
                   </dl>
                 {%- endif -%}
                 {%- if b.settings.card_link_label != blank -%}
@@ -179,7 +205,7 @@
         {%- for t in testimonial_blocks -%}
           {%- if t.settings.path == key or t.settings.path == 'all' -%}
             {%- assign tcount = tcount | plus: 1 -%}
-            <figure class="bih-quote" {{ t.shopify_attributes }}>
+            <figure class="bih-quote" data-state="{{ t.settings.state | strip | handleize }}" {{ t.shopify_attributes }}>
               <blockquote>“{{ t.settings.quote | escape }}”</blockquote>
               <figcaption>
                 <span class="bih-quote-name">{{ t.settings.name | escape }}</span>
@@ -244,6 +270,28 @@
     var root = document.getElementById('bih-{{ sid }}');
     if (!root) return;
     var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('.bih-panel'));
+    var stateSel = root.querySelector('.bih-state select');
+    var state = 'all';
+    function apply(panel) {
+      var f = panel.getAttribute('data-filter') || 'all';
+      var shown = 0;
+      panel.querySelectorAll('.bih-card').forEach(function (c) {
+        var ok = (f === 'all' || c.getAttribute('data-tag') === f) && (state === 'all' || c.getAttribute('data-state') === state);
+        c.hidden = !ok;
+        if (ok) shown++;
+      });
+      var empty = panel.querySelector('.bih-empty');
+      if (empty) empty.hidden = shown !== 0;
+      var quotes = 0;
+      panel.querySelectorAll('.bih-quote').forEach(function (q) {
+        var ok = state === 'all' || q.getAttribute('data-state') === state;
+        q.hidden = !ok;
+        if (ok) quotes++;
+      });
+      var wrap = panel.querySelector('.bih-quotes');
+      if (wrap) wrap.hidden = quotes === 0;
+    }
     function select(tab, focus) {
       tabs.forEach(function (t) {
         var on = t === tab;
@@ -266,25 +314,23 @@
         if (n) { e.preventDefault(); select(n, true); }
       });
     });
-    root.querySelectorAll('.bih-panel').forEach(function (panel) {
+    panels.forEach(function (panel) {
       var group = panel.querySelector('.bih-chips');
       if (!group) return;
-      var cards = Array.prototype.slice.call(panel.querySelectorAll('.bih-card'));
-      var empty = panel.querySelector('.bih-empty');
       group.addEventListener('click', function (e) {
         var btn = e.target.closest('button');
         if (!btn) return;
-        var f = btn.getAttribute('data-filter');
         group.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-        var shown = 0;
-        cards.forEach(function (c) {
-          var ok = f === 'all' || c.getAttribute('data-tag') === f;
-          c.hidden = !ok;
-          if (ok) shown++;
-        });
-        if (empty) empty.hidden = shown !== 0;
+        panel.setAttribute('data-filter', btn.getAttribute('data-filter'));
+        apply(panel);
       });
     });
+    if (stateSel) {
+      stateSel.addEventListener('change', function () {
+        state = stateSel.value;
+        panels.forEach(apply);
+      });
+    }
   })();
 </script>
 
@@ -299,11 +345,14 @@
     { "type": "textarea", "id": "heading", "label": "Heading", "default": "Ideas for every\noutdoor space" },
     { "type": "textarea", "id": "intro", "label": "Intro", "default": "Real BON Pergola projects, sorted by who they were built for." },
     { "type": "text", "id": "tabs_label", "label": "Tabs label (screen readers)", "default": "Who is this for" },
-    { "type": "text", "id": "empty_text", "label": "Text when no project matches a filter", "default": "No projects match yet. Try another filter." },
+    { "type": "text", "id": "empty_text", "label": "Text when no project matches a filter", "default": "No projects here match yet. Try another filter, tab or state." },
     { "type": "header", "content": "Testimonials" },
     { "type": "text", "id": "quotes_heading", "label": "Testimonials heading", "default": "What owners say" },
     { "type": "text", "id": "review_link_label", "label": "Review link label", "default": "Read the full review" },
     { "type": "text", "id": "quote_meta_label", "label": "Details label (screen readers)", "default": "Project details" },
+    { "type": "header", "content": "State picker" },
+    { "type": "text", "id": "state_label", "label": "State picker label", "default": "See projects in your state" },
+    { "type": "text", "id": "state_all_label", "label": "\"All states\" option", "default": "All states" },
     { "type": "header", "content": "Project detail labels" },
     { "type": "text", "id": "label_model", "label": "Model label", "default": "Model" },
     { "type": "text", "id": "label_size", "label": "Size label", "default": "Size" },
@@ -403,7 +452,8 @@
         { "type": "text", "id": "model", "label": "Model" },
         { "type": "text", "id": "size", "label": "Size", "info": "Example: 12' × 16'" },
         { "type": "text", "id": "color", "label": "Color" },
-        { "type": "text", "id": "city", "label": "City", "info": "Example: Irvine, CA" }
+        { "type": "text", "id": "city", "label": "City", "info": "Example: Irvine" },
+        { "type": "text", "id": "state", "label": "State", "info": "Spell it the same way every time, e.g. California. The state picker is built from these." }
       ]
     }
   ],
