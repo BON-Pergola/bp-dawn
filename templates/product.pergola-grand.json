@@ -733,11 +733,16 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "bon_installer_bar": {
+      "type": "bon-installer-bar",
+      "settings": {}
     }
   },
   "order": [
     "main",
     "bon_buy_steps",
+    "bon_installer_bar",
     "featured_collection_Pi7Grt",
     "1786762548dac41a42",
     "custom_liquid_8GXLDg",
