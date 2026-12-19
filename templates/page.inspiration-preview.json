@@ -12,515 +12,106 @@
     "hub": {
       "type": "bon-inspiration-hub",
       "blocks": {
-        "path_homes": {
-          "type": "path",
+        "install_1": {
+          "type": "install",
           "settings": {
-            "key": "homes",
-            "all_label": "All",
-            "filters_label": "Filter projects",
-            "label": "Homeowners",
-            "hint": "Find a project that looks like your yard",
-            "headline": "Homes like yours",
-            "intro": "Pick the space closest to yours. Every project lists its model, size and color, so you can picture it at your house.",
-            "filters": "Backyard, Poolside, Against the house, Rooftop, Outdoor kitchen",
-            "card_link_label": "Start my layout from this one",
-            "cta_title": "Seen one you like?",
-            "cta_text": "Send us the photo and a few details about your space. Your job is to pick the size and color. We take care of the parts that need engineering judgment.",
-            "cta_primary_label": "Start my free layout",
-            "cta_primary_link": "/pages/request-for-quote",
-            "cta_secondary_label": "Text us a photo",
-            "cta_secondary_link": "sms:9493042488"
-          }
-        },
-        "path_themes": {
-          "type": "path",
-          "settings": {
-            "key": "themes",
-            "all_label": "All",
-            "filters_label": "Filter projects",
-            "label": "Styles & themes",
-            "hint": "Browse by the look and feel you want",
-            "headline": "Pick a look",
-            "intro": "Not sure where to start? Browse by style. Each theme pulls together projects with the same feel, from frame color to furniture to lighting.",
-            "filters": "",
-            "card_link_label": "See projects in this style",
-            "cta_title": "Found your style?",
-            "cta_text": "Tell us which look you like and send a photo of your space. We will help you match the size, color and lighting to it.",
-            "cta_primary_label": "Start my free layout",
-            "cta_primary_link": "/pages/request-for-quote",
-            "cta_secondary_label": "Visit the showroom",
-            "cta_secondary_link": "/pages/contact"
-          }
-        },
-        "path_builders": {
-          "type": "path",
-          "settings": {
-            "key": "builders",
-            "all_label": "All",
-            "filters_label": "Filter projects",
-            "label": "Builders & designers",
-            "hint": "Contractors, landscapers and architects",
-            "headline": "Projects by builders and designers",
-            "intro": "Contractors, landscape designers and architects use BON Pergola as a spec-ready system. Here is what they have built with it.",
-            "filters": "",
-            "card_link_label": "See the project details",
-            "facts_title": "What builders and designers get",
-            "facts": "Spec sheet at the start | for city and HOA permit submittal.\nStamped drawings when required, | through an engineer who knows the system.\nTrue custom sizing, | built to your exact measurement on height, width and length.\nGround anchors included | with every kit.\nParts years later. | Louvers, brackets and controllers stay available past the warranty.\nFree layout help | on size, post placement and louver direction.",
-            "cta_title": "Have a project coming up?",
-            "cta_text": "Send us the plans or a site photo. We will help you spec the right model and size, and get permit paperwork moving early.",
-            "cta_primary_label": "Talk to our builder team",
-            "cta_primary_link": "/pages/dealer",
-            "cta_secondary_label": "Get the spec sheet",
-            "cta_secondary_link": "/pages/spec-sheets"
-          }
-        },
-        "path_commercial": {
-          "type": "path",
-          "settings": {
-            "key": "commercial",
-            "all_label": "All",
-            "filters_label": "Filter projects",
-            "label": "Commercial",
-            "hint": "Restaurants, hotels, HOAs and more",
-            "headline": "Built for business",
-            "intro": "Shade that brings guests outside and keeps them there. From a single patio to a full courtyard.",
-            "filters": "",
-            "card_link_label": "See this project",
-            "facts_title": "Built for commercial scale",
-            "facts": "Large and custom layouts, | up to 40 by 100 feet, U-shapes and roof mounts.\nWind rated up to 175 MPH, | with site-specific engineering where the city requires it.\nSpec sheet for permits | from the first conversation.\nOne point of contact | from layout through delivery.",
-            "cta_title": "Planning a commercial space?",
-            "cta_text": "Tell us about the site and how many guests you want to cover. We will come back with a layout and a quote.",
-            "cta_primary_label": "Request a commercial quote",
-            "cta_primary_link": "/pages/request-for-quote",
-            "cta_secondary_label": "Call our team",
-            "cta_secondary_link": "tel:9497163678"
-          }
-        },
-        "path_action": {
-          "type": "path",
-          "settings": {
-            "key": "action",
-            "all_label": "All",
-            "filters_label": "Filter projects",
-            "label": "See it work",
-            "hint": "Short videos of the pergola in action",
-            "headline": "See it work",
-            "intro": "Things a photo cannot show. Watch the louvers move, the rain drain and the lights come on.",
-            "filters": "",
-            "card_link_label": "",
-            "cta_title": "Want to see it in person?",
-            "cta_text": "Visit our Tustin showroom to open and close the louvers yourself, or book a video walk-through with our team.",
-            "cta_primary_label": "Visit the showroom",
-            "cta_primary_link": "/pages/contact",
-            "cta_secondary_label": "Book a video call",
-            "cta_secondary_link": "/pages/contact"
-          }
-        },
-        "proj_homes_1": {
-          "type": "project",
-          "settings": {
-            "path": "homes",
-            "title": "Shade over the pool lounge",
-            "tag": "Poolside",
-            "model": "Weatherproof Pergola",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "California"
           }
         },
-        "proj_homes_2": {
-          "type": "project",
+        "install_2": {
+          "type": "install",
           "settings": {
-            "path": "homes",
-            "title": "A dining room in the backyard",
-            "tag": "Backyard",
-            "model": "Villa Pergola 2.0",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "Arizona"
           }
         },
-        "proj_homes_3": {
-          "type": "project",
+        "install_3": {
+          "type": "install",
           "settings": {
-            "path": "homes",
-            "title": "Right off the back door",
-            "tag": "Against the house",
-            "model": "Villa Pergola 2.0",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "Texas"
           }
         },
-        "proj_homes_4": {
-          "type": "project",
+        "install_4": {
+          "type": "install",
           "settings": {
-            "path": "homes",
-            "title": "Rooftop deck in full sun",
-            "tag": "Rooftop",
-            "model": "Villa Pergola",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "California"
           }
         },
-        "proj_homes_5": {
-          "type": "project",
+        "install_5": {
+          "type": "install",
           "settings": {
-            "path": "homes",
-            "title": "Cover for the grill and bar",
-            "tag": "Outdoor kitchen",
-            "model": "Villa Pergola 2.0",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "Florida"
           }
         },
-        "proj_homes_6": {
-          "type": "project",
+        "install_6": {
+          "type": "install",
           "settings": {
-            "path": "homes",
-            "title": "Year-round patio",
-            "tag": "Backyard",
-            "model": "Weatherproof Pergola",
-            "size": "[W × L]",
-            "color": "[Color]",
             "city": "[City]",
             "state": "Colorado"
           }
         },
-        "proj_themes_1": {
-          "type": "project",
+        "install_7": {
+          "type": "install",
           "settings": {
-            "path": "themes",
-            "title": "Modern minimal",
-            "tag": "Style",
-            "desc": "Dark frame, clean lines and low furniture. The pergola does the talking."
-          }
-        },
-        "proj_themes_2": {
-          "type": "project",
-          "settings": {
-            "path": "themes",
-            "title": "Resort at home",
-            "tag": "Style",
-            "desc": "Poolside loungers, white or light frames and an all-day shade line."
-          }
-        },
-        "proj_themes_3": {
-          "type": "project",
-          "settings": {
-            "path": "themes",
-            "title": "Outdoor kitchen and bar",
-            "tag": "Style",
-            "desc": "A covered place to cook, pour and gather, with lighting built in."
-          }
-        },
-        "proj_themes_4": {
-          "type": "project",
-          "settings": {
-            "path": "themes",
-            "title": "After dark",
-            "tag": "Lighting",
-            "desc": "LED lighting, heaters and screens that stretch summer evenings past sunset."
-          }
-        },
-        "proj_themes_5": {
-          "type": "project",
-          "settings": {
-            "path": "themes",
-            "title": "Four seasons",
-            "tag": "Weather",
-            "desc": "Projects that stay in use through rain, cold snaps and snow."
-          }
-        },
-        "proj_themes_6": {
-          "type": "project",
-          "settings": {
-            "path": "themes",
-            "title": "Coastal and light",
-            "tag": "Style",
-            "desc": "White frames, soft fabrics and an open, breezy feel."
-          }
-        },
-        "proj_builders_1": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "New-build backyards",
-            "tag": "Builder",
-            "desc": "The pergola goes in with the hardscape, sized to the plan from day one.",
-            "state": "California"
-          }
-        },
-        "proj_builders_2": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "Remodels and ADUs",
-            "tag": "Builder",
-            "desc": "Attached to an existing home or set beside a new unit."
-          }
-        },
-        "proj_builders_3": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "Landscape design-build",
-            "tag": "Designer",
-            "desc": "The centerpiece of a full yard plan, with lighting and screens."
-          }
-        },
-        "proj_builders_4": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "Roof decks",
-            "tag": "Architect",
-            "desc": "Roof-mounted and engineered for the site.",
-            "state": "New York"
-          }
-        },
-        "proj_builders_5": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "Sloped and shaped layouts",
-            "tag": "Custom",
-            "desc": "Sloped to match the house, U-shapes and multi-bay runs."
-          }
-        },
-        "proj_builders_6": {
-          "type": "project",
-          "settings": {
-            "path": "builders",
-            "title": "Installer showcase",
-            "tag": "Installer",
-            "desc": "Jobs from installers we recommend, in their own words."
-          }
-        },
-        "proj_commercial_1": {
-          "type": "project",
-          "settings": {
-            "path": "commercial",
-            "title": "Restaurants and bars",
-            "tag": "Hospitality",
-            "desc": "Turn the patio into seats you can use in sun and rain.",
+            "city": "[City]",
             "state": "Texas"
           }
         },
-        "proj_commercial_2": {
-          "type": "project",
+        "install_8": {
+          "type": "install",
           "settings": {
-            "path": "commercial",
-            "title": "Hotels and resorts",
-            "tag": "Hospitality",
-            "desc": "Cabanas, pool decks and event lawns.",
+            "city": "[City]",
+            "state": "California"
+          }
+        },
+        "install_9": {
+          "type": "install",
+          "settings": {
+            "city": "[City]",
+            "state": "New York"
+          }
+        },
+        "install_10": {
+          "type": "install",
+          "settings": {
+            "city": "[City]",
+            "state": "Arizona"
+          }
+        },
+        "install_11": {
+          "type": "install",
+          "settings": {
+            "city": "[City]",
             "state": "Florida"
           }
         },
-        "proj_commercial_3": {
-          "type": "project",
+        "install_12": {
+          "type": "install",
           "settings": {
-            "path": "commercial",
-            "title": "Wineries and event spaces",
-            "tag": "Events",
-            "desc": "Covered tasting areas and ceremony spaces."
-          }
-        },
-        "proj_commercial_4": {
-          "type": "project",
-          "settings": {
-            "path": "commercial",
-            "title": "HOA and community pools",
-            "tag": "Community",
-            "desc": "Shade for shared amenities that holds up to daily use."
-          }
-        },
-        "proj_commercial_5": {
-          "type": "project",
-          "settings": {
-            "path": "commercial",
-            "title": "Office and rooftop terraces",
-            "tag": "Workplace",
-            "desc": "Outdoor meeting and break space for teams."
-          }
-        },
-        "proj_commercial_6": {
-          "type": "project",
-          "settings": {
-            "path": "commercial",
-            "title": "Multi-family courtyards",
-            "tag": "Residential",
-            "desc": "Shared outdoor rooms for apartment and condo residents."
-          }
-        },
-        "proj_action_1": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Louvers open and close",
-            "tag": "Video",
-            "desc": "Full sun to full shade with the remote."
-          }
-        },
-        "proj_action_2": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Rain drains through the posts",
-            "tag": "Video",
-            "desc": "Close the louvers and the gutters carry water down the posts."
-          }
-        },
-        "proj_action_3": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Lights at night",
-            "tag": "Video",
-            "desc": "Built-in LED lighting after sunset."
-          }
-        },
-        "proj_action_4": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Screens down",
-            "tag": "Video",
-            "desc": "Side screens block low sun and wind."
-          }
-        },
-        "proj_action_5": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Assembly time-lapse",
-            "tag": "Video",
-            "desc": "Two handy people, start to finish."
-          }
-        },
-        "proj_action_6": {
-          "type": "project",
-          "settings": {
-            "path": "action",
-            "title": "Walk-around for scale",
-            "tag": "Video",
-            "desc": "See how big each standard size feels in person."
-          }
-        },
-        "quote_1": {
-          "type": "testimonial",
-          "settings": {
-            "path": "all",
-            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
-            "name": "[First name, last initial]",
-            "state": "California",
-            "size": "[W × L]",
-            "model": "Villa Pergola 2.0"
-          }
-        },
-        "quote_2": {
-          "type": "testimonial",
-          "settings": {
-            "path": "homes",
-            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
-            "name": "[First name, last initial]",
-            "state": "Arizona",
-            "size": "[W × L]",
-            "model": "Weatherproof Pergola"
-          }
-        },
-        "quote_3": {
-          "type": "testimonial",
-          "settings": {
-            "path": "homes",
-            "quote": "[Paste a real customer quote from your Google reviews, with their permission]",
-            "name": "[First name, last initial]",
-            "state": "Texas",
-            "size": "[W × L]",
-            "model": "Villa Pergola"
-          }
-        },
-        "quote_4": {
-          "type": "testimonial",
-          "settings": {
-            "path": "builders",
-            "quote": "[Paste a real quote from a builder or installer, with their permission]",
-            "name": "[Name, company]",
-            "state": "California",
-            "size": "[W × L]",
-            "model": "Weatherproof Pergola"
-          }
-        },
-        "quote_5": {
-          "type": "testimonial",
-          "settings": {
-            "path": "commercial",
-            "quote": "[Paste a real quote from a business owner, with their permission]",
-            "name": "[Name, business]",
-            "state": "Texas",
-            "size": "[W × L]",
-            "model": "Weatherproof Pergola"
+            "city": "[City]",
+            "state": "California"
           }
         }
       },
       "block_order": [
-        "path_homes",
-        "path_themes",
-        "path_builders",
-        "path_commercial",
-        "path_action",
-        "proj_homes_1",
-        "proj_homes_2",
-        "proj_homes_3",
-        "proj_homes_4",
-        "proj_homes_5",
-        "proj_homes_6",
-        "proj_themes_1",
-        "proj_themes_2",
-        "proj_themes_3",
-        "proj_themes_4",
-        "proj_themes_5",
-        "proj_themes_6",
-        "proj_builders_1",
-        "proj_builders_2",
-        "proj_builders_3",
-        "proj_builders_4",
-        "proj_builders_5",
-        "proj_builders_6",
-        "proj_commercial_1",
-        "proj_commercial_2",
-        "proj_commercial_3",
-        "proj_commercial_4",
-        "proj_commercial_5",
-        "proj_commercial_6",
-        "proj_action_1",
-        "proj_action_2",
-        "proj_action_3",
-        "proj_action_4",
-        "proj_action_5",
-        "proj_action_6",
-        "quote_1",
-        "quote_2",
-        "quote_3",
-        "quote_4",
-        "quote_5"
+        "install_1",
+        "install_2",
+        "install_3",
+        "install_4",
+        "install_5",
+        "install_6",
+        "install_7",
+        "install_8",
+        "install_9",
+        "install_10",
+        "install_11",
+        "install_12"
       ],
-      "settings": {
-        "color_scheme": "scheme-1",
-        "heading": "Ideas for every\noutdoor space",
-        "intro": "Real BON Pergola projects, sorted by who they were built for. Start where you are: a homeowner picking a look, a builder speccing a job, or a business shading guests.",
-        "share_heading": "Built one with us?",
-        "share_text": "Homeowners, builders and businesses: send photos or a short video of your project. With your OK, we add it here with its size and color so the next person can picture theirs.",
-        "share_label": "Share my project",
-        "share_link": "sms:9493042488"
-      }
+      "settings": {}
     }
   },
   "order": [
